@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>딸깍사전 — 검증된 프롬프트 사전</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23233a6b'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>딸</text></svg>" />
+  <link rel="stylesheet" href="css/style.css?v=1.12.0" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">딸</span>
+      <div>
+        <h1>딸깍사전</h1>
+        <p class="tagline">검증된 프롬프트를 찾고, 채우고, 딸깍 복사</p>
+      </div>
+    </div>
+    <div class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="검색: 요약, 환각, 코드 리뷰, ㅅㄱ(초성)…" autocomplete="off" aria-label="프롬프트 검색" />
+      <kbd title="검색창으로 이동">/</kbd>
+    </div>
+    <div class="actions">
+      <button class="btn primary" id="btn-new">+ 새 카드</button>
+      <details class="menu">
+        <summary class="btn" aria-label="더보기">⋯</summary>
+        <div class="menu-pop">
+          <button id="btn-export">내 데이터 내보내기 (JSON)</button>
+          <label class="as-button">내 데이터 가져오기
+            <input id="file-import" type="file" accept="application/json,.json" hidden />
+          </label>
+          <button id="btn-about">딸깍사전 수록 기준</button>
+          <a class="as-button" href="log.html">릴리즈·기록</a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="분류">
+      <section>
+        <h2>보기</h2>
+        <ul id="views" class="filter-list"></ul>
+      </section>
+      <section>
+        <h2>분류</h2>
+        <ul id="cats" class="filter-list"></ul>
+      </section>
+      <section>
+        <h2>근거</h2>
+        <ul id="types" class="filter-list"></ul>
+      </section>
+    </aside>
+
+    <main>
+      <nav class="index-bar" id="index-bar" aria-label="초성 색인"></nav>
+      <div class="result-bar">
+        <p id="result-count" aria-live="polite"></p>
+        <label class="sort">정렬
+          <select id="sort">
+            <option value="name">가나다순</option>
+            <option value="used">많이 쓴 순</option>
+            <option value="cat">분류순</option>
+          </select>
+        </label>
+      </div>
+      <div id="grid" class="grid"></div>
+      <div id="empty" class="empty" hidden>
+        <p>찾는 프롬프트가 없어요.</p>
+        <button class="btn" id="btn-reset">필터 초기화</button>
+      </div>
+    </main>
+  </div>
+
+  <!-- 상세 보기 -->
+  <dialog id="detail" class="sheet" aria-labelledby="d-title">
+    <div class="sheet-inner">
+      <header class="sheet-head">
+        <div>
+          <div class="badges" id="d-badges"></div>
+          <h2 id="d-title"></h2>
+          <p class="en" id="d-en"></p>
+        </div>
+        <div class="head-actions">
+          <button class="icon-btn" id="d-fav" aria-label="즐겨찾기"></button>
+          <button class="icon-btn" id="d-close" aria-label="닫기">✕</button>
+        </div>
+      </header>
+      <div class="sheet-body">
+        <div class="col-info">
+          <p class="summary" id="d-summary"></p>
+          <dl class="meta">
+            <dt>언제 쓰나</dt><dd id="d-when"></dd>
+          </dl>
+          <div id="d-original" class="original" hidden>
+            <span>원문</span><q id="d-original-text"></q>
+          </div>
+          <div id="d-tip" class="tip" hidden></div>
+          <div class="sources">
+            <h3>출처 · 근거</h3>
+            <ul id="d-sources"></ul>
+          </div>
+          <div class="tags" id="d-tags"></div>
+          <div class="related" id="d-related-wrap">
+            <h3>함께 보면 좋은 카드</h3>
+            <div id="d-related"></div>
+          </div>
+        </div>
+        <div class="col-use">
+          <div id="d-vars-wrap">
+            <h3>빈칸 채우기 <small id="d-var-count"></small></h3>
+            <form id="d-vars" class="vars" autocomplete="off"></form>
+          </div>
+          <details id="d-opts" class="opts">
+            <summary><span>사용 옵션</span> <small id="d-opts-count"></small></summary>
+            <form id="d-opts-form" class="opts-grid" autocomplete="off">
+              <label class="full">주제 바꾸기
+                <input name="topic" placeholder="예: 우리 집 고양이 / 신제품 무선 이어폰 / 중학생 대상 광합성" />
+              </label>
+              <label class="img-only">이미지 비율·크기
+                <select name="ratio"></select>
+              </label>
+              <label class="img-only">스타일
+                <select name="style"></select>
+              </label>
+              <label class="img-only">사용할 도구
+                <select name="tool"></select>
+              </label>
+              <label class="img-only check"><input type="checkbox" name="noText" /> 글자·로고·워터마크 넣지 않기</label>
+              <label class="full">추가 지시
+                <input name="extra" placeholder="예: 배경은 흰색으로 / 답은 표로 / 초등학생도 이해하게" />
+              </label>
+              <div class="full opts-foot">
+                <span class="hint">옵션은 프롬프트 끝에 덧붙고, 카드마다 저장됩니다.</span>
+                <button class="link-btn" id="d-opts-reset" type="button">옵션 지우기</button>
+              </div>
+            </form>
+          </details>
+          <div class="preview-head">
+            <h3>완성된 프롬프트</h3>
+            <span class="preview-actions">
+              <button class="link-btn" id="d-clear" type="button">입력 지우기</button>
+              <button class="link-btn" id="d-expand" type="button" aria-pressed="false">⤢ 크게 보기</button>
+            </span>
+          </div>
+          <pre id="d-preview" class="preview"></pre>
+          <div class="use-actions">
+            <button class="btn primary big" id="d-copy">딸깍 복사</button>
+            <span class="uses" id="d-uses"></span>
+          </div>
+          <div class="owner-actions" id="d-owner" hidden>
+            <button class="btn" id="d-edit">수정</button>
+            <button class="btn danger" id="d-delete">삭제</button>
+          </div>
+          <button class="link-btn" id="d-duplicate" type="button">이 카드를 복제해 내 카드로 만들기</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 카드 추가/수정 -->
+  <dialog id="editor" class="sheet narrow" aria-labelledby="e-title">
+    <form id="e-form" class="sheet-inner" method="dialog">
+      <header class="sheet-head">
+        <h2 id="e-title">새 카드</h2>
+        <button class="icon-btn" type="button" id="e-close" aria-label="닫기">✕</button>
+      </header>
+      <div class="form-grid">
+        <label>제목 <span class="req">*</span><input name="title" required maxlength="60" placeholder="예: 회의록 액션아이템 뽑기" /></label>
+        <label>영문/별칭<input name="en" maxlength="80" placeholder="선택" /></label>
+        <label>분류<select name="cat" id="e-cat"></select></label>
+        <label>태그 (쉼표로 구분)<input name="tags" placeholder="회의, 요약, 업무" /></label>
+        <label class="full">한 줄 설명<input name="summary" maxlength="160" placeholder="이 프롬프트가 하는 일" /></label>
+        <label class="full">언제 쓰나<input name="when" maxlength="160" placeholder="사용 상황" /></label>
+        <label class="full">프롬프트 <span class="req">*</span>
+          <textarea name="prompt" required rows="10" placeholder="바꿔 쓸 부분은 {{변수명}} 처럼 적으면 입력칸이 자동으로 생깁니다."></textarea>
+        </label>
+        <label class="full">팁<input name="tip" placeholder="선택" /></label>
+        <label>출처 이름<input name="sourceName" placeholder="예: 사내 위키, 논문명" /></label>
+        <label>출처 URL<input name="sourceUrl" type="url" placeholder="https://" /></label>
+      </div>
+      <footer class="sheet-foot">
+        <p class="hint" id="e-vars-hint"></p>
+        <button class="btn" type="button" id="e-cancel">취소</button>
+        <button class="btn primary" type="submit">저장</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- 수록 기준 -->
+  <dialog id="about" class="sheet narrow" aria-labelledby="a-title">
+    <div class="sheet-inner">
+      <header class="sheet-head">
+        <h2 id="a-title">딸깍사전 수록 기준</h2>
+        <button class="icon-btn" id="a-close" aria-label="닫기">✕</button>
+      </header>
+      <div class="about-body">
+        <p>기본 카드는 아래 근거 중 하나 이상이 있는 프롬프트만 싣습니다. 모든 카드에 출처 링크가 붙어 있으니 원문을 직접 확인할 수 있습니다.</p>
+        <ul id="about-types"></ul>
+        <p>논문 결과는 발표 당시 모델 기준입니다. 최신 모델에서는 효과가 달라질 수 있어, 카드의 <b>팁</b>에 주의할 점을 적어 두었습니다.</p>
+        <p>즐겨찾기, 입력값, 사용 횟수, 내 카드는 이 브라우저(localStorage)에만 저장됩니다. 다른 기기로 옮기려면 <b>내보내기/가져오기</b>를 쓰세요.</p>
+        <p class="kbd-help"><kbd>/</kbd> 검색 &nbsp; <kbd>Esc</kbd> 닫기 &nbsp; <kbd>Ctrl</kbd>+<kbd>Enter</kbd> 카드 안에서 복사</p>
+        <p class="kbd-help" id="drive-info"></p>
+        <p class="kbd-help">버전 <span id="app-version"></span> · <a href="log.html">릴리즈·기록</a> · <a href="tests.html">자가 점검 실행</a></p>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js?v=1.12.0"></script>
+  <script src="js/data-drive.js?v=1.12.0"></script>
+  <script src="js/data-samples.js?v=1.12.0"></script>
+  <script src="js/core.js?v=1.12.0"></script>
+  <script src="js/app.js?v=1.12.0"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>딸깍사전 — 릴리즈·기록</title>
+  <style>
+    :root { --bg:#f6f4ef; --paper:#fffdf9; --ink:#1d2230; --ink-2:#4a5063; --ink-3:#7a8091; --line:#e4dfd4; --accent:#233a6b; --accent-soft:#e6ebf5;
+            --ok:#1f7a4d; --ok-soft:#e3f2ea; --bad:#b3261e; --bad-soft:#fbe6e4; --warn:#a35b12; --warn-soft:#fbefe0; --info:#2f6fd6; --info-soft:#e5eefc; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#15171c; --paper:#1d2027; --ink:#eceae4; --ink-2:#c4c6cc; --ink-3:#8a8f9c; --line:#2c3039; --accent:#9db4ec; --accent-soft:#242c40;
+              --ok:#6fd19c; --ok-soft:#1d3329; --bad:#ff8a80; --bad-soft:#3a2224; --warn:#f0ae6a; --warn-soft:#3a2e1f; --info:#8ab4f8; --info-soft:#1f2a3d; }
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Pretendard","Malgun Gothic",system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    main { max-width:1080px; margin:0 auto; padding:28px 20px 60px; }
+    a { color:var(--accent); }
+    h1 { margin:0; font-size:24px; } h1 small { font-size:14px; color:var(--ink-3); font-weight:500; margin-left:6px; }
+    .bar { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+    .btn { white-space:nowrap; font:inherit; font-size:14px; padding:7px 14px; border:1px solid var(--line); border-radius:8px; background:var(--paper); color:var(--ink); cursor:pointer; text-decoration:none; }
+    .summary { display:flex; gap:12px; flex-wrap:wrap; margin:18px 0 20px; }
+    .stat { background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:12px 18px; min-width:130px; }
+    .stat b { display:block; font-size:24px; font-variant-numeric:tabular-nums; }
+    .stat span { font-size:12px; color:var(--ink-3); }
+    .tabs { display:flex; gap:4px; border-bottom:1px solid var(--line); margin-bottom:16px; }
+    .tabs button { font:inherit; font-size:15px; padding:10px 16px; border:0; border-bottom:3px solid transparent; background:none; color:var(--ink-3); cursor:pointer; }
+    .tabs button[aria-selected="true"] { color:var(--ink); border-bottom-color:var(--accent); font-weight:700; }
+    .tabs button span { font-size:12px; color:var(--ink-3); font-weight:500; margin-left:4px; }
+    .panel[hidden] { display:none; }
+    .box { background:var(--paper); border:1px solid var(--line); border-radius:12px; margin-bottom:14px; overflow:hidden; }
+    details.box > summary { list-style:none; cursor:pointer; padding:12px 16px; display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; }
+    details.box > summary::-webkit-details-marker { display:none; }
+    details.box > summary::before { content:"▸"; color:var(--ink-3); }
+    details.box[open] > summary::before { content:"▾"; }
+    details.box[open] > summary { border-bottom:1px solid var(--line); }
+    .ver { font-weight:800; font-size:16px; font-variant-numeric:tabular-nums; }
+    .date { color:var(--ink-3); font-size:13px; font-variant-numeric:tabular-nums; }
+    .ttl { font-weight:600; }
+    .meta { margin-left:auto; color:var(--ink-3); font-size:12.5px; }
+    .body { padding:12px 18px 16px; }
+    .body ul { margin:0 0 10px; padding-left:20px; }
+    .body li { margin:3px 0; }
+    .chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+    .chips h4 { width:100%; margin:6px 0 0; font-size:12.5px; color:var(--ink-3); font-weight:600; }
+    .chip { font-size:12.5px; padding:2px 9px; border-radius:999px; background:var(--accent-soft); color:var(--ink); text-decoration:none; border:1px solid transparent; }
+    .chip.gone { background:none; border-color:var(--line); color:var(--ink-3); text-decoration:line-through; }
+    .badge { display:inline-block; font-size:12px; font-weight:700; padding:1px 8px; border-radius:999px; white-space:nowrap; }
+    .b-new { background:var(--accent); color:var(--paper); }
+    .b-imported, .b-ok { background:var(--ok-soft); color:var(--ok); }
+    .b-skipped, .b-decided { background:var(--info-soft); color:var(--info); }
+    .b-pending, .b-check { background:var(--warn-soft); color:var(--warn); }
+    .b-fail, .b-removed { background:var(--bad-soft); color:var(--bad); }
+    .filters { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; }
+    .filters input, .filters select { font:inherit; font-size:14px; padding:7px 10px; border:1px solid var(--line); border-radius:8px; background:var(--paper); color:var(--ink); }
+    .filters input { flex:1; min-width:200px; }
+    .group-h { padding:10px 16px; display:flex; gap:10px; align-items:center; flex-wrap:wrap; border-bottom:1px solid var(--line); }
+    .group-h b { font-size:15px; }
+    .group-h span { color:var(--ink-3); font-size:13px; }
+    table { width:100%; border-collapse:collapse; font-size:13.5px; }
+    th, td { text-align:left; padding:8px 12px; border-top:1px solid var(--line); vertical-align:top; }
+    thead th { border-top:0; color:var(--ink-3); font-weight:600; font-size:12.5px; background:color-mix(in srgb, var(--paper) 92%, var(--ink) 8%); }
+    td.file { word-break:break-all; min-width:200px; }
+    #drive td:nth-child(2), #drive td:nth-child(3), #events td:nth-child(1), #events td:nth-child(2), #events td:nth-child(5) { white-space:nowrap; }
+    td.cards a { display:block; }
+    td.note { color:var(--ink-2); font-size:12.5px; max-width:340px; }
+    .empty { padding:24px; text-align:center; color:var(--ink-3); }
+    .hint { color:var(--ink-3); font-size:13px; margin:0 0 12px; }
+    @media (max-width:720px) { .meta { margin-left:0; width:100%; } th:nth-child(2), td:nth-child(2) { display:none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="bar" style="justify-content:space-between">
+      <h1>딸깍사전 릴리즈·기록 <small id="ver"></small></h1>
+      <div class="bar"><a class="btn" href="tests.html">자가 점검</a><a class="btn" href="index.html">← 앱으로</a></div>
+    </div>
+    <div class="summary" id="summary"></div>
+
+    <div class="tabs" role="tablist">
+      <button role="tab" id="tab-releases" aria-controls="p-releases" data-tab="releases">릴리즈 <span id="n-releases"></span></button>
+      <button role="tab" id="tab-drive" aria-controls="p-drive" data-tab="drive">드라이브 동기화 <span id="n-drive"></span></button>
+      <button role="tab" id="tab-events" aria-controls="p-events" data-tab="events">작업 기록 <span id="n-events"></span></button>
+    </div>
+
+    <section class="panel" id="p-releases" role="tabpanel" aria-labelledby="tab-releases">
+      <p class="hint">버전별로 바뀐 내용과 새로 생긴 카드입니다. 카드 이름을 누르면 앱에서 열립니다.</p>
+      <div id="releases"></div>
+    </section>
+
+    <section class="panel" id="p-drive" role="tabpanel" aria-labelledby="tab-drive" hidden>
+      <p class="hint">드라이브 파일이 어떤 카드가 됐는지 보여 줍니다. 처리한 날짜별로 묶었고, 가장 최근 묶음이 '새로 추가된 기록'입니다.</p>
+      <div class="filters">
+        <input id="f-q" type="search" placeholder="파일 이름·카드·메모 검색" aria-label="검색" />
+        <select id="f-status" aria-label="상태">
+          <option value="">모든 상태</option>
+          <option value="imported">반영</option>
+          <option value="skipped">건너뜀</option>
+          <option value="pending">대기</option>
+          <option value="removed">사라짐</option>
+        </select>
+        <select id="f-folder" aria-label="폴더"><option value="">모든 폴더</option></select>
+      </div>
+      <div id="drive"></div>
+    </section>
+
+    <section class="panel" id="p-events" role="tabpanel" aria-labelledby="tab-events" hidden>
+      <p class="hint">업로드, 폴더 변경, 결정처럼 프로젝트 밖에서 일어난 일입니다. '확인됨'은 실제 위치에서 직접 확인한 것만 표시합니다.</p>
+      <div id="events"></div>
+    </section>
+  </main>
+
+  <script src="js/data.js?v=1.12.0"></script>
+  <script src="js/data-drive.js?v=1.12.0"></script>
+  <script src="js/data-samples.js?v=1.12.0"></script>
+  <script src="js/data-manifest.js?v=1.12.0"></script>
+  <script src="js/releases.js?v=1.12.0"></script>
+  <script src="js/core.js?v=1.12.0"></script>
+  <script src="js/log.js?v=1.12.0"></script>
+</body>
+</html>

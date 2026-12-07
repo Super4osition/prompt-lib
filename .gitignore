@@ -1,0 +1,6 @@
+# 개인 설정·비밀 정보는 올리지 않는다
+.claude/settings.local.json
+*.local.json
+.env
+Thumbs.db
+desktop.ini
