@@ -264,6 +264,14 @@ window.DDALKKAK_RELEASES = [
 
 window.DDALKKAK_EVENTS = [
   {
+    date: "2026-12-07",
+    kind: "upload",
+    what: "GitHub 비공개 저장소에 딸깍사전 v1.12.0 업로드 (데스크탑 PC에서도 작업하려고)",
+    where: "https://github.com/Super4osition/prompt-lib",
+    result: "ok",
+    note: "노트북에 Git·GitHub CLI를 설치하고 비공개 저장소를 만들어 올렸다. 저장소가 비공개이고 main 브랜치가 올라간 것을 확인했다. 데스크탑에서는 Git을 설치한 뒤 'gh repo clone Super4osition/prompt-lib'로 받는다.",
+  },
+  {
     date: "2026-12-03",
     kind: "sync",
     what: "대기 캡처 89장 모두 동기화 → 카드 21장, 건너뜀 68장, 대기 1개(Peter_Thiel 문서)",
