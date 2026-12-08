@@ -264,6 +264,14 @@ window.DDALKKAK_RELEASES = [
 
 window.DDALKKAK_EVENTS = [
   {
+    date: "2026-12-08",
+    kind: "decision",
+    what: "노트북에 Node.js LTS(v26.14.0, npm 11.21.3) 설치",
+    where: "https://nodejs.org/",
+    result: "ok",
+    note: "winget 공식 패키지(OpenJS.NodeJS.LTS)로 nodejs.org의 MSI를 받아 설치하고 node -v·npm -v로 확인했다. 앱 자체는 여전히 설치·빌드 없이 동작해야 한다 — Node는 개발 보조 도구로만 쓴다.",
+  },
+  {
     date: "2026-12-07",
     kind: "upload",
     what: "GitHub 비공개 저장소에 딸깍사전 v1.12.0 업로드 (데스크탑 PC에서도 작업하려고)",

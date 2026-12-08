@@ -74,7 +74,7 @@ CHANGELOG.md      안내만 (기록은 js/releases.js)
 
 - 빠르게: `run-tests.bat` (파일로 열면 4번 화면 연기 테스트는 "건너뜀"으로 표시 — 정상)
 - 전체: `open-server.bat` 후 http://localhost:8765/tests.html
-- 이 PC에는 node·python이 없다 (2026-12 기준). 도구가 필요하면 먼저 사용자에게 묻는다. git·GitHub CLI(gh)는 2026-12-07에 설치했다.
+- 이 PC(노트북)에는 python이 없다. 도구가 필요하면 먼저 사용자에게 묻는다. git·GitHub CLI(gh)는 2026-12-07, Node.js LTS(v26.14.0)는 2026-12-08에 설치했다. Node는 개발 보조용이며 앱에 npm 패키지·빌드를 넣지 않는다는 원칙 1은 그대로다. 데스크탑 PC는 따로 확인한다.
 
 ## GitHub (두 PC 작업)
 
