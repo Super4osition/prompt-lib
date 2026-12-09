@@ -10,7 +10,7 @@
                                       }
                                   ]
                },
-    "lastSync":  "2026-12-03",
+    "lastSync":  "2026-12-09",
     "files":  {
                   "1oL1nrhZGwoQGrwNRA4shmPHUEvN3Rcoh":  {
                                                             "title":  "☕ Build a Brand Board with ChatGPT Image.pdf",
@@ -2852,6 +2852,78 @@
                                                             "note":  "같은 게시물의 결과 이미지 장(프롬프트 없음) → drive-sketchup-to-photo",
                                                             "folder":  "Prompt-lib",
                                                             "syncedAt":  "2026-12-03"
+                                                        },
+                  "1vjddPm8OzImYpvrniblfSuNBliFQmszC":  {
+                                                            "title":  "Screenshot_20261208_221735_Instagram.jpg",
+                                                            "mimeType":  "image/jpeg",
+                                                            "modifiedTime":  "2026-12-09T00:49:22.804Z",
+                                                            "status":  "imported",
+                                                            "cards":  [
+                                                                          "drive-learn-20-hours"
+                                                                      ],
+                                                            "note":  "",
+                                                            "folder":  "Prompt-lib",
+                                                            "syncedAt":  "2026-12-09"
+                                                        },
+                  "1I-9kJAIcTirPOstTaiAbSwIPG4f229R4":  {
+                                                            "title":  "Screenshot_20261208_221740_Instagram.jpg",
+                                                            "mimeType":  "image/jpeg",
+                                                            "modifiedTime":  "2026-12-09T00:49:22.922Z",
+                                                            "status":  "imported",
+                                                            "cards":  [
+                                                                          "drive-one-page-summary"
+                                                                      ],
+                                                            "note":  "",
+                                                            "folder":  "Prompt-lib",
+                                                            "syncedAt":  "2026-12-09"
+                                                        },
+                  "1ibt_xEurNVKwA29fnncf7vjwZljeUiEH":  {
+                                                            "title":  "Screenshot_20261208_221746_Instagram.jpg",
+                                                            "mimeType":  "image/jpeg",
+                                                            "modifiedTime":  "2026-12-09T00:49:23.184Z",
+                                                            "status":  "skipped",
+                                                            "cards":  [
+
+                                                                      ],
+                                                            "note":  "기본 카드 retrieval-quiz(퀴즈로 복습하기)와 같은 내용 — 점점 어려워지는 질문·채점",
+                                                            "folder":  "Prompt-lib",
+                                                            "syncedAt":  "2026-12-09"
+                                                        },
+                  "101TUHoUFoFEThP8cweEhR1cgmfGfiN5-":  {
+                                                            "title":  "Screenshot_20261208_221751_Instagram.jpg",
+                                                            "mimeType":  "image/jpeg",
+                                                            "modifiedTime":  "2026-12-09T00:49:23.114Z",
+                                                            "status":  "imported",
+                                                            "cards":  [
+                                                                          "drive-learning-ladder"
+                                                                      ],
+                                                            "note":  "",
+                                                            "folder":  "Prompt-lib",
+                                                            "syncedAt":  "2026-12-09"
+                                                        },
+                  "1TEKiv_sCHfaI9W9hnmdb5vKf-rrQG01G":  {
+                                                            "title":  "Screenshot_20261208_221755_Instagram.jpg",
+                                                            "mimeType":  "image/jpeg",
+                                                            "modifiedTime":  "2026-12-09T00:49:23.002Z",
+                                                            "status":  "imported",
+                                                            "cards":  [
+                                                                          "drive-best-learning-resources"
+                                                                      ],
+                                                            "note":  "",
+                                                            "folder":  "Prompt-lib",
+                                                            "syncedAt":  "2026-12-09"
+                                                        },
+                  "1LawmCkR0O7uc14cZAOfGd46njXhc7krb":  {
+                                                            "title":  "Screenshot_20261208_221759_Instagram.jpg",
+                                                            "mimeType":  "image/jpeg",
+                                                            "modifiedTime":  "2026-12-09T00:49:23.245Z",
+                                                            "status":  "imported",
+                                                            "cards":  [
+                                                                          "drive-feynman-teach-back"
+                                                                      ],
+                                                            "note":  "",
+                                                            "folder":  "Prompt-lib",
+                                                            "syncedAt":  "2026-12-09"
                                                         }
               }
 }

@@ -20,6 +20,21 @@
 
 window.DDALKKAK_RELEASES = [
   {
+    version: "1.12.1",
+    date: "2026-12-09",
+    title: "드라이브 동기화 — 빠르게 배우기 카드 5장",
+    changes: [
+      "드라이브 Prompt-lib에 새로 올라온 캡처 6장(빠르게 배우기 6가지 프롬프트 게시물)을 동기화했다. 카드 5장, 건너뜀 1장.",
+      "새 카드(학습·설명 분류): 20시간 집중 학습 계획, 5분 복습용 한 장 요약 노트, 학습 사다리 5단계, 꼭 볼 학습 자료 5가지, 내 말로 다시 설명하기(파인만 되묻기).",
+      "'점점 어려워지는 질문 10개' 프롬프트는 기본 카드 '퀴즈로 복습하기'와 같아 건너뛰었다.",
+      "AI가 자료를 지어낼 수 있다는 점, '20시간 연구로 확인'이라는 원본 주장의 실제 출처 같은 주의 사항을 팁에 적었다.",
+      "이번부터 드라이브 목록은 지난 동기화 뒤에 바뀐 파일만 조회했다(전체 목록 대신).",
+    ],
+    added: ["drive-learn-20-hours", "drive-one-page-summary", "drive-learning-ladder", "drive-best-learning-resources", "drive-feynman-teach-back"],
+    removed: [],
+    stats: { base: 101, drive: 152, tests: 61 },
+  },
+  {
     version: "1.12.0",
     date: "2026-12-03",
     title: "자격증 공부 카드 9장",
@@ -263,6 +278,14 @@ window.DDALKKAK_RELEASES = [
 ];
 
 window.DDALKKAK_EVENTS = [
+  {
+    date: "2026-12-09",
+    kind: "sync",
+    what: "새 캡처 6장 동기화 → 카드 5장, 건너뜀 1장 (대기는 Peter_Thiel 문서 1개 그대로)",
+    where: "구글 드라이브 Prompt-lib (2026-12-09 00:49 업로드분)",
+    result: "ok",
+    note: "12/03 마지막 동기화 이후 수정·생성된 파일만 조회해 6장을 찾았다. 삭제된 파일은 이 방식으로 잡히지 않으니 가끔 전체 목록 확인이 필요하다.",
+  },
   {
     date: "2026-12-08",
     kind: "decision",
