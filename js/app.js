@@ -593,7 +593,7 @@
   if (DRIVE.folder) {
     $("#drive-info").replaceChildren(
       "구글 드라이브 ",
-      el("a", { href: DRIVE.folder.url, target: "_blank", rel: "noopener noreferrer" }, DRIVE.folder.title),
+      DRIVE.folder.title,
       ` 폴더: 파일 ${DRIVE.totalFiles}개 중 ${DRIVE.importedFiles}개 반영 · 카드 ${DRIVE.prompts.length}장 · 마지막 동기화 ${DRIVE.lastSync}`
     );
   }

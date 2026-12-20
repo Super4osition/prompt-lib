@@ -12,7 +12,7 @@
  */
 
 window.DDALKKAK_DRIVE = {
-  folder: { title: "Prompt-lib", url: "https://drive.google.com/drive/folders/16gn3m3j9hYggC9AHdv_ey73b6CHfvy1y" },
+  folder: { title: "Prompt-lib" },
   lastSync: "2026-12-09",
   totalFiles: 241,
   importedFiles: 131,
