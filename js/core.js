@@ -4,7 +4,7 @@
 (function (global) {
   "use strict";
 
-  const VERSION = "1.12.1";
+  const VERSION = "1.12.2";
 
   /* ── 한글 초성 ── */
   const CHO = ["ㄱ","ㄲ","ㄴ","ㄷ","ㄸ","ㄹ","ㅁ","ㅂ","ㅃ","ㅅ","ㅆ","ㅇ","ㅈ","ㅉ","ㅊ","ㅋ","ㅌ","ㅍ","ㅎ"];
@@ -162,7 +162,8 @@
       if (open !== close) errs.push(`{{ }} 짝이 안 맞음 (${open}/${close})`);
     }
     if (p.type !== "mine") {
-      if (!Array.isArray(p.sources) || !p.sources.length) errs.push("출처 없음");
+      /* 드라이브 카드는 내부 업로드 자료라 공개 출처가 없을 수 있다 (있으면 https 검사) */
+      if (!Array.isArray(p.sources) || (!p.sources.length && p.type !== "drive")) errs.push("출처 없음");
       else p.sources.forEach((s, i) => { if (!/^https:\/\//.test(s.url || "")) errs.push(`출처 ${i + 1} URL이 https가 아님`); });
       if (!p.summary) errs.push("summary 없음");
     }

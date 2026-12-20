@@ -122,6 +122,10 @@
       const bad = DRIVE.prompts.filter((p) => !/^drive-/.test(p.id) || p.type !== "drive" || !(p.drive && p.drive.fileId));
       eq(bad.map((p) => p.id), []);
     });
+    test("출처: 내부 업로드 자료(구글 드라이브) 링크가 카드 출처에 없음", () => {
+      const bad = ALL.filter((p) => (p.sources || []).some((s) => /drive\.google\.com|docs\.google\.com/.test(s.url || "")));
+      eq(bad.map((p) => p.id), []);
+    });
     test("기본 카드와 id·제목이 겹치지 않음", () => {
       const ids = new Set(DATA.map((p) => p.id)), titles = new Set(DATA.map((p) => p.title));
       eq(DRIVE.prompts.filter((p) => ids.has(p.id) || titles.has(p.title)).map((p) => p.id), []);
