@@ -10,7 +10,7 @@
 3. **성능은 숫자로.** `js/tests.js`의 `BUDGET`이 기준이다. 개선하면 예산을 낮춰 기준을 올리고 `js/releases.js`에 측정값을 남긴다.
 5. **한 일은 기록 페이지에 남긴다.** 사용자가 `log.html`에서 무엇이 언제 어디에 반영됐는지 확인한다.
    - 버전을 올리면 `js/releases.js`의 `DDALKKAK_RELEASES` 맨 위에 항목을 추가한다 (`added`·`removed`에 카드 id).
-   - 프로젝트 밖의 일(드라이브 업로드, 폴더 변경, 사용자 결정)은 `DDALKKAK_EVENTS` 맨 위에 추가한다.
+   - 프로젝트 밖의 일(자료 업로드, 폴더 변경, 사용자 결정)은 `DDALKKAK_EVENTS` 맨 위에 추가한다.
    - `result: "ok"`는 실제 위치에서 직접 확인했을 때만 쓴다. 확인 전이면 `check`, 안 됐으면 `fail`.
 4. **카드는 근거가 있어야 한다.** 기본 카드는 논문·공식 가이드·커뮤니티 검증·고전 방법론 중 하나 이상의 https 출처가 필요하다 (`DK.validateCard`가 검사).
 
@@ -20,9 +20,9 @@
 index.html        화면 뼈대
 css/style.css     스타일 (라이트/다크 자동)
 js/data.js        기본 카드 데이터 (분류, 근거 유형, 카드 목록)
-js/data-drive.js  구글 드라이브 Prompt-lib 폴더(하위 AI_Prompt 포함)에서 수집한 카드 (type "drive")
+js/data-drive.js  원본 자료(source 폴더, 예전 구글 드라이브 파일 포함)에서 수집한 카드 (type "drive")
 js/data-samples.js  빈칸 기본 예시 값 {카드id: {변수: 샘플}} — 비워 두고 복사해도 쓸 수 있게. 새 카드의 `_예_` 없는 빈칸은 여기 샘플 필수 (자가 점검이 확인)
-drive/manifest.json  드라이브 동기화 기록 (파일별 상태·수정 시각·만든 카드·처리 날짜·폴더)
+drive/manifest.json  원본 동기화 기록 (파일별 상태·수정 시각·만든 카드·처리 날짜·폴더)
 drive/update-manifest.ps1  카드 기준으로 manifest를 맞추고 js/data-manifest.js를 만든다
 js/data-manifest.js  manifest 사본 (자동 생성, 손으로 고치지 않음 — log.html·tests.html이 읽음)
 js/releases.js    릴리즈 기록(DDALKKAK_RELEASES)·작업 기록(DDALKKAK_EVENTS) — 변경 기록의 원본
@@ -45,7 +45,8 @@ CHANGELOG.md      안내만 (기록은 js/releases.js)
 - tests.html: `data.js → data-drive.js → data-samples.js → data-manifest.js → releases.js → core.js → tests.js`
 - log.html: `data.js → data-drive.js → data-samples.js → data-manifest.js → releases.js → core.js → log.js`
 
-**드라이브 동기화**: 사용자가 "드라이브 동기화해줘"라고 하면 `docs/DRIVE-SYNC.md` 절차를 따른다.
+**원본 자료**: 카드 원본은 `source/` 한 폴더에 둔다 (2026-12-20부터, 구글 드라이브 대신). 원본 파일은 이 PC에만 두고 GitHub에는 올리지 않는다 (`.gitignore`).
+**동기화**: 사용자가 "동기화해줘"·"드라이브 동기화해줘"라고 하면 `docs/DRIVE-SYNC.md` 절차를 따른다.
 로직을 추가할 때는 DOM과 무관한 부분을 `core.js`에 두어 테스트할 수 있게 한다.
 
 ## 저장소 키 (localStorage)

@@ -592,7 +592,7 @@
   $("#app-version").textContent = window.DK.VERSION;
   if (DRIVE.folder) {
     $("#drive-info").replaceChildren(
-      "구글 드라이브 ",
+      "원본 ",
       DRIVE.folder.title,
       ` 폴더: 파일 ${DRIVE.totalFiles}개 중 ${DRIVE.importedFiles}개 반영 · 카드 ${DRIVE.prompts.length}장 · 마지막 동기화 ${DRIVE.lastSync}`
     );

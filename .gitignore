@@ -4,3 +4,7 @@
 .env
 Thumbs.db
 desktop.ini
+
+# 카드 원본 자료는 이 PC에만 둔다 (2026-12-20 결정, 594MB)
+source/*
+!source/README.md

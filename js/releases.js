@@ -20,6 +20,20 @@
 
 window.DDALKKAK_RELEASES = [
   {
+    version: "1.12.3",
+    date: "2026-12-20",
+    title: "원본 보관함을 PC source 폴더로 옮김 — 새 자료 카드 2장",
+    changes: [
+      "카드 원본 보관함을 구글 드라이브에서 이 PC의 source 폴더 하나로 옮겼다. 예전 드라이브 파일 241개와 새 자료를 하위 폴더 없이 함께 둔다. 원본 파일은 GitHub에 올리지 않는다(.gitignore).",
+      "처리 여부는 폴더가 아니라 drive/manifest.json으로 본다. source에 새로 넣은 파일은 fileId를 \"local:<파일 이름>\"으로 기록한다.",
+      "새 자료 2개(직접 쓴 건축 실사화 프롬프트 캡처)를 카드 2장으로 만들었다: 도시 매스 모델 항공뷰를 실사 항공 사진으로, 건물 3D 렌더를 실사 거리 사진으로(참고 이미지 3장).",
+      "앱 상단 원본 안내를 '원본 source 폴더'로 바꾸고, 동기화 안내(docs/DRIVE-SYNC.md)와 CLAUDE.md를 로컬 폴더 방식으로 고쳤다.",
+    ],
+    added: ["drive-aerial-model-to-photo", "drive-render-to-street-photo"],
+    removed: [],
+    stats: { base: 101, drive: 154, tests: 63 },
+  },
+  {
     version: "1.12.2",
     date: "2026-12-20",
     title: "카드 출처·앱·기록 페이지에서 내부 업로드 자료 링크 삭제",
@@ -293,6 +307,22 @@ window.DDALKKAK_RELEASES = [
 ];
 
 window.DDALKKAK_EVENTS = [
+  {
+    date: "2026-12-20",
+    kind: "sync",
+    what: "source 폴더 새 자료 2개 동기화 → 카드 2장",
+    where: "D:\\Clause_ai\\prompt-lib\\source",
+    result: "ok",
+    note: "manifest에 없는 파일 2개(3dtoreal·roadmaptobg PNG)를 찾아 반영했다.",
+  },
+  {
+    date: "2026-12-20",
+    kind: "folder",
+    what: "구글 드라이브 원본 241개를 PC source 폴더 하나로 옮김 (드라이브 원본 삭제는 사용자가 직접)",
+    where: "D:\\Clause_ai\\prompt-lib\\source",
+    result: "ok",
+    note: "드라이브 zip 241개 = manifest 241개, 크기 전부 일치, 커넥터로 받은 표본 12개 내용 일치. GitHub에는 올리지 않음(사용자 결정).",
+  },
   {
     date: "2026-12-09",
     kind: "sync",

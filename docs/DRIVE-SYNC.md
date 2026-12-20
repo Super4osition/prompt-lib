@@ -1,35 +1,37 @@
-# 구글 드라이브 → 딸깍사전 동기화 절차
+# source 폴더 → 딸깍사전 동기화 절차
 
-원본: 구글 드라이브 **Prompt-lib** 폴더 (`16gn3m3j9hYggC9AHdv_ey73b6CHfvy1y`), 2026-12-03부터 메인 업로드 폴더.
-- 하위 폴더 **AI_Prompt** (`1eXwgTDGMIR7murZ--_rZUK7Pbvk8d48T`): 예전 원본. 파일 id가 같아 기록이 그대로 이어진다.
-- 새 자료(인스타 캡처 등)는 Prompt-lib에 바로 올라온다. 하위 폴더가 새로 생기면 그 안도 함께 훑는다.
+원본: 이 PC의 **`source`** 폴더 (`D:\Clause_ai\prompt-lib\source`), 2026-12-20부터. 하위 폴더 없이 한 폴더에 모두 둔다.
+- 예전 구글 드라이브(Prompt-lib, 하위 AI_Prompt) 파일 241개를 그대로 옮겨 두었다. 이 파일들의 manifest 키는 드라이브 fileId 그대로이고, `folder`는 예전 드라이브 폴더 이름이다.
+- 새 자료(인스타 캡처·PDF·메모)는 사용자가 `source`에 바로 넣는다. manifest 키는 `local:<파일 이름>`, `folder`는 `"source"`.
+- 원본 파일은 이 PC에만 둔다. `.gitignore`가 `source/`를 빼므로 GitHub에는 `source/README.md`만 올라간다 (2026-12-20 사용자 결정).
+- 처리했는지는 폴더가 아니라 `drive/manifest.json`으로 판단한다. 파일 이름·위치 규칙은 `source/README.md`.
 결과: `js/data-drive.js` (앱이 읽는 카드) + `drive/manifest.json` (동기화 기록)
 
-사용자가 "드라이브 동기화해줘"라고 하면 Claude가 아래 순서로 진행한다.
-앱 자체는 드라이브에 접속하지 않는다 (오프라인 유지).
+사용자가 "동기화해줘"(또는 예전처럼 "드라이브 동기화해줘")라고 하면 Claude가 아래 순서로 진행한다.
+앱 자체는 원본 폴더를 읽지 않는다 (오프라인 유지).
 
 ## 1. 변경 찾기
 
-1. 드라이브 커넥터로 파일 목록을 받는다. Prompt-lib과 하위 폴더마다 `'<폴더 id>' in parents`로 페이지 끝까지 받는다.
-   - 새 파일은 manifest `files`에 `status: "pending"`, `folder`(들어 있는 폴더 이름)와 함께 먼저 넣는다. 스크립트는 manifest에 없는 fileId를 거부한다.
-   - 이미지 캡처는 커넥터가 OCR 글자로 돌려준다. 캐러셀은 표지 장(제목·예시 이미지)과 프롬프트 장이 번갈아 나오니, 표지는 `skipped`로 두고 `note`에 프롬프트가 든 카드를 적는다.
-   - 프롬프트가 잘린 캡처(전문은 댓글·DM 요청 방식)는 보이는 부분까지만 쓰고, 잘렸다는 사실을 `tip`에 적는다. 뒷부분을 지어내지 않는다.
-2. `drive/manifest.json`과 비교한다.
-   - **새 파일**: manifest에 없음 → `pending`으로 추가
-   - **바뀐 파일**: `modifiedTime`이 다름 → `pending`으로 되돌림 (기존 카드는 다시 만들 때 덮어씀)
+1. `source` 폴더의 파일 목록을 본다 (`README.md` 제외).
+2. `drive/manifest.json`과 비교한다. 파일은 manifest의 `title`로 맞춘다 (예전 드라이브 파일 중 이름이 바뀐 3개는 `source/README.md` 참고).
+   - **새 파일**: manifest에 없음 → 키 `local:<파일 이름>`, `title`(파일 이름), `mimeType`, `modifiedTime`(파일 수정 시각, UTC `YYYY-MM-DDTHH:MM:SS.000Z`), `status: "pending"`, `folder: "source"`로 먼저 넣는다. 스크립트는 manifest에 없는 fileId를 거부한다.
+   - **바뀐 파일**: 수정 시각이 manifest `modifiedTime`과 다름 → `pending`으로 되돌림 (기존 카드는 다시 만들 때 덮어씀). 예전 드라이브 파일은 옮기면서 수정 시각이 바뀌었으니 비교하지 않는다.
    - **사라진 파일**: 폴더에 없음 → `removed`로 표시하고 **카드는 지우지 않는다**. 사용자에게 목록을 보여주고 확인을 받은 뒤 삭제.
+3. 파일 내용을 읽는다.
+   - 이미지 캡처는 직접 보고 글자를 옮긴다. 캐러셀은 표지 장(제목·예시 이미지)과 프롬프트 장이 번갈아 나오니, 표지는 `skipped`로 두고 `note`에 프롬프트가 든 카드를 적는다.
+   - 프롬프트가 잘린 캡처(전문은 댓글·DM 요청 방식)는 보이는 부분까지만 쓰고, 잘렸다는 사실을 `tip`에 적는다. 뒷부분을 지어내지 않는다.
 
 ## 2. 카드 만들기 (pending 파일)
 
 한 번에 처리할 양은 사용자와 정한다 (기본 10개씩). 파일마다:
 
-1. 내용을 읽는다 (PDF·문서·시트·이미지 모두 커넥터로 읽기).
+1. 내용을 읽는다 (PDF·문서·이미지).
 2. 프롬프트가 아닌 파일(가이드 설명만 있음, 읽을 수 없음)은 `skipped`, `note`에 이유.
 3. 카드로 바꾼다.
    - `id`: `drive-` + 영문 요약 (예: `drive-3d-earbud-poster`)
    - `title`: 한글 제목, `en`: 원래 제목
    - `cat`: 기존 9개 분류 중 하나. 맞는 게 없으면 새 분류를 만들기 전에 사용자에게 묻는다.
-   - `type: "drive"`, `sources`: 인터넷에서 찾은 공개 출처만 (없으면 `[]`). 드라이브 파일·캡처 같은 내부 업로드 링크는 넣지 않는다. 원본 추적은 `drive`: `{ fileId, title, modifiedTime }`로 한다.
+   - `type: "drive"`, `sources`: 인터넷에서 찾은 공개 출처만 (없으면 `[]`). 드라이브 파일·캡처 같은 내부 업로드 링크는 넣지 않는다. 원본 추적은 `drive`: `{ fileId, title, modifiedTime }`로 한다 (fileId는 manifest 키).
    - **변형만 다른 여러 버전**(남/여, 색상만 다름)은 `{{변수_예_값}}`으로 합쳐 카드 1장으로. 합친 사실은 `tip`에 적는다.
    - 이미지 프롬프트 본문은 **영어 그대로** 둔다 (이미지 모델이 영어에서 더 정확). 설명·팁은 한국어.
    - 한 파일에 서로 다른 프롬프트가 여럿이면 카드를 여러 장 만든다.
@@ -52,6 +54,7 @@
 
    - PowerShell 안에서 `&`로 바로 부른다. `powershell -File …`로 부르면 `-Skip`에 여러 개를 줘도 하나로 뭉쳐 첫 번째만 적용된다 (2026-12-03 확인).
    - 실행이 막히면 먼저 `Set-ExecutionPolicy -Scope Process Bypass`를 실행한다.
+   - PowerShell이 없는 셸(Claude의 Linux 작업 공간 등)에서는 스크립트가 하는 일을 똑같이 손으로 맞춘다: manifest 항목의 `status`·`cards`·`note`·`syncedAt`, `lastSync`, `js/data-manifest.js` 다시 만들기, `js/data-drive.js`의 `totalFiles`·`importedFiles`·`lastSync`. 다음에 Windows에서 스크립트를 한 번 돌려 결과가 같은지 확인한다.
 
    - 카드가 있는 파일은 `imported`, `-Skip`으로 준 파일은 `skipped`가 된다. 카드가 지워진 파일은 `pending`으로 돌아간다.
    - 이미 `skipped`인 파일은 그대로 둔다.
@@ -62,9 +65,9 @@
    - 버전을 올렸으면 `DDALKKAK_RELEASES` 맨 위에 추가하고, `added`에 새 카드 id를 적는다.
    - `DDALKKAK_EVENTS`에 `kind: "sync"` 한 줄을 남긴다. 무엇을 몇 개 반영했는지와 결과를 적는다.
 
-## 인스타그램 프롬프트 모으기 (사용자 → 드라이브)
+## 인스타그램 프롬프트 모으기 (사용자 → source 폴더)
 
-인스타그램은 로그인이 필요하고 약관상 자동 대량 수집이 금지라 Claude가 직접 긁어 오지 않는다. 마음에 드는 게시물을 본 사람이 AI_Prompt 폴더에 넣으면, 다음 "드라이브 동기화" 때 카드가 된다.
+인스타그램은 로그인이 필요하고 약관상 자동 대량 수집이 금지라 Claude가 직접 긁어 오지 않는다. 마음에 드는 게시물을 본 사람이 `source` 폴더에 넣으면, 다음 동기화 때 카드가 된다.
 
 - **넣는 것**: 아래 중 하나면 된다.
   - 프롬프트 글이 보이는 캡처(여러 장이면 한 번에)
@@ -85,7 +88,7 @@
 | `pending` | 아직 카드로 만들지 않음 (새 파일·바뀐 파일) |
 | `imported` | 카드로 반영됨, `cards`에 카드 id |
 | `skipped` | 프롬프트가 아니거나 읽을 수 없음, `note`에 이유 |
-| `removed` | 드라이브에서 사라짐, 카드 삭제는 사용자 확인 후 |
+| `removed` | source 폴더에서 사라짐, 카드 삭제는 사용자 확인 후 |
 
 ## 검증된 카드로 승격
 
