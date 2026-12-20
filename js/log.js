@@ -33,7 +33,6 @@
     return p ? el("a", { class: "chip", href: `index.html#${encodeURIComponent(id)}`, title: id, text: p.title })
              : el("span", { class: "chip gone", title: "지금은 없는 카드", text: id });
   };
-  const driveUrl = (id) => `https://drive.google.com/open?id=${encodeURIComponent(id)}`;
 
   /* 파일 목록 (manifest) */
   const files = Object.entries(MAN.files || {}).map(([id, f]) => ({ id, ...f, folder: f.folder || "AI_Prompt", cards: f.cards || [] }));
@@ -105,7 +104,7 @@
         el("table", {},
           el("thead", {}, el("tr", {}, ["파일", "폴더", "상태", "만든 카드", "메모"].map((h) => el("th", { text: h })))),
           el("tbody", {}, list.map((f) => el("tr", {},
-            el("td", { class: "file" }, el("a", { href: driveUrl(f.id), target: "_blank", rel: "noopener", text: f.title })),
+            el("td", { class: "file", text: f.title }),
             el("td", { text: f.folder }),
             el("td", {}, badge(f.status, STATUS[f.status] || f.status)),
             el("td", { class: "cards" }, f.cards.length ? f.cards.map(cardLink) : "—"),

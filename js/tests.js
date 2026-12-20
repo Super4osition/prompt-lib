@@ -122,6 +122,15 @@
       const bad = DRIVE.prompts.filter((p) => !/^drive-/.test(p.id) || p.type !== "drive" || !(p.drive && p.drive.fileId));
       eq(bad.map((p) => p.id), []);
     });
+    test("출처: 내부 업로드 자료(구글 드라이브) 링크가 카드 출처에 없음", () => {
+      const bad = ALL.filter((p) => (p.sources || []).some((s) => /drive\.google\.com|docs\.google\.com/.test(s.url || "")));
+      eq(bad.map((p) => p.id), []);
+    });
+    test("링크: 앱 폴더 정보·작업 기록에 구글 드라이브 링크 없음", () => {
+      const re = /drive\.google\.com|docs\.google\.com/;
+      ok(!re.test((DRIVE.folder && DRIVE.folder.url) || ""), "DDALKKAK_DRIVE.folder.url");
+      eq((window.DDALKKAK_EVENTS || []).filter((e) => re.test(e.where || "")).map((e) => e.what), []);
+    });
     test("기본 카드와 id·제목이 겹치지 않음", () => {
       const ids = new Set(DATA.map((p) => p.id)), titles = new Set(DATA.map((p) => p.title));
       eq(DRIVE.prompts.filter((p) => ids.has(p.id) || titles.has(p.title)).map((p) => p.id), []);

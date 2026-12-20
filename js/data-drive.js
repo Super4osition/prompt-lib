@@ -6,12 +6,13 @@
  *
  * 카드 형식은 js/data.js와 같고, 아래 두 가지가 다르다.
  *   type: "drive"            근거 유형 "드라이브 수집" (검증 전 자료)
+ *   sources                  인터넷에서 찾은 공개 출처만. 내부 업로드 파일(드라이브 PDF·캡처) 링크는 넣지 않는다 (v1.12.2부터).
  *   drive: { fileId, title, modifiedTime }   원본 파일 추적용
  * id는 "drive-" 로 시작한다.
  */
 
 window.DDALKKAK_DRIVE = {
-  folder: { title: "Prompt-lib", url: "https://drive.google.com/drive/folders/16gn3m3j9hYggC9AHdv_ey73b6CHfvy1y" },
+  folder: { title: "Prompt-lib" },
   lastSync: "2026-12-09",
   totalFiles: 241,
   importedFiles: 131,
@@ -28,7 +29,7 @@ window.DDALKKAK_DRIVE = {
       prompt: `Ultra-realistic 3D cartoon render of a cute stylized {{성별_예_female}} mini character lying inside an open white wireless earbuds charging case on a wooden desk, cozy warm indoor lighting, cinematic depth of field. For character appearance refer to reference image. The character is wearing {{의상_예_a_neon_blue_sweatshirt,_pants,_and_white_sneakers}}. The character is reclining casually with one hand supporting the head and legs crossed slightly, relaxed pose inside the earbuds case like a tiny human figure. Next to the case is a modern smartphone standing vertically on a charging dock displaying a dark-mode music player interface. The screen shows the song title "{{곡_제목_예_Sprinter}}" by "{{아티스트_예_Central_Cee}}" with minimalist album art, playback controls, and progress bar. Two white wireless earbuds are placed naturally on the wooden table in front of the case. Background includes a softly blurred warm home interior with a window light source on the left, a small green plant in a pot, and a glowing lamp in the background. Golden-hour lighting, warm amber tones, shallow depth of field, soft shadows, realistic reflections, premium product photography composition, highly detailed textures, photorealistic materials, Pixar-style character design blended with realistic environment, macro photography feel, bokeh background, centered composition, ultra detailed, 8k render, Octane render, cinematic lighting, realistic skin shading, adorable aesthetic. Camera angle: eye-level close-up shot, 50mm lens, f/1.8 aperture, focus on the miniature character and earbuds case.`,
       tip: "먼저 내 사진(참고 이미지)을 업로드한 뒤 붙여 넣는다. 원본은 여성용(파란 맨투맨, Sprinter – Central Cee)과 남성용(흰 맨투맨, Starboy – The Weeknd) 두 버전이었고, 성별·의상·곡을 빈칸으로 바꿔 하나로 합쳤다. 이미지 모델은 영어 프롬프트가 더 정확하므로 본문은 영어로 두었다.",
       tags: ["이미지", "3D 캐릭터", "포스터", "참고 사진", "음악"],
-      sources: [{ name: "내 드라이브: 3D Cartoon Earbud Poster Prompt.pdf", url: "https://drive.google.com/file/d/1UgCDLO4x1ZjJwDZdaQm63mcIB4ABeP2A/view" }],
+      sources: [],
       drive: { fileId: "1UgCDLO4x1ZjJwDZdaQm63mcIB4ABeP2A", title: "3D Cartoon Earbud Poster Prompt.pdf", modifiedTime: "2026-05-21T00:58:14.643Z" },
     },
 
@@ -51,7 +52,7 @@ Include:
 Luxury editorial layout. Clean grid system. Modern branding presentation. High-end agency portfolio style. Professional typography. Beautiful visual hierarchy. Photorealistic mockups. Magazine-quality design. 4:5 vertical format. Extremely detailed.`,
       tip: "원본 파일의 일반형·커피·의류·레스토랑 버전을 '업종'과 '포함할 요소' 빈칸으로 합쳤다. 업종별 요소 예 — 커피: cups, coffee bags, cafe storefront, barista scenes / 의류: T-shirts, hoodies, caps, hang tags, lookbook photography / 레스토랑: menu design, takeaway boxes, interior concepts, staff uniforms. 로고 이미지를 함께 올리면 더 정확하다. 잘 되는 비율: 보드 40%, 제품 사진 30%, 마케팅 자료 20%, 디자인 시스템 10%.",
       tags: ["이미지", "브랜딩", "무드보드", "로고", "목업"],
-      sources: [{ name: "내 드라이브: ☕ Build a Brand Board with ChatGPT Image.pdf", url: "https://drive.google.com/file/d/1oL1nrhZGwoQGrwNRA4shmPHUEvN3Rcoh/view" }],
+      sources: [],
       drive: { fileId: "1oL1nrhZGwoQGrwNRA4shmPHUEvN3Rcoh", title: "☕ Build a Brand Board with ChatGPT Image.pdf", modifiedTime: "2026-06-02T22:25:39.772Z" },
     },
     {
@@ -72,7 +73,7 @@ Professional portraits, social media profile concepts, podcast cover designs, we
 Luxury entrepreneur branding. Creative agency presentation style. Magazine-quality layout. Professional visual identity system. Modern and premium. 4:5 vertical format.`,
       tip: "먼저 내 얼굴이 잘 보이는 사진을 업로드한 뒤 붙여 넣는다. 같은 파일의 '브랜드 아이덴티티 보드'와 짝.",
       tags: ["이미지", "브랜딩", "퍼스널 브랜딩", "참고 사진"],
-      sources: [{ name: "내 드라이브: ☕ Build a Brand Board with ChatGPT Image.pdf", url: "https://drive.google.com/file/d/1oL1nrhZGwoQGrwNRA4shmPHUEvN3Rcoh/view" }],
+      sources: [],
       drive: { fileId: "1oL1nrhZGwoQGrwNRA4shmPHUEvN3Rcoh", title: "☕ Build a Brand Board with ChatGPT Image.pdf", modifiedTime: "2026-06-02T22:25:39.772Z" },
     },
     {
@@ -95,7 +96,7 @@ Packaging concepts, advertising campaigns, lifestyle photography, product mockup
 Luxury agency presentation style. Magazine-quality branding board. Photorealistic. Ultra detailed.`,
       tip: "제품 사진을 먼저 업로드한다. 배경이 깔끔한 사진일수록 제품 모양이 잘 유지된다.",
       tags: ["이미지", "브랜딩", "제품 사진", "참고 사진"],
-      sources: [{ name: "내 드라이브: ☕ Build a Brand Board with ChatGPT Image.pdf", url: "https://drive.google.com/file/d/1oL1nrhZGwoQGrwNRA4shmPHUEvN3Rcoh/view" }],
+      sources: [],
       drive: { fileId: "1oL1nrhZGwoQGrwNRA4shmPHUEvN3Rcoh", title: "☕ Build a Brand Board with ChatGPT Image.pdf", modifiedTime: "2026-06-02T22:25:39.772Z" },
     },
     {
@@ -111,7 +112,7 @@ Luxury agency presentation style. Magazine-quality branding board. Photorealisti
 No text, no captions, no speech bubbles, no logos, no titles, no watermarks, no signatures, no labels, no typography, no printed words anywhere in the image. Vintage beauty advertisement illustration, retro romance comic art, mid-century commercial artwork, 1950s fashion illustration, pin-up aesthetic, halftone printing, aged paper texture, nostalgic pastel palette, highly detailed, authentic vintage print quality, masterpiece.`,
       tip: "참고 사진을 먼저 업로드한다. 끝부분의 'No text…' 줄이 글자가 끼어드는 것을 막아 준다.",
       tags: ["이미지", "레트로", "일러스트", "참고 사진", "스타일 변환"],
-      sources: [{ name: "내 드라이브: 1950s Vintage Poster Prompt.pdf", url: "https://drive.google.com/file/d/1sN_iK0n8sYB8yi09FTNl5Bozk2LSesn3/view" }],
+      sources: [],
       drive: { fileId: "1sN_iK0n8sYB8yi09FTNl5Bozk2LSesn3", title: "1950s Vintage Poster Prompt.pdf", modifiedTime: "2026-06-26T14:27:56.729Z" },
     },
     {
@@ -125,7 +126,7 @@ No text, no captions, no speech bubbles, no logos, no titles, no watermarks, no 
       prompt: `Surreal mid-century editorial illustration of an eccentric version of the person in the photo and a {{동물_예_greyhound}} inside a stylish {{장소_예_seaside_café}}, elongated proportions, exaggerated narrow faces, deadpan expressions, oversized accessories, bizarre fashionable atmosphere, painterly brush textures, distorted anatomy, subtle lowbrow surrealism, sophisticated absurdity, vivid retro color palette dominated by {{색1_예_tomato_red}}, {{색2_예_teal}}, and {{색3_예_mustard_yellow}}, expressive oil-painted strokes, fashionable vintage clothing, dramatic jewelry and eyewear, whimsical background characters softly blurred in distance, elegant café culture energy, cinematic composition, textured painted background, contemporary art gallery meets 1960s Riviera illustration, highly stylized editorial aesthetic, vertical composition 3:4`,
       tip: "참고 사진을 먼저 업로드한다. 원본은 동물·장소·색 3개가 빈칸이었고, 예시 값은 딸깍사전에서 채운 것이다.",
       tags: ["이미지", "레트로", "일러스트", "초현실", "참고 사진"],
-      sources: [{ name: "내 드라이브: 1960s Riviera illustration Prompt.pdf", url: "https://drive.google.com/file/d/1x8X1Xcs_gu51v2NDX3obr0RUM2_7IcRT/view" }],
+      sources: [],
       drive: { fileId: "1x8X1Xcs_gu51v2NDX3obr0RUM2_7IcRT", title: "1960s Riviera illustration Prompt.pdf", modifiedTime: "2026-06-05T11:01:23.620Z" },
     },
     {
@@ -156,7 +157,7 @@ Depth of field: realistic and shallow, face in sharp focus, background gradually
 Negative prompt: completely avoid a studio look, cliché influencer poses, overly perfect skin or body, artificial or soft studio lighting, obvious AI aesthetic, 3D rendering, illustration or digital art. The final image must be indistinguishable from a real, spontaneous photograph, even when zoomed in.`,
       tip: "Gemini나 ChatGPT에 밝게 찍힌 내 얼굴 사진 2~3장을 올린 뒤 붙여 넣는다. 원본은 포르투갈어였고 이미지 모델이 더 정확하도록 영어로 옮겼다(원본의 판매 링크는 뺐다).",
       tags: ["이미지", "인물 사진", "시네마틱", "참고 사진", "사실적"],
-      sources: [{ name: "내 드라이브: 2305 carrocel .pdf", url: "https://drive.google.com/file/d/1Y0vUnIu6AUeVQvqSHiPlK8ctB3WmqXsy/view" }],
+      sources: [],
       drive: { fileId: "1Y0vUnIu6AUeVQvqSHiPlK8ctB3WmqXsy", title: "2305 carrocel .pdf", modifiedTime: "2026-06-05T16:42:13.301Z" },
     },
     {
@@ -185,7 +186,7 @@ Avoid: crowded layouts, excessive text, too many landmarks, busy backgrounds, du
 Aspect ratio: 1:1 square. Quality: ultra-detailed, cinematic, sharp focus, professional travel poster aesthetic.`,
       tip: "사진 업로드 없이 쓴다. 서울이면 티켓 T-money card, 교통수단 Seoul subway train, 랜드마크 N Seoul Tower처럼 채운다. 랜드마크는 하나만 넣어야 깔끔하다.",
       tags: ["이미지", "여행", "포스터", "미니어처", "3D"],
-      sources: [{ name: "내 드라이브: 3D City Ticket Poster Prompt.pdf", url: "https://drive.google.com/file/d/1YTCAIVjEzp4G2t070PWyrPR0sGsoXY5D/view" }],
+      sources: [],
       drive: { fileId: "1YTCAIVjEzp4G2t070PWyrPR0sGsoXY5D", title: "3D City Ticket Poster Prompt.pdf", modifiedTime: "2026-06-07T15:42:32.516Z" },
     },
     {
@@ -211,7 +212,7 @@ Rendering: Ultra-detailed 3D character render. Octane/Redshift/Cinema4D quality.
 Ratio 4:5. Name: {{포스터에_넣을_이름_예_CR7}}`,
       tip: "참고 사진을 먼저 업로드한다. 마지막 이름이 포스터의 큰 글자로 들어간다.",
       tags: ["이미지", "3D 캐릭터", "피규어", "포스터", "참고 사진"],
-      sources: [{ name: "내 드라이브: 3D Designer Toy Poster Prompt.pdf", url: "https://drive.google.com/file/d/1PlEX2nUtAvRr12awPGg1TvoutL23X2SJ/view" }],
+      sources: [],
       drive: { fileId: "1PlEX2nUtAvRr12awPGg1TvoutL23X2SJ", title: "3D Designer Toy Poster Prompt.pdf", modifiedTime: "2026-06-02T05:52:11.111Z" },
     },
     {
@@ -239,7 +240,7 @@ Color & Lighting: Use rich, warm, cheerful colors, not washed-out or dull tones.
 Strict Result Goal: The final image should follow the top-down camera angle, tight frame-filling composition, cute premium 3D proportions, rich warm color palette, playful doodle wall, minimal cozy background, and affectionate family energy, while preserving the uploaded family members' recognizable identities and arrangement.`,
       tip: "가족 전원이 나온 사진 한 장을 업로드한다. 말풍선 문구는 한글보다 짧은 영어가 깨지지 않는다.",
       tags: ["이미지", "3D 캐릭터", "가족", "참고 사진"],
-      sources: [{ name: "내 드라이브: 3D Family Portrait Prompt.pdf", url: "https://drive.google.com/file/d/1-RzZUKEwVLw9ODv_QYdgXcFnNkkz1eJo/view" }],
+      sources: [],
       drive: { fileId: "1-RzZUKEwVLw9ODv_QYdgXcFnNkkz1eJo", title: "3D Family Portrait Prompt.pdf", modifiedTime: "2026-06-01T16:36:21.290Z" },
     },
     {
@@ -253,7 +254,7 @@ Strict Result Goal: The final image should follow the top-down camera angle, tig
       prompt: `Create a hand-drawn pencil illustration of the person in the uploaded photo {{스케치_속_동작_예_yawning}} on paper, as background. Add a 3D Pixar style render of the same person standing casually in front of the giant hand-drawn pencil illustration. Soft cinematic lighting. 8K resolution. 3:4 ratio`,
       tip: "참고 사진을 먼저 업로드한다. 원본의 [foto] 자리를 '업로드한 사진 속 인물'로 바꾸고, 스케치 속 동작(원본: yawning)을 빈칸으로 만들었다.",
       tags: ["이미지", "3D 캐릭터", "스케치", "참고 사진"],
-      sources: [{ name: "내 드라이브: 3D Pencil illustration Prompt.pdf", url: "https://drive.google.com/file/d/1HiCimESSDy-GrS5A2CdYvjDVAP57O0Rm/view" }],
+      sources: [],
       drive: { fileId: "1HiCimESSDy-GrS5A2CdYvjDVAP57O0Rm", title: "3D Pencil illustration Prompt.pdf", modifiedTime: "2026-06-02T22:24:23.397Z" },
     },
     {
@@ -273,7 +274,7 @@ IMPORTANT: The caricature height should be approximately shoulder to ear level o
 Preserve original scene, lighting and perspective whenever possible. Professional photography composition, cinematic lighting, realistic shadows, luxury editorial realism mixed with premium stylized 3D animation. No tiny companion, no side mascot, no disconnected pose, no separate standing character, no toy proportions, no plastic doll look, no replacing the original person.`,
       tip: "원본 사진을 먼저 업로드한다. 상호작용 예: walking together, sharing an object, leaning, touching shoulder, mirroring pose, reacting to each other.",
       tags: ["이미지", "3D 캐릭터", "합성", "참고 사진"],
-      sources: [{ name: "내 드라이브: 3D Pixar Companion Prompt.pdf", url: "https://drive.google.com/file/d/1GmcJ-oxz9UZGLvEJn9JacieTepAibWQO/view" }],
+      sources: [],
       drive: { fileId: "1GmcJ-oxz9UZGLvEJn9JacieTepAibWQO", title: "3D Pixar Companion Prompt.pdf", modifiedTime: "2026-06-13T16:33:31.345Z" },
     },
     {
@@ -305,7 +306,7 @@ Lighting: Soft studio lighting. Subtle rim light for depth and separation.
 Goal: Create a highly engaging, cute, and expressive sticker pack that feels premium and collectable.`,
       tip: "얼굴이 정면으로 잘 보이는 사진 한 장을 업로드한다. 표정 목록(1~9)을 바꿔 원하는 세트를 만들 수 있다.",
       tags: ["이미지", "3D 캐릭터", "스티커", "이모티콘", "참고 사진"],
-      sources: [{ name: "내 드라이브: 3D Pixar Sticker Set Prompt.pdf", url: "https://drive.google.com/file/d/1y_A7aGccsxmFFQFrubGvaJtGYP-dQ8yE/view" }],
+      sources: [],
       drive: { fileId: "1y_A7aGccsxmFFQFrubGvaJtGYP-dQ8yE", title: "3D Pixar Sticker Set Prompt.pdf", modifiedTime: "2026-05-20T23:09:22.658Z" },
     },
 
@@ -331,7 +332,7 @@ Art Style: High-end 3D illustration. Collectible poster design. Ultra cute chara
 Important: The character should represent the spirit of the country through environment, fashion, colors, hobbies, and cultural elements rather than stereotypes. The country should be instantly recognizable through visual storytelling.`,
       tip: "내 사진을 먼저 업로드하면 캐릭터가 나를 닮는다. 같은 '나라' 빈칸이 세 곳에 들어가므로 한 번만 채우면 된다.",
       tags: ["이미지", "여행", "3D 캐릭터", "포스터", "참고 사진"],
-      sources: [{ name: "내 드라이브: 3D Pixar Travel Poster Prompt.pdf", url: "https://drive.google.com/file/d/18BrMBwhHHGFsSFG6A9hs6PZBWxZDIPXd/view" }],
+      sources: [],
       drive: { fileId: "18BrMBwhHHGFsSFG6A9hs6PZBWxZDIPXd", title: "3D Pixar Travel Poster Prompt.pdf", modifiedTime: "2026-06-25T11:13:44.270Z" },
     },
     {
@@ -355,7 +356,7 @@ Skin becomes smooth synthetic plastic (no pores, no imperfections) while preserv
 Lighting must remain identical to the original image (same direction, intensity, and shadows) but refined into soft studio-like CGI with clean highlight roll-off. No HDR, no dramatic contrast.`,
       tip: "사진을 먼저 업로드한다. 'STRICTLY preserving'과 'not reimagined'가 구도를 지키는 핵심 문장이다.",
       tags: ["이미지", "피규어", "3D", "스타일 변환", "참고 사진"],
-      sources: [{ name: "내 드라이브: 3D Plastic Toy Render Prompt.pdf", url: "https://drive.google.com/file/d/1tXuqCRVIF6Z_MoSe1ma9XNagLVwb3IcO/view" }],
+      sources: [],
       drive: { fileId: "1tXuqCRVIF6Z_MoSe1ma9XNagLVwb3IcO", title: "3D Plastic Toy Render Prompt.pdf", modifiedTime: "2026-06-12T05:20:10.187Z" },
     },
     {
@@ -375,7 +376,7 @@ Style: looks like a lazy drawing, not polished, humorous and a bit stupid-lookin
 Do NOT: make it realistic.`,
       tip: "사진을 먼저 업로드한다. 배경 글자를 내가 사는 동네 이름으로 바꾸면 더 재밌다.",
       tags: ["이미지", "낙서", "밈", "일러스트", "참고 사진"],
-      sources: [{ name: "내 드라이브: 3D Posters/ Doodles Prompt.pdf", url: "https://drive.google.com/file/d/1JlwBhgXNm06h-Vbh0jq13_HPoDuSwcTb/view" }],
+      sources: [],
       drive: { fileId: "1JlwBhgXNm06h-Vbh0jq13_HPoDuSwcTb", title: "3D Posters/ Doodles Prompt.pdf", modifiedTime: "2026-06-05T16:43:24.364Z" },
     },
     {
@@ -389,7 +390,7 @@ Do NOT: make it realistic.`,
       prompt: `Turn the person from the photo into a grotesque humorous fashion caricature sketch. Strongly exaggerated anatomy, elongated proportions, expressive crooked hands, dramatic face, awkward elegant posture, satirical fashion energy, messy ink lines, rough watercolor, sketchbook style, vintage magazine illustration on beige aged paper. Add handwritten {{메모_언어_예_Russian}} notes, arrows, funny observations, doodles, and absurd personality analysis around the character. Translate all words in English as well.`,
       tip: "사진을 먼저 업로드한다. 메모 언어는 원본이 러시아어였다. 한국어는 글자가 깨지기 쉬워서 영어나 다른 외국어가 낫다.",
       tags: ["이미지", "캐리커처", "스케치", "일러스트", "참고 사진"],
-      sources: [{ name: "내 드라이브: 3D Posters/ Doodles Prompt.pdf", url: "https://drive.google.com/file/d/1JlwBhgXNm06h-Vbh0jq13_HPoDuSwcTb/view" }],
+      sources: [],
       drive: { fileId: "1JlwBhgXNm06h-Vbh0jq13_HPoDuSwcTb", title: "3D Posters/ Doodles Prompt.pdf", modifiedTime: "2026-06-05T16:43:24.364Z" },
     },
     {
@@ -403,7 +404,7 @@ Do NOT: make it realistic.`,
       prompt: `Please draw the character in the image, "{{캐릭터_이름_예_Ken}}", in a free and stripped sketch style. On a bright white background, freely distribute full-body drawings, face close-ups, small scribbles, full-body sketches and chibi/deformed versions, so that the page conveys the character's humour and personality. Don't do it like an organised character sheet, but like a sketchbook full of information drawn at will by an illustrator and then stacked.`,
       tip: "사람 사진이나 캐릭터 그림을 먼저 업로드한다.",
       tags: ["이미지", "스케치", "캐릭터", "치비", "참고 사진"],
-      sources: [{ name: "내 드라이브: 3D Posters/ Doodles Prompt.pdf", url: "https://drive.google.com/file/d/1JlwBhgXNm06h-Vbh0jq13_HPoDuSwcTb/view" }],
+      sources: [],
       drive: { fileId: "1JlwBhgXNm06h-Vbh0jq13_HPoDuSwcTb", title: "3D Posters/ Doodles Prompt.pdf", modifiedTime: "2026-06-05T16:43:24.364Z" },
     },
     {
@@ -417,7 +418,7 @@ Do NOT: make it realistic.`,
       prompt: `A dark moody {{테마_예_zodiac}} collage poster of the person in the uploaded photo, wearing {{스타일_예_sunglasses_and_luxury_streetwear}}, posing in multiple shots around a nighttime {{도시_예_New_Orleans}} aesthetic. Editorial magazine-cover style with gritty cinematic lighting, warm gold and black tones, glossy wet pavement reflections, luxury urban vibe, layered scrapbook composition.`,
       tip: "사진을 먼저 업로드한다. 원본은 특정 인물 묘사(드레드록·문신)였는데, 업로드한 사진 속 인물을 쓰도록 바꾸고 테마·스타일·도시를 빈칸으로 만들었다.",
       tags: ["이미지", "콜라주", "포스터", "화보", "참고 사진"],
-      sources: [{ name: "내 드라이브: 3D Posters/ Doodles Prompt.pdf", url: "https://drive.google.com/file/d/1JlwBhgXNm06h-Vbh0jq13_HPoDuSwcTb/view" }],
+      sources: [],
       drive: { fileId: "1JlwBhgXNm06h-Vbh0jq13_HPoDuSwcTb", title: "3D Posters/ Doodles Prompt.pdf", modifiedTime: "2026-06-05T16:43:24.364Z" },
     },
     {
@@ -431,7 +432,7 @@ Do NOT: make it realistic.`,
       prompt: `Create a hyper-realistic {{게임_예_Fortnite}} Item Shop character card using the uploaded photo as the exact face reference. Keep the same item shop layout with blue gradient background, rarity banner, in-game currency pricing, cosmetic item icons on the left, and full-body character render on the right. Transform the person into a stylish urban game skin with realistic proportions and detailed clothing inspired by modern streetwear and athlete fashion.`,
       tip: "얼굴 사진을 먼저 업로드한다. 개인 재미용으로만 쓰고, 게임 공식 이미지처럼 배포하지 않는다.",
       tags: ["이미지", "게임", "캐릭터 카드", "참고 사진"],
-      sources: [{ name: "내 드라이브: 3D Posters/ Doodles Prompt.pdf", url: "https://drive.google.com/file/d/1JlwBhgXNm06h-Vbh0jq13_HPoDuSwcTb/view" }],
+      sources: [],
       drive: { fileId: "1JlwBhgXNm06h-Vbh0jq13_HPoDuSwcTb", title: "3D Posters/ Doodles Prompt.pdf", modifiedTime: "2026-06-05T16:43:24.364Z" },
     },
     {
@@ -445,7 +446,7 @@ Do NOT: make it realistic.`,
       prompt: `Create a modern 3D promotional poster using my uploaded photo as the facial reference. Preserve my exact facial features, skin tone, and face shape. Place me sitting confidently on a stylish oversized {{색_예_dark_green}} sculptural chair, wearing {{색_예_dark_green}} sweatshirt and sweatpant outfit with white sneakers. Use a clean gradient {{배경색_예_green}} background with soft abstract 3D shapes, floating glossy spheres, and subtle studio lighting. Add large, bold white typography behind me that reads "{{큰_글자_예_JULY}}", with elegant handwritten text above it saying "{{손글씨_예_Welcome_to}}". Do not include any other text, logos, dates, watermarks, or branding. The composition should be minimal, premium, vibrant, and social-media-ready with a luxury graphic design aesthetic, ultra-sharp details, soft shadows, photorealistic quality, and 8K resolution.`,
       tip: "얼굴 사진을 먼저 업로드한다. 달마다 큰 글자와 색만 바꿔 시리즈로 만들기 좋다.",
       tags: ["이미지", "3D", "포스터", "타이포그래피", "참고 사진"],
-      sources: [{ name: "내 드라이브: 3D Sculptural Portrait Prompt.pdf", url: "https://drive.google.com/file/d/1mQtB2dczucg3ucbd5thrhyBmBkTPTBUF/view" }],
+      sources: [],
       drive: { fileId: "1mQtB2dczucg3ucbd5thrhyBmBkTPTBUF", title: "3D Sculptural Portrait Prompt.pdf", modifiedTime: "2026-07-01T14:47:20.763Z" },
     },
     {
@@ -465,7 +466,7 @@ Do NOT: make it realistic.`,
 [DIORAMA] Create a premium museum-quality circular travel diorama. The entire scene sits on a single round pedestal. The character is standing full height in the center of the pedestal. Everything must physically fit on the base. No cropped body. No bust. No half-body portrait. Full figurine visible from head to feet. Around the character, place 10–12 miniature scale models of the most iconic landmarks, street elements, nature features, vehicles, food stalls, cultural symbols, flags, flora, and architectural details uniquely associated with {{나라_예_ITALY}}. Every miniature must be instantly recognizable as belonging to {{나라_예_ITALY}} and no other country. All landmarks and props must be miniature scale models physically attached to the pedestal. No distant horizon. No panoramic background. No landscape extending into the distance. No open sky. No depth beyond the display. The edge of the circular pedestal must be clearly visible. The scene should resemble a handcrafted luxury souvenir sold in an elite museum gift shop. Compact composition. Dense arrangement of miniatures. Everything contained within the display. Front plaque on pedestal: "{{나라_예_ITALY}}".`,
       tip: "사진을 먼저 업로드한다. 원본의 여성용(ROME)·남성용(USA) 두 버전을 성별·나라 빈칸으로 합쳤다. 여성용에는 ROME과 FRANCE가 섞여 있고 'blue eyes'가 고정돼 있어서, 남성용 문장(눈 색·머리색 유지)을 기준으로 삼았다.",
       tags: ["이미지", "여행", "디오라마", "피규어", "참고 사진"],
-      sources: [{ name: "내 드라이브: 3D Travel Diorama Poster Prompt.pdf", url: "https://drive.google.com/file/d/1TlQQK2hcmR8Rjg87XSa0rUJOZ6OH8Wph/view" }],
+      sources: [],
       drive: { fileId: "1TlQQK2hcmR8Rjg87XSa0rUJOZ6OH8Wph", title: "3D Travel Diorama Poster Prompt.pdf", modifiedTime: "2026-06-24T23:58:03.186Z" },
     },
     {
@@ -498,7 +499,7 @@ Neutral Kelvin Rim Light (intense backlighting with no front fill, creating a di
 The perspective and features remain identical in all panels, with only the specified lighting changing to match the label.`,
       tip: "사진을 먼저 업로드한다. 마음에 드는 칸의 조명 이름을 다른 인물 프롬프트에 그대로 넣어 쓰면 된다.",
       tags: ["이미지", "조명", "인물 사진", "그리드", "참고 사진"],
-      sources: [{ name: "내 드라이브: 3x3 Varied Lighting Grid Prompt.pdf", url: "https://drive.google.com/file/d/1WQ0Yx-dpsc3noZN7AvOBFDE58P-b8Czn/view" }],
+      sources: [],
       drive: { fileId: "1WQ0Yx-dpsc3noZN7AvOBFDE58P-b8Czn", title: "3x3 Varied Lighting Grid Prompt.pdf", modifiedTime: "2026-07-27T07:19:26.432Z" },
     },
     {
@@ -579,7 +580,7 @@ The perspective and features remain identical in all panels, with only the speci
 }`,
       tip: "얼굴 사진을 먼저 업로드한다. 원본의 여성용·남성용 두 버전을 '인물'·'의상' 빈칸으로 합쳤다(남성은 young man, plain t-shirt or hoodie). 빈칸 값에는 따옴표(\")를 넣지 않는다 — JSON이 깨진다.",
       tags: ["이미지", "인물 사진", "표정", "그리드", "JSON 프롬프트"],
-      sources: [{ name: "내 드라이브: 4x4 Photobooth Expression Grid Prompt.pdf", url: "https://drive.google.com/file/d/1_UFR7r23xGx7uYTNK2wfY5obLmrxJmP5/view" }],
+      sources: [],
       drive: { fileId: "1_UFR7r23xGx7uYTNK2wfY5obLmrxJmP5", title: "4x4 Photobooth Expression Grid Prompt.pdf", modifiedTime: "2026-07-14T16:35:17.021Z" },
     },
     {
@@ -630,7 +631,7 @@ TECHNICAL SPECS
 ● Mood: Confident, energetic, youthful, authentic chaos, anti-corporate polish`,
       tip: "모델(또는 제품) 사진을 먼저 업로드한다. 원본에는 PHASE 2·5가 빠져 있고 색 선택 줄에 'DODO PIZZA'가 남아 있어서, 단계 번호를 떼고 브랜드 빈칸으로 바꿨다. 비율은 4:5(피드) 또는 1:1.",
       tags: ["이미지", "광고", "콜라주", "SNS", "브랜딩"],
-      sources: [{ name: "내 드라이브: Advertising Poster Prompt.pdf", url: "https://drive.google.com/file/d/1awOdBJlIcrIOgDFCdNGhntjRY7qDJZ4z/view" }],
+      sources: [],
       drive: { fileId: "1awOdBJlIcrIOgDFCdNGhntjRY7qDJZ4z", title: "Advertising Poster Prompt.pdf", modifiedTime: "2026-05-20T23:12:22.455Z" },
     },
     {
@@ -654,7 +655,7 @@ The image must feel like a true high-resolution aerial oblique city photograph r
 NEGATIVE: changed building shape, changed building massing, changed tower positions, changed skyline composition, changed roofline, changed floor count, changed façade design, changed window rhythm, changed footprints, changed road alignment, changed lane layout, changed plaza shape, changed planted areas, changed site boundaries, changed camera angle, changed viewpoint, changed camera position, changed camera height, changed tilt, changed yaw, changed framing, changed crop, changed horizon, changed perspective, changed lens feel, orbit camera, zoom change, reframed composition, redesigned city, fictional redesign, new landmark insertion, removed buildings, simplified masses, exaggerated symmetry, cgi, archviz, 3d tile map look, game map look, satellite texture mapping, photogrammetry artifacts, warped buildings, melted geometry, blurry roads, plastic materials, fake reflections, mirror glass, empty streets, oversized vehicles, repeated cars, repeated trees, cloned buildings, repeated windows, mannequin people, floating cars, floating people, broken scale, low-detail rooftops, missing rooftop equipment, muddy textures, fantasy lighting, extreme HDR, oversharpening, halos, overly dark shadows, oversaturated colors, noisy image, illustration, concept art, cartoon, text, labels, signage emphasis, district names, landmark titles, logo, watermark`,
       tip: "브이월드·구글어스 3D 화면 캡처를 먼저 업로드한다. 같은 내용이 PDF와 구글 문서 두 파일로 있어 카드 1장으로 만들었다. '카메라 고정'·'형태 고정' 두 블록과 긴 NEGATIVE 목록이 구도를 지키는 핵심.",
       tags: ["이미지", "건축", "항공사진", "실사 변환", "도시"],
-      sources: [{ name: "내 드라이브: Ai중독자-항공리얼프롬프트.pdf", url: "https://drive.google.com/file/d/1dNr4KZ_BHFFQeKyw4z3O13Cfmg9XGtMn/view" }],
+      sources: [],
       drive: { fileId: "1dNr4KZ_BHFFQeKyw4z3O13Cfmg9XGtMn", title: "Ai중독자-항공리얼프롬프트.pdf", modifiedTime: "2026-05-28T09:47:11.013Z" },
     },
 
@@ -676,7 +677,7 @@ Recommended duo pose: both characters standing back-to-back in a cinematic actio
 Background is a clean minimalist white with bold geometric splashes, paint streaks, manga textures, yellow/orange/red accent graphics, barcode elements, Japanese kanji typography, technical data text, and large bold title typography featuring both names "{{제목_예_NARUTO_VS_PAIGE}}". Professional anime poster composition, sharp cel-shading, ultra-detailed linework, cinematic lighting, urban streetwear aesthetic, high contrast, dynamic perspective, modern graphic design layout, 8k resolution, premium anime key visual style.`,
       tip: "내 사진을 먼저 업로드한다. 원본은 같은 문단이 두 번 반복돼 있어 한 번으로 줄였다. 개인 소장용으로 쓴다(캐릭터 저작권).",
       tags: ["이미지", "애니메이션", "포스터", "팬아트", "참고 사진"],
-      sources: [{ name: "내 드라이브: Anime Poster Prompt.pdf", url: "https://drive.google.com/file/d/1M5Cgxf9AXopEnH_sUbEqYI9XH7KYIh1V/view" }],
+      sources: [],
       drive: { fileId: "1M5Cgxf9AXopEnH_sUbEqYI9XH7KYIh1V", title: "Anime Poster Prompt.pdf", modifiedTime: "2026-05-23T04:19:56.054Z" },
     },
     {
@@ -690,7 +691,7 @@ Background is a clean minimalist white with bold geometric splashes, paint strea
       prompt: `Create a premium 3D grid of 12 square app icons arranged neatly on a clean white studio background. Each icon should look like a realistic modern version of popular apps including {{앱_목록_예_Spotify,_Netflix,_TikTok,_Gmail,_Google,_Safari,_App_Store,_Chrome,_Clock,_Calendar,_Instagram,_and_Notes}}. Inside every app icon frame, place the same realistic {{인물_예_woman}} from the uploaded image, styled differently to match the theme and color palette of each app. Give the person fashionable modern outfits, expressive poses, and interactions that creatively blend with the UI and environment of each icon. For example: relaxing inside Spotify with headphones, cinematic lighting in Netflix, trendy creator vibe in TikTok, casual aesthetic in Instagram, professional look in Gmail, etc. The icons should have a glossy 3D floating appearance with depth, shadows, reflections, realistic textures, and soft studio lighting. Make every square visually unique while keeping the overall composition cohesive and premium. Highly detailed skin texture, realistic facial consistency, luxury fashion styling, vibrant colors, pop art inspired aesthetic, ultra realistic digital art, depth of field, 8K quality, trending Behance/Dribbble style.`,
       tip: "사진을 먼저 업로드한다. 원본의 여성용·남성용을 '인물' 빈칸으로 합쳤다. 앱 목록을 내가 자주 쓰는 앱(카카오톡, 네이버 등)으로 바꿔도 된다.",
       tags: ["이미지", "팝아트", "앱 아이콘", "그리드", "참고 사진"],
-      sources: [{ name: "내 드라이브: App Store Poster Prompt.pdf", url: "https://drive.google.com/file/d/1OErFlnYP05rlYZ5VPxAjGVk-MUtWUzBB/view" }],
+      sources: [],
       drive: { fileId: "1OErFlnYP05rlYZ5VPxAjGVk-MUtWUzBB", title: "App Store Poster Prompt.pdf", modifiedTime: "2026-06-01T16:22:53.482Z" },
     },
     {
@@ -708,7 +709,7 @@ Around them are other fans in stadium seats, slightly blurred. Keep the crowd mi
 Add a realistic scoreboard graphic in the top corner, subtle broadcast compression, digital noise, bright stadium lighting, and imperfect live-TV framing. Telephoto sports camera look from the stands, not close-up, not selfie, not side angle, authentic televised soccer crowd shot, natural skin texture, no smoothing, 4K.`,
       tip: "얼굴 사진을 먼저 업로드한다. 팀을 K리그·KBO 구단으로 바꾸고 soccer를 baseball로 고치면 야구장 버전이 된다.",
       tags: ["이미지", "스포츠", "사실적", "밈", "참고 사진"],
-      sources: [{ name: "내 드라이브: Broadcast Cam Prompt.pdf", url: "https://drive.google.com/file/d/1AQEgrdsO7MGp8SiX8dLyoG1nvHXzQR2N/view" }],
+      sources: [],
       drive: { fileId: "1AQEgrdsO7MGp8SiX8dLyoG1nvHXzQR2N", title: "Broadcast Cam Prompt.pdf", modifiedTime: "2026-05-21T09:51:28.659Z" },
     },
     {
@@ -724,7 +725,7 @@ Add a realistic scoreboard graphic in the top corner, subtle broadcast compressi
 The attached product placed center stage on a translucent acrylic pedestal, surrounded by suspended {{색_예_lavender}} glass spheres and flowing liquid silk ribbons, monochromatic {{색_예_lavender}} gradient backdrop, luxury beauty campaign, premium {{분야_예_skincare}} advertising, cinematic studio lighting, high-end commercial photography, photorealistic product render, glossy reflections, luxury editorial aesthetic, ultra detailed, Unreal Engine 5, Octane Render, 8k masterpiece`,
       tip: "제품 사진을 먼저 업로드한다. 원본 모음의 '거울방' 장면으로 바꾸려면 둘째 문단을 'standing on mirrored acrylic floor, surrounded by tall mirror panels creating endless reflections, monochromatic room…'으로 쓴다. 핵심은 첫 문단(제품·로고 보존)이다.",
       tags: ["이미지", "광고", "제품 사진", "참고 사진", "화장품"],
-      sources: [{ name: "내 드라이브: Bubble Cosmic Silk – Luxury Ad Prompt Collection.pdf", url: "https://drive.google.com/file/d/1CSOrgqMVnuw7Hs1F9a5zeNN_Z2N_TZYW/view" }],
+      sources: [],
       drive: { fileId: "1CSOrgqMVnuw7Hs1F9a5zeNN_Z2N_TZYW", title: "Bubble Cosmic Silk – Luxury Ad Prompt Collection.pdf", modifiedTime: "2026-06-14T08:53:37.626Z" },
     },
     {
@@ -742,7 +743,7 @@ Top-down fashion beauty photography, female model looking directly upward, holdi
 Title: "{{광고_문구_예_SOFTNESS_LOOKS_GOOD}}"`,
       tip: "제품 사진을 먼저 업로드한다. 원본 모음의 다른 장면 — 물 위 원형 플랫폼에 누운 모델(제품을 한쪽 눈 위에), 거대한 제품들이 계단이 되어 모델이 올라가는 장면 — 도 둘째 문단만 바꿔 쓸 수 있다.",
       tags: ["이미지", "광고", "뷰티", "참고 사진", "화장품"],
-      sources: [{ name: "내 드라이브: Bubble Cosmic Silk – Luxury Ad Prompt Collection.pdf", url: "https://drive.google.com/file/d/1CSOrgqMVnuw7Hs1F9a5zeNN_Z2N_TZYW/view" }],
+      sources: [],
       drive: { fileId: "1CSOrgqMVnuw7Hs1F9a5zeNN_Z2N_TZYW", title: "Bubble Cosmic Silk – Luxury Ad Prompt Collection.pdf", modifiedTime: "2026-06-14T08:53:37.626Z" },
     },
     {
@@ -756,7 +757,7 @@ Title: "{{광고_문구_예_SOFTNESS_LOOKS_GOOD}}"`,
       prompt: `Black-and-white fashion casting contact sheet of {{인물_예_a_young_woman_from_the_uploaded_photo}} with {{머리_예_short_slicked-back_hair}}, arranged in a clean 2x2 grid of four close portrait frames against {{배경_예_a_plain_light_grey_wall}}, wearing {{의상_예_a_white_tank_top}} and {{액세서리_예_small_silver_hoop_earrings}}. Each frame shows a different expression and angle: {{표정_각도_예_neutral_front,_soft_smile_three-quarter,_serious_profile,_laughing_looking_down}}. Soft studio lighting, crisp monochrome contrast, natural skin texture, visible facial details, clean plain backdrop, subtle film grain, high-end editorial test shoot, minimal styling, intimate camera distance, professional portrait photography, aspect ratio 3:4.`,
       tip: "사진을 먼저 업로드한다. 원본은 대괄호 빈칸 6개였고 예시 값은 딸깍사전에서 채운 것이다.",
       tags: ["이미지", "인물 사진", "흑백", "그리드", "참고 사진"],
-      sources: [{ name: "내 드라이브: Casting Contact Sheet Prompt.pdf", url: "https://drive.google.com/file/d/133XXBrYRZngZU2anCMeksbTpxBIkELv-/view" }],
+      sources: [],
       drive: { fileId: "133XXBrYRZngZU2anCMeksbTpxBIkELv-", title: "Casting Contact Sheet Prompt.pdf", modifiedTime: "2026-06-07T15:53:56.878Z" },
     },
     {
@@ -791,7 +792,7 @@ Use soft diffused studio lighting, ultra-realistic textures, 50mm lens perspecti
 Every panel must depict the exact same person with identical facial features, clothing, proportions and styling. The final image should resemble an official production character sheet created for a AAA video game, Pixar-quality animation pipeline or luxury fashion campaign.`,
       tip: "얼굴이 또렷하고 머리 모양 전체가 보이는 고화질 사진 한 장이 가장 중요하다. 용도 예: football scouting(축구 선수 프로필·킥 동작), luxury executive(정장·발표 포즈), anime production(그림 캐릭터), creator(휴대폰 들고 촬영하는 포즈). 원본 가이드는 GPT Image·Gemini·Flux Kontext 등에서 쓸 수 있다고 한다.\n간단 버전(6면 턴어라운드, 인스타 캡처에서 합침): Character turnaround sheet of the person from the reference photo, six views: full body front, side and back + close-up front, side and back. Strictly keep 100% of face, hair, body, clothing and all details from the reference. Clean white background, consistent lighting.",
       tags: ["이미지", "캐릭터 시트", "일관성", "참고 사진", "게임"],
-      sources: [{ name: "내 드라이브: Character Sheet Master Guide.pdf", url: "https://drive.google.com/file/d/1T52dxkqAcVw_IMAadixn-qiM3QtOtHtD/view" }],
+      sources: [],
       drive: { fileId: "1T52dxkqAcVw_IMAadixn-qiM3QtOtHtD", title: "Character Sheet Master Guide.pdf", modifiedTime: "2026-08-01T04:32:21.238Z" },
     },
     {
@@ -824,9 +825,7 @@ MOOD: Precision. Iconic. Timeless engineering.
 Negative: low quality, distorted car, bad typography, messy composition, extra wheels, unrealistic reflections, blurry text, poor alignment, oversaturated colors, cartoon look, flat lighting, watermark, cluttered layout.`,
       tip: "두 원본 파일의 포르쉐 GT3 RS(라임·노랑)·페라리 F40 포스터를 차종·색·문구 빈칸으로 일반화했다. 페라리 원본은 어두운 배경 대신 크림색 면과 설계도·서킷 지도 그래픽을 깔았다 — 'faded engineering blueprints, racetrack map silhouettes, 90s magazine textures'를 배경에 추가하면 비슷해진다.",
       tags: ["이미지", "자동차", "포스터", "타이포그래피", "광고"],
-      sources: [
-        { name: "내 드라이브: ChatGPT Image 2.0 Poster Prompts.pdf", url: "https://drive.google.com/file/d/1iEq163-IWXtZO71QG1BA6dwKMaDRxPL7/view" },
-      ],
+      sources: [],
       drive: { fileId: "1iEq163-IWXtZO71QG1BA6dwKMaDRxPL7", title: "ChatGPT Image 2.0 Poster Prompts.pdf", modifiedTime: "2026-06-05T16:45:09.069Z" },
     },
     {
@@ -864,7 +863,7 @@ COMPOSITION FLOW: Upper frame → massive headline. Center → signature moment 
 CAMERA & RENDER: commercial product photography, medium format feel, 35–50mm lens, HDR commercial rendering, premium FMCG color grading.`,
       tip: "제품 사진을 업로드하면 실제 제품으로 나온다. 원본의 킷캣(초콜릿)·니베아 맨(세안제) 광고 두 편의 공통 구조를 빈칸으로 일반화했다. 세안제 예: 핵심 동작 'an instant refreshing cooling splash', 색 'deep aqua blue', 헤드라인 'STAY FRESH.'.",
       tags: ["이미지", "광고", "포스터", "제품 사진", "마케팅"],
-      sources: [{ name: "내 드라이브: ChatGPT Image 2.0 Poster Prompts.pdf", url: "https://drive.google.com/file/d/1iEq163-IWXtZO71QG1BA6dwKMaDRxPL7/view" }],
+      sources: [],
       drive: { fileId: "1iEq163-IWXtZO71QG1BA6dwKMaDRxPL7", title: "ChatGPT Image 2.0 Poster Prompts.pdf", modifiedTime: "2026-06-05T16:45:09.069Z" },
     },
     {
@@ -890,7 +889,7 @@ Style keywords: futuristic street fashion, avant-garde clothing design, Y2K grap
 Aspect ratio: 3:4.`,
       tip: "옷 사진을 올리고 '의상'을 'the outfit in the uploaded image'로 채우면 내 옷으로 만들 수 있다.",
       tags: ["이미지", "패션", "포스터", "매거진", "Y2K"],
-      sources: [{ name: "내 드라이브: ChatGPT Image 2.0 Poster Prompts.pdf", url: "https://drive.google.com/file/d/1iEq163-IWXtZO71QG1BA6dwKMaDRxPL7/view" }],
+      sources: [],
       drive: { fileId: "1iEq163-IWXtZO71QG1BA6dwKMaDRxPL7", title: "ChatGPT Image 2.0 Poster Prompts.pdf", modifiedTime: "2026-06-05T16:45:09.069Z" },
     },
     {
@@ -923,7 +922,7 @@ Mood: Fun. Youthful. Refreshing. Energetic. Viral beverage campaign energy.
 Style keywords: Korean commercial poster, K-pop ad aesthetic, Gen Z beverage campaign, glossy product photography, playful poster design, viral social media advertising, trendy convenience-store aesthetic, ultra-detailed 8K realism.`,
       tip: "음료 사진(과 인물 사진)을 먼저 업로드한다. 원본은 코카콜라 제로 예시였고 음료·색·문구를 빈칸으로 바꿨다.",
       tags: ["이미지", "광고", "음료", "K팝", "포스터"],
-      sources: [{ name: "내 드라이브: ChatGPT Image 2.0 Poster Prompts.pdf", url: "https://drive.google.com/file/d/1iEq163-IWXtZO71QG1BA6dwKMaDRxPL7/view" }],
+      sources: [],
       drive: { fileId: "1iEq163-IWXtZO71QG1BA6dwKMaDRxPL7", title: "ChatGPT Image 2.0 Poster Prompts.pdf", modifiedTime: "2026-06-05T16:45:09.069Z" },
     },
     {
@@ -963,7 +962,7 @@ RENDERING: Shot on Canon EOS R5, 85mm commercial food photography lens, ultra re
 Negative: low quality, blurry food, fake typography, AI text distortion, cartoon look, oversaturated colors, poor alignment, flat lighting, unrealistic food texture, messy composition, watermark, extra objects, bad shadows, cluttered layout.`,
       tip: "원본은 인도 루피(₹) 가격의 중식 세트였고 요리·메뉴·가격·문구를 빈칸으로 바꿨다. 한글 문구는 깨지기 쉬우니 영어로 만든 뒤 한글은 편집 앱에서 얹는 편이 깔끔하다.",
       tags: ["이미지", "광고", "음식", "포스터", "가게 홍보"],
-      sources: [{ name: "내 드라이브: ChatGPT Image 2.0 Poster prompt.pdf", url: "https://drive.google.com/file/d/1Z42fRUBMRWEbRRSn-qpbiqgzedIRMhiK/view" }],
+      sources: [],
       drive: { fileId: "1Z42fRUBMRWEbRRSn-qpbiqgzedIRMhiK", title: "ChatGPT Image 2.0 Poster prompt.pdf", modifiedTime: "2026-06-05T18:25:03.686Z" },
     },
     {
@@ -998,7 +997,7 @@ RENDERING: Shot on Sony A7R IV, 24mm cinematic lens, low-angle perspective, hype
 Negative: low quality, distorted faces, fake typography, blurry subject, cartoon style, messy composition, flat lighting, unrealistic debris, oversaturated colors, poor alignment, watermark, extra limbs, unrealistic perspective.`,
       tip: "주인공 사진을 올리고 '주인공'을 'the person from the uploaded image riding a motorbike'처럼 채우면 내가 튀어나온다. 원본의 아이들 옷 묘사(파란 자전거·주황 티셔츠 등)는 줄였다.",
       tags: ["이미지", "광고", "포스터", "액션", "합성"],
-      sources: [{ name: "내 드라이브: ChatGPT Image 2.0 Poster prompt.pdf", url: "https://drive.google.com/file/d/1Z42fRUBMRWEbRRSn-qpbiqgzedIRMhiK/view" }],
+      sources: [],
       drive: { fileId: "1Z42fRUBMRWEbRRSn-qpbiqgzedIRMhiK", title: "ChatGPT Image 2.0 Poster prompt.pdf", modifiedTime: "2026-06-05T18:25:03.686Z" },
     },
     {
@@ -1026,7 +1025,7 @@ Photography style: shot on a professional medium telephoto lens, shallow depth o
 The overall image should feel like a luxury black-and-white campaign for strategy, power, intelligence, and dominance — cinematic, emotionally rich, ultra realistic, timeless, elegant, and visually addictive. 4:5 portrait composition.`,
       tip: "원본은 사진 2장(내 얼굴 + 원하는 옷 스타일)을 함께 올리라고 한다. 옷 사진을 올렸다면 '의상'을 'the outfit from the second uploaded image'로 채운다. 원본의 SNS 홍보 문구는 뺐다.",
       tags: ["이미지", "인물 사진", "흑백", "화보", "참고 사진"],
-      sources: [{ name: "내 드라이브: Chess Portrait Prompt.pdf", url: "https://drive.google.com/file/d/12W_Ea1MFxCmWvKP35WuFJ5gwOgHA0Iwg/view" }],
+      sources: [],
       drive: { fileId: "12W_Ea1MFxCmWvKP35WuFJ5gwOgHA0Iwg", title: "Chess Portrait Prompt.pdf", modifiedTime: "2026-06-06T08:41:19.489Z" },
     },
     {
@@ -1056,7 +1055,7 @@ Photography style: ultra-realistic photography, cinematic storytelling, aerial p
 Negative Prompt: sad expression, crying, tears, heartbreak, grief, depression, loneliness, anger, despair, fear, panic, dark atmosphere, horror, melancholic mood, tragic storytelling, blurry face, distorted face, low quality, unrealistic anatomy, cartoon, anime style, duplicate limbs, deformed hands, fake smile, exaggerated emotions, oversaturated colors, gloomy sky, storm clouds.`,
       tip: "얼굴 사진을 먼저 업로드한다. 외형 묘사보다 '감정 서사'를 길게 쓴 게 특징이다 — 표정을 원하는 대로 끌어내고 싶을 때 참고할 만한 작성법.",
       tags: ["이미지", "인물 사진", "시네마틱", "감성", "참고 사진"],
-      sources: [{ name: "내 드라이브: Cinematic Skydiving Poster Prompt.pdf", url: "https://drive.google.com/file/d/1wEwu8YoGb3MOz5WbBzEvymKtWuGIMLuB/view" }],
+      sources: [],
       drive: { fileId: "1wEwu8YoGb3MOz5WbBzEvymKtWuGIMLuB", title: "Cinematic Skydiving Poster Prompt.pdf", modifiedTime: "2026-06-07T00:55:32.942Z" },
     },
 
@@ -1074,7 +1073,7 @@ Negative Prompt: sad expression, crying, tears, heartbreak, grief, depression, l
 NEGATIVE: official logos, real player likenesses, incorrect flag, messy text, cartoon smoke, distorted faces, watermark.`,
       tip: "사진 업로드 없이 쓴다. 상징은 그 나라를 떠올리게 하는 동물·문양이 잘 나온다.",
       tags: ["이미지", "스포츠", "포스터", "응원", "시네마틱"],
-      sources: [{ name: "내 드라이브: Cinematic World Cup Smoke Poster Prompt.pdf", url: "https://drive.google.com/file/d/1K_G6xoigEWKGu5IlwH3V3SFz3vinwS62/view" }],
+      sources: [],
       drive: { fileId: "1K_G6xoigEWKGu5IlwH3V3SFz3vinwS62", title: "Cinematic World Cup Smoke Poster Prompt.pdf", modifiedTime: "2026-06-10T16:20:56.706Z" },
     },
     {
@@ -1092,7 +1091,7 @@ Style: dreamy, ethereal, surreal, cinematic. Lighting: natural sunlight, soft gl
 Add subtle cloud layers around and within the face for a seamless blend. Background should be a clean blue sky with soft cloud gradients. High resolution, ultra-realistic cloud texture, smooth blending, no text, no watermark.`,
       tip: "정면 얼굴 사진을 먼저 업로드한다.",
       tags: ["이미지", "초현실", "구름", "참고 사진"],
-      sources: [{ name: "내 드라이브: Cloud Composition Poster Prompt.pdf", url: "https://drive.google.com/file/d/1S8D8YIWPWQUpwLoUUxte8kJdIVXGC9cK/view" }],
+      sources: [],
       drive: { fileId: "1S8D8YIWPWQUpwLoUUxte8kJdIVXGC9cK", title: "Cloud Composition Poster Prompt.pdf", modifiedTime: "2026-05-20T23:10:06.229Z" },
     },
     {
@@ -1106,7 +1105,7 @@ Add subtle cloud layers around and within the face for a seamless blend. Backgro
       prompt: `Ultra-detailed cinematic fantasy scene inside a messy teenage bedroom filled with comic book posters, scattered clothes, gaming accessories, and warm ambient lighting. A gigantic illustrated comic book matching {{캐릭터_예_the_person_in_the_uploaded_image_as_a_superhero}} leans open against the wall, its massive detailed pages filled with dramatic artwork, symbols, environments, and storytelling elements connected to the character. Tearing through a jagged ripped hole in the center of the page, the character suddenly steps out into the real world. The character wears authentic clothing, armor, accessories, and visual details accurate to their identity and era. Their face shows a shocked, wide-eyed surprised expression, mouth slightly open in disbelief as they react to the modern bedroom surroundings. Dynamic mid-step pose emerging from the torn comic page, flying paper fragments, cinematic depth of field, realistic textures, dramatic shadows, highly detailed costume design, blending comic-book illustration with hyper-realistic photography, immersive storytelling atmosphere, ultra-realistic, 8k, vertical composition. Name: {{표지_이름_예_Selena}}`,
       tip: "내 사진을 올리면 내가 만화책에서 나온다. 사진 없이 캐릭터 이름(예: a medieval knight)만 써도 된다. 이름은 만화책 표지 제목으로 들어간다.",
       tags: ["이미지", "합성", "만화", "포스터", "참고 사진"],
-      sources: [{ name: "내 드라이브: Comic Book Poster Prompt.pdf", url: "https://drive.google.com/file/d/1vqaCmAnDV-Ky4xUK_onvXuk0SVYZ0fad/view" }],
+      sources: [],
       drive: { fileId: "1vqaCmAnDV-Ky4xUK_onvXuk0SVYZ0fad", title: "Comic Book Poster Prompt.pdf", modifiedTime: "2026-05-31T13:36:09.624Z" },
     },
     {
@@ -1120,7 +1119,7 @@ Add subtle cloud layers around and within the face for a seamless blend. Backgro
       prompt: `Use the uploaded image as your main reference point. Keep the same pose, facial features, proportions, and composition of the person. Turn the image into a hand-drawn illustration on lined notepad paper. The character should look like a detailed drawing in colored pencil and ink with cross-hatching and shading of the sketch. Add comic book-style drawings and notes around the character, such as arrows, doodles, "{{낙서_문구_예_WOW}}", "{{낙서_문구2_예_COOL!}}" and design notes. Circle the character with the smooth red-yellow glow of the sketch. Keep the concentrated composition of the portrait and the proportions of the whole body, as in the original photo. The style should be similar to a conceptual drawing from a designer sketchbook: playful doodles, rough lines, warm tones, high detail. Concept art for a sketchbook, drawings of characters on sheets of paper, illustrations with colored pencils, paper backgrounds for a notebook, design notes made by hand. Aspect ratio {{비율_예_3:4}}.`,
       tip: "전신이 나온 사진이 잘 어울린다.",
       tags: ["이미지", "스케치", "일러스트", "참고 사진"],
-      sources: [{ name: "내 드라이브: Comic-Style Notepad Poster Prompt.pdf", url: "https://drive.google.com/file/d/1wgl56cSeBhh7umYKDN_sg7unj_ottQvO/view" }],
+      sources: [],
       drive: { fileId: "1wgl56cSeBhh7umYKDN_sg7unj_ottQvO", title: "Comic-Style Notepad Poster Prompt.pdf", modifiedTime: "2026-06-26T05:47:49.910Z" },
     },
     {
@@ -1134,7 +1133,7 @@ Add subtle cloud layers around and within the face for a seamless blend. Backgro
       prompt: `An illustration in a clean, modern, flat-color digital art style, based on the person in the uploaded image. The scene depicts a relaxed {{인물_예_woman}} sitting on a low balcony wall, background text '{{이름}}', looking out at the sky. Wearing {{의상_예_a_loose-fitting_black_t-shirt,_black_loose_trousers,_and_modern_white_and_black_sneakers}}. Beside them are two terracotta pots filled with vibrant orange flowers. The background shows a calm blue sky with soft, stylized white clouds. The lighting is warm and golden, casting distinct, crisp shadows. The overall aesthetic is minimalist, trendy, and peaceful with a balanced color palette of black, teal, and bright orange. 4:5 aspect ratio.`,
       tip: "사진을 먼저 업로드한다. 원본의 남성용(빨간 티셔츠)·여성용(검은 티셔츠)을 인물·의상 빈칸으로 합쳤다.",
       tags: ["이미지", "일러스트", "플랫 디자인", "참고 사진"],
-      sources: [{ name: "내 드라이브: Contemporary illustration Portrait Prompt.pdf", url: "https://drive.google.com/file/d/1OSCTUoDp5WD_LN2wrEJhwHH8p2WkucHY/view" }],
+      sources: [],
       drive: { fileId: "1OSCTUoDp5WD_LN2wrEJhwHH8p2WkucHY", title: "Contemporary illustration Portrait Prompt.pdf", modifiedTime: "2026-07-22T02:10:58.249Z" },
     },
     {
@@ -1148,7 +1147,7 @@ Add subtle cloud layers around and within the face for a seamless blend. Backgro
       prompt: `Convert the subject into a high-contrast vector art style, monochrome black and white portrait with sharp cel-shading. Features vibrant {{네온_색_예_red}} neon rim lighting highlighting the hair and shoulders. The subject should wear {{의상_예_an_open_dark_button-up_shirt_over_a_white_tee,_a_minimalist_square_pendant_chain_necklace}}. Set against a pure black background, dramatic comic book illustration, clean vector lines, edgy modern aesthetic.`,
       tip: "상반신 사진을 먼저 업로드한다. 네온 색만 바꿔도 분위기가 크게 달라진다.",
       tags: ["이미지", "벡터", "흑백", "네온", "참고 사진"],
-      sources: [{ name: "내 드라이브: Dark Mode Maverick Poster Prompt.pdf", url: "https://drive.google.com/file/d/1xoktB13b2driKtNgyup2x-lXKwBEhN-x/view" }],
+      sources: [],
       drive: { fileId: "1xoktB13b2driKtNgyup2x-lXKwBEhN-x", title: "Dark Mode Maverick Poster Prompt.pdf", modifiedTime: "2026-06-08T21:04:50.548Z" },
     },
     {
@@ -1170,7 +1169,7 @@ Very natural face, realistic skin texture, editorial fashion photography, shallo
 Inspired by cinematic analog photography, arthouse film stills, nostalgic European cinema, imperfect emotional realism.`,
       tip: "얼굴이 잘 보이는 사진을 먼저 업로드한다. 원본 가이드의 프롬프트 3개(기본·남성·여성 슬픈 버전)와 마지막 '추가 문장'을 합쳤다. 피할 것: 지나치게 선명한 피부, 밝은 현대식 방, 인플루언서 포즈, HDR, 네온 조명. 비율은 인스타 4:5, 릴스 9:16.",
       tags: ["이미지", "인물 사진", "필름 감성", "빈티지", "참고 사진"],
-      sources: [{ name: "내 드라이브: Dark Vintage Cinematic Aesthetic.pdf", url: "https://drive.google.com/file/d/1EaDJmvd4AMPA4oq4OeBb8CTtV7kbNftf/view" }],
+      sources: [],
       drive: { fileId: "1EaDJmvd4AMPA4oq4OeBb8CTtV7kbNftf", title: "Dark Vintage Cinematic Aesthetic.pdf", modifiedTime: "2026-06-05T15:21:11.574Z" },
     },
     {
@@ -1190,7 +1189,7 @@ Lighting: soft, even, diffused studio lighting, no harsh shadows, high-key gray 
 Style keywords: photo-doodle hybrid, mixed media illustration, minimalist line art overlay, soft studio photography, high-key lighting, playful affectionate mood, clean gray background, 4:5 aspect ratio.`,
       tip: "얼굴 사진을 먼저 업로드한다.",
       tags: ["이미지", "낙서", "합성", "귀여움", "참고 사진"],
-      sources: [{ name: "내 드라이브: Doodle Companion Poster Prompt.pdf", url: "https://drive.google.com/file/d/1UN48cpecnppZj0N0xnV3oxaaJO3CCLgb/view" }],
+      sources: [],
       drive: { fileId: "1UN48cpecnppZj0N0xnV3oxaaJO3CCLgb", title: "Doodle Companion Poster Prompt.pdf", modifiedTime: "2026-07-06T02:35:43.521Z" },
     },
     {
@@ -1204,7 +1203,7 @@ Style keywords: photo-doodle hybrid, mixed media illustration, minimalist line a
       prompt: `MODERN EDITORIAL COLLAGE POSTER DESIGN. THE BACKGROUND FEATURES FOUR STACKED ROUNDED PANELS FILLED WITH BLACK AND WHITE CINEMATIC PORTRAITS OF A STYLISH YOUNG {{인물_예_WOMAN}} FROM THE UPLOADED IMAGE IN DIFFERENT FASHION POSES. OVERLAYED IN THE FOREGROUND IS A HIGH-QUALITY FULL-COLOR CUTOUT OF THE SAME PERSON WEARING {{의상_예_A_WHITE_OVERSIZED_SHIRT_WITH_BLACK_PANTS_AND_SUNGLASSES}}, STRIKING A CONFIDENT FASHION POSE. CLEAN MINIMAL DESIGN, NO TEXT, NO TYPOGRAPHY, NO LETTERS, SOFT SHADOWS, DEPTH LAYERING, HIGH CONTRAST LIGHTING, PREMIUM MAGAZINE STYLE, ULTRA REALISTIC, 8K, PROFESSIONAL POSTER COMPOSITION.`,
       tip: "사진을 먼저 업로드한다. 원본의 여성용(흰 셔츠)·남성용(빨간 셔츠)을 인물·의상 빈칸으로 합쳤다. 컬러 옷을 한 가지 강한 색으로 하면 흑백 배경과 대비가 산다.",
       tags: ["이미지", "콜라주", "패션", "포스터", "참고 사진"],
-      sources: [{ name: "내 드라이브: Editorial Collage Poster Prompt.pdf", url: "https://drive.google.com/file/d/1Fjek6D4SscxPo6Ma0BcnFJM-Px9wcE8l/view" }],
+      sources: [],
       drive: { fileId: "1Fjek6D4SscxPo6Ma0BcnFJM-Px9wcE8l", title: "Editorial Collage Poster Prompt.pdf", modifiedTime: "2026-06-05T14:19:21.490Z" },
     },
 
@@ -1220,7 +1219,7 @@ Style keywords: photo-doodle hybrid, mixed media illustration, minimalist line a
       prompt: `Create a luxury editorial name collage using the uploaded reference photo as the likeness guide. Spell the name: {{이름_예_MINJI}}. Use large, bold, clean block letters centered on a black background. Make the letters photo-filled cutouts with a glowing {{테두리_색_예_neon_blue}} outline. The background should be the {{국기_예_South_Korean}} flag with subtle velvet, satin, smoke, or soft spotlight texture.`,
       tip: "사진을 먼저 업로드한다. 이름은 영문 대문자가 가장 정확하다. 글자 수가 짧을수록 사진이 잘 보인다.",
       tags: ["이미지", "타이포그래피", "콜라주", "이름", "참고 사진"],
-      sources: [{ name: "내 드라이브: Editorial Name Collage Prompt.pdf", url: "https://drive.google.com/file/d/1K5fVIBQuwKJjX8K9ssGPuszYhQ0y3ZcM/view" }],
+      sources: [],
       drive: { fileId: "1K5fVIBQuwKJjX8K9ssGPuszYhQ0y3ZcM", title: "Editorial Name Collage Prompt.pdf", modifiedTime: "2026-06-03T13:48:13.795Z" },
     },
     {
@@ -1246,7 +1245,7 @@ Quality/photorealism: photo raw style, Sony A7R look, ultra photorealistic, high
 Negative prompt: face change, identity drift, different makeup, different hair, any face covering on either person, balaclava/mask/bandana, outfit change, wrong accessories, extra fingers/limbs, warped hands, floating, mismatched shadows, blur, plastic skin, CGI look, text, watermark, UI, logos.`,
       tip: "두 사람의 얼굴 사진을 각각 업로드한다. 원본은 특정 의상(고양이 귀 비니·초커 등)을 길게 지정했는데 '의상' 빈칸 하나로 줄였다. 건물을 롯데월드타워 등으로 바꿀 수 있다.",
       tags: ["이미지", "셀카", "커플", "합성", "참고 사진"],
-      sources: [{ name: "내 드라이브: Empire State Selfie Prompt.pdf", url: "https://drive.google.com/file/d/1E5X1KYJGHLYbNEILQk1r_jQgu8NS-d7B/view" }],
+      sources: [],
       drive: { fileId: "1E5X1KYJGHLYbNEILQk1r_jQgu8NS-d7B", title: "Empire State Selfie Prompt.pdf", modifiedTime: "2026-07-05T03:25:57.599Z" },
     },
     {
@@ -1266,7 +1265,7 @@ Style: professional, minimal, emotional photography, focusing on feelings and vi
 Make the picture look so real, like a real photoshoot. Keep my original features without changing. Photo size 4:5.`,
       tip: "지금 얼굴 사진을 업로드한다. 어릴 적 사진도 함께 올리면 아이 얼굴이 더 닮는다.",
       tags: ["이미지", "인물 사진", "감성", "회고", "참고 사진"],
-      sources: [{ name: "내 드라이브: Eternal Legacy Prompt.pdf", url: "https://drive.google.com/file/d/1HZBOMk_akNoAvvzZDRaDRL78U3EkcCPf/view" }],
+      sources: [],
       drive: { fileId: "1HZBOMk_akNoAvvzZDRaDRL78U3EkcCPf", title: "Eternal Legacy Prompt.pdf", modifiedTime: "2026-05-20T23:11:42.161Z" },
     },
     {
@@ -1299,7 +1298,7 @@ Make the picture look so real, like a real photoshoot. Keep my original features
 }`,
       tip: "전신 사진을 먼저 업로드한다. 여성이면 의상 예: a structured blazer with a tailored dress. 빈칸 값에 큰따옴표를 넣지 않는다(JSON).",
       tags: ["이미지", "패션", "스케치", "합성", "JSON 프롬프트"],
-      sources: [{ name: "내 드라이브: Fashion Flat-Lay Composition Prompt.pdf", url: "https://drive.google.com/file/d/1uF5xgKqRjfCTFhGo2HpYHyFjnVdhKhKA/view" }],
+      sources: [],
       drive: { fileId: "1uF5xgKqRjfCTFhGo2HpYHyFjnVdhKhKA", title: "Fashion Flat-Lay Composition Prompt.pdf", modifiedTime: "2026-06-30T04:52:56.953Z" },
     },
     {
@@ -1340,7 +1339,7 @@ Create:
 Keep everything consistent so every future campaign belongs to the same universe.`,
       tip: "ChatGPT·Claude 같은 대화형 AI에 먼저 쓴다. 원본 가이드의 순서: 브랜드 전략 → 모델 시트(앞·옆·뒤) → 가방 디자인 시트 → 소재 보드 → 색상표 → 액세서리 시트 → 가이드라인 보드 → 캠페인 이미지. 다음 단계는 '거대 오브제 초현실 패션 캠페인' 카드.",
       tags: ["브랜딩", "기획", "크리에이티브 디렉션", "역할 부여", "세계관"],
-      sources: [{ name: "내 드라이브: Fashion Giant Prompt .pdf", url: "https://drive.google.com/file/d/1RV_QlB6RY4Hx2Wdfjkoy4wRzW_1Pm9MR/view" }],
+      sources: [],
       drive: { fileId: "1RV_QlB6RY4Hx2Wdfjkoy4wRzW_1Pm9MR", title: "Fashion Giant Prompt .pdf", modifiedTime: "2026-07-06T08:52:28.960Z" },
     },
     {
@@ -1358,7 +1357,7 @@ Luxury surreal fashion campaign, hyperreal Hollywood CGI, impossible but believa
 Color booster: rich blush pinks, saturated sage greens, vibrant editorial color grading, premium luxury color science, bright cinematic blue sky, crisp white clouds, glossy highlights, clean whites, vivid but elegant colors, high dynamic range, premium magazine finish, subtle Kodak warmth.`,
       tip: "장면만 바꾸고 아래 두 문단(공통 스타일·색 보정)은 그대로 둬야 시리즈가 일관된다. 원본의 20개 장면 중 예: 집채만 한 분홍 복숭아 위에 앉은 모델 / 8m 분홍 알을 깨고 걸어 나오는 모델 / 건물 크기 핸드백 모서리에 걸터앉은 모델 / 거울 같은 물 위에 선 모델과 떠 있는 복숭아. 같은 모델 사진을 계속 업로드하면 인물도 고정된다.",
       tags: ["이미지", "패션", "초현실", "캠페인", "시리즈"],
-      sources: [{ name: "내 드라이브: Fashion Giant Prompt .pdf", url: "https://drive.google.com/file/d/1RV_QlB6RY4Hx2Wdfjkoy4wRzW_1Pm9MR/view" }],
+      sources: [],
       drive: { fileId: "1RV_QlB6RY4Hx2Wdfjkoy4wRzW_1Pm9MR", title: "Fashion Giant Prompt .pdf", modifiedTime: "2026-07-06T08:52:28.960Z" },
     },
     {
@@ -1393,7 +1392,7 @@ The background should complement the visual identity of {{국가대표_예_South
 Modern, trendy, luxurious, collectible, social-media-worthy. Ultra-detailed realistic rendering, premium cinematic lighting, razor-sharp textures, professional sports graphic design quality, 8K.`,
       tip: "사진을 먼저 업로드한다. 원본 제목의 'FIFA' 상표 표현은 일반적인 '축구 트레이딩 카드'로 바꿨다.",
       tags: ["이미지", "스포츠", "축구", "캐릭터 카드", "참고 사진"],
-      sources: [{ name: "내 드라이브: FIFA Trading Card Poster Prompt.pdf", url: "https://drive.google.com/file/d/1hDnSp5l2aINakZD-bRMtOR-beSlv84sk/view" }],
+      sources: [],
       drive: { fileId: "1hDnSp5l2aINakZD-bRMtOR-beSlv84sk", title: "FIFA Trading Card Poster Prompt.pdf", modifiedTime: "2026-06-04T05:27:02.832Z" },
     },
     {
@@ -1411,7 +1410,7 @@ Include generic unbranded soccer accessories (such as a ball, cones, shin guards
 Use a modern collectible toy aesthetic with glossy blister plastic, matte cardboard backing, polished vinyl textures, injection-molded plastic texture. Molded plastic hair with chunky sculpted grooves, not individual strands. Realistic reflections with soft specular highlights, and a premium shelf-ready look. High-realism digital render, aspect ratio 9:16.`,
       tip: "사진을 먼저 업로드한다. 실제 팀·브랜드 로고를 피하도록 원본이 이미 잘 설계돼 있다.",
       tags: ["이미지", "피규어", "축구", "패키지", "참고 사진"],
-      sources: [{ name: "내 드라이브: Football Collectible Toy Prompt.pdf", url: "https://drive.google.com/file/d/1xtlC0ucgpv2SqdlDL42GKSbGbZ2YT6v9/view" }],
+      sources: [],
       drive: { fileId: "1xtlC0ucgpv2SqdlDL42GKSbGbZ2YT6v9", title: "Football Collectible Toy Prompt.pdf", modifiedTime: "2026-06-14T09:06:00.639Z" },
     },
     {
@@ -1446,7 +1445,7 @@ LIGHTING: soft daylight, muted contrast, realistic reflections, subtle shadows, 
 DO NOT: distort the UI, replace system fonts, create fantasy interface elements, flatten the collage, make it look like a poster.`,
       tip: "전신 패션 사진을 올리면 효과가 잘 산다. 원본의 반복 강조 문장을 줄였다.",
       tags: ["이미지", "콜라주", "패션", "입체 효과", "참고 사진"],
-      sources: [{ name: "내 드라이브: Frame Break Effect Collage Prompt.pdf", url: "https://drive.google.com/file/d/1kq6KfcClNLv495twvdCUavcs-_TaXiXx/view" }],
+      sources: [],
       drive: { fileId: "1kq6KfcClNLv495twvdCUavcs-_TaXiXx", title: "Frame Break Effect Collage Prompt.pdf", modifiedTime: "2026-06-05T05:17:58.055Z" },
     },
     {
@@ -1460,7 +1459,7 @@ DO NOT: distort the UI, replace system fonts, create fantasy interface elements,
       prompt: `Create a hyper-realistic photograph of a hand gently holding a transparent gashapon capsule toy. Inside the capsule is an ultra-cute chibi 3D figurine version of the person in the uploaded photo — big head, tiny body, glossy anime-figure finish, same hairstyle, same outfit, same facial features preserved perfectly. The figurine sits in a natural pose on a small round base inside the capsule. The capsule is clear with a {{캡슐_색_예_soft_pink}} top half. Background is softly blurred (bokeh) showing a bright, clean pastel-toned room or toy store shelf. Lighting is soft studio-quality, showing reflections on the capsule surface. The overall mood is cute, collectible, and Instagram-worthy. The person's identity must be 100% recognizable in the chibi figurine.`,
       tip: "전신 사진을 올리면 옷까지 닮는다.",
       tags: ["이미지", "피규어", "치비", "귀여움", "참고 사진"],
-      sources: [{ name: "내 드라이브: Gashapon Capsule Chibi Prompt.pdf", url: "https://drive.google.com/file/d/1ims7DTm7s0tIux2R6wr00eJuKoLqNJIV/view" }],
+      sources: [],
       drive: { fileId: "1ims7DTm7s0tIux2R6wr00eJuKoLqNJIV", title: "Gashapon Capsule Chibi Prompt.pdf", modifiedTime: "2026-05-20T23:08:06.008Z" },
     },
     {
@@ -1474,7 +1473,7 @@ DO NOT: distort the UI, replace system fonts, create fantasy interface elements,
       prompt: `A close-up, hyper-realistic photograph of a tiny artist sitting on a stool and painting {{그림_예_a_portrait_of_the_person_in_the_uploaded_photo}} on a giant human fingernail. The miniature painter holds a round palette and a thin brush, carefully recreating the soft lighting and detailed brushwork of a classic masterpiece. The nail surface is smooth and glossy, and the background is softly blurred to emphasize the intricate scene.`,
       tip: "사진을 올리면 손톱 위 그림이 내 초상이 된다. 사진 없이 'the Mona Lisa' 같은 명화 이름을 넣어도 된다.",
       tags: ["이미지", "미니어처", "초현실", "접사"],
-      sources: [{ name: "내 드라이브: Giant Human Fingernail Portrait Prompt.pdf", url: "https://drive.google.com/file/d/1a3GqgQEeER4uJvGQlVEnPhG2cGM_h1Kh/view" }],
+      sources: [],
       drive: { fileId: "1a3GqgQEeER4uJvGQlVEnPhG2cGM_h1Kh", title: "Giant Human Fingernail Portrait Prompt.pdf", modifiedTime: "2026-07-04T15:10:15.659Z" },
     },
 
@@ -1496,7 +1495,7 @@ Hundreds of tourists gather nearby photographing the giant with smartphones. Rea
 No destruction, no panic, no fantasy magic. The scene should feel like a once-in-a-lifetime tourist event captured by a professional travel photographer.`,
       tip: "사진을 먼저 업로드한다. 행동 예(원본): 빅벤 옆에서 김 나는 종이컵 커피 / 타임스스퀘어 빌딩에 기대 피자 조각을 카메라 쪽으로 내밀기 / 비 오는 시부야 교차로에 쪼그려 앉아 막대사탕 내밀기 / 루브르 피라미드 옆 받침대에 앉기. 비결: 거인이 늘 바닥·지붕에 닿아 있고, 군중이 '사진 찍는' 반응을 하며, 카메라는 땅 높이.",
       tags: ["이미지", "합성", "여행", "초현실", "참고 사진"],
-      sources: [{ name: "내 드라이브: Giant World Prompt Guide.pdf", url: "https://drive.google.com/file/d/1O2vyN5D7poBWu7t8-1_-lB_DCLp2r-uS/view" }],
+      sources: [],
       drive: { fileId: "1O2vyN5D7poBWu7t8-1_-lB_DCLp2r-uS", title: "Giant World Prompt Guide.pdf", modifiedTime: "2026-07-04T16:49:12.945Z" },
     },
     {
@@ -1512,7 +1511,7 @@ No destruction, no panic, no fantasy magic. The scene should feel like a once-in
 An ultra-detailed digital collage poster featuring a person based on the uploaded reference photo as the main focal point, realistically stepping out from an expansive map-navigation-app-inspired environment. The background contains detailed city maps of the location, route paths, location pins, navigation arrows, destination cards, traffic indicators, satellite views, and travel information panels layered across the composition. Additional portrait snapshots display matching views of the subject without altering the facial structure of the uploaded reference photo. Bright daylight illumination, realistic map textures, dimensional interface layers, travel-inspired storytelling, highly detailed digital elements, premium collage composition, immersive navigation theme, realistic perspective, commercial-quality poster artwork, 8K resolution.`,
       tip: "사진을 먼저 업로드한다. 원본은 'Google Maps-inspired'라고 썼다 — 그대로 넣으면 익숙한 지도 앱 화면에 더 가까워진다.",
       tags: ["이미지", "여행", "콜라주", "지도", "참고 사진"],
-      sources: [{ name: "내 드라이브: Google Maps Collage Poster Prompt.pdf", url: "https://drive.google.com/file/d/1yx4d-e0wCJHyZdY-yeNGw3dYTm8R1JWN/view" }],
+      sources: [],
       drive: { fileId: "1yx4d-e0wCJHyZdY-yeNGw3dYTm8R1JWN", title: "Google Maps Collage Poster Prompt.pdf", modifiedTime: "2026-06-03T08:27:11.910Z" },
     },
     {
@@ -1542,7 +1541,7 @@ DETAILS: Bold title area at upper center reading "{{제목_예_VICE_STORIES}}". 
 STYLE EXCLUSIONS: photorealistic live-action photography, anime cartooning, flat icon vector art, vintage film treatments, plastic toy or chibi styles.`,
       tip: "전신 사진을 먼저 업로드한다. 원본은 특정 게임(GTA VI) 공식 로고를 그대로 넣으라고 했는데, 상표 로고 대신 내가 정한 제목을 넣도록 바꿨다.",
       tags: ["이미지", "게임", "포스터", "일러스트", "참고 사진"],
-      sources: [{ name: "내 드라이브: GTA VI Poster Style Prompt.pdf", url: "https://drive.google.com/file/d/1l_efybrFEgCQSFVIIw4i9ab_0GOgJpzh/view" }],
+      sources: [],
       drive: { fileId: "1l_efybrFEgCQSFVIIw4i9ab_0GOgJpzh", title: "GTA VI Poster Style Prompt.pdf", modifiedTime: "2026-05-20T23:12:48.292Z" },
     },
     {
@@ -1564,7 +1563,7 @@ Add glowing {{글자_색_예_red}} projected text across the face, neck and clot
 High contrast shadows, subtle bloom effect, moody atmosphere, cinematic color grading, masterpiece quality.`,
       tip: "정면·옆·위·아래 등 각도가 다른 사진 3~8장을 함께 올리면 얼굴이 가장 정확하다. 장소 예: 지하철역, 밤의 카페, 폭우 속, 네온 골목, 옥상, 호텔 복도. 얼굴이 달라지면 'Match the person's face exactly to the uploaded reference images. Prioritize identity consistency over artistic changes.'를 덧붙인다. 원본은 기본 초상을 먼저 만들고 그 위에 투사 효과를 편집하는 2단계도 소개한다.",
       tags: ["이미지", "인물 사진", "시네마틱", "빛 효과", "참고 사진"],
-      sources: [{ name: "내 드라이브: How To Create This Style Using Your Own Reference Photos in ChatGPT.pdf", url: "https://drive.google.com/file/d/1ve-1dlHQ0sxF4tk1bIGUFLNUBpYZBH7K/view" }],
+      sources: [],
       drive: { fileId: "1ve-1dlHQ0sxF4tk1bIGUFLNUBpYZBH7K", title: "How To Create This Style Using Your Own Reference Photos in ChatGPT.pdf", modifiedTime: "2026-06-10T04:51:12.505Z" },
     },
     {
@@ -1592,7 +1591,7 @@ Design the layout like a professional tourism campaign. Include:
 Ultra realistic photography, travel advertising campaign, masterpiece quality, luxury tourism poster, 4:5 vertical format.`,
       tip: "좋은 참고 사진: 허리 위, 옆이나 먼 곳을 보는 자연스러운 표정, 깔끔한 배경. 셀카·선글라스·여러 명이 나온 사진은 피한다. 같은 사진으로 여행지만 바꾸면 인물이 일정한 시리즈가 된다. 태그라인 예: DUBAI — BEYOND THE HORIZON / PORTUGAL — WHERE STORIES STAY.",
       tags: ["이미지", "여행", "이중노출", "포스터", "참고 사진"],
-      sources: [{ name: "내 드라이브: How To Create Viral AI Travel Posters With ChatGPT (Complete Guide).pdf", url: "https://drive.google.com/file/d/1mdOGVi8_udtdB8B6IAsN20lOpWY3Rrlf/view" }],
+      sources: [],
       drive: { fileId: "1mdOGVi8_udtdB8B6IAsN20lOpWY3Rrlf", title: "How To Create Viral AI Travel Posters With ChatGPT (Complete Guide).pdf", modifiedTime: "2026-06-05T14:59:03.672Z" },
     },
     {
@@ -1606,7 +1605,7 @@ Ultra realistic photography, travel advertising campaign, masterpiece quality, l
       prompt: `A surreal conceptual digital artwork of a {{인물_예_woman}}'s side-profile portrait entirely formed by thousands of tiny human figures standing closely together, based on the person in the uploaded picture. The crowd seamlessly shapes the face, hair, neck, and shoulders, with individual people visible in different clothing colors and poses. Some people appear to be walking outward from the silhouette, creating a dynamic dissolving effect. The scene is viewed from a slightly elevated angle on a clean white background with dramatic long shadows cast across the ground by warm directional sunlight. The composition is minimalistic yet highly detailed, symbolizing collective identity, society, and human connection. Ultra-realistic, cinematic lighting, intricate crowd details, photorealistic textures, soft neutral tones, high depth of field, 8K resolution, conceptual art style, masterpiece quality. In the bottom left corner add a small triangle with a stylized "I" inside it and the text "{{점_찍은_이름_예_P.A.I.G.E}}" beneath it. Keep the face 100% same as in the uploaded picture.`,
       tip: "옆모습 사진이 가장 잘 나온다. 원본 남성용·여성용은 외모 묘사(턱선, 안경 등)만 달라서, 묘사 대신 업로드 사진을 따르도록 합쳤다.",
       tags: ["이미지", "초현실", "개념 아트", "군중", "참고 사진"],
-      sources: [{ name: "내 드라이브: Human Portrait Prompt.pdf", url: "https://drive.google.com/file/d/1N-Owhp7_gP7e7Wz-nJ6THjORs7luPYea/view" }],
+      sources: [],
       drive: { fileId: "1N-Owhp7_gP7e7Wz-nJ6THjORs7luPYea", title: "Human Portrait Prompt.pdf", modifiedTime: "2026-05-20T23:10:37.522Z" },
     },
     {
@@ -1620,7 +1619,7 @@ Ultra realistic photography, travel advertising campaign, masterpiece quality, l
       prompt: `Create a highly detailed, ultra-cute 3D pastel diorama of me integrated into my {{SNS_예_Instagram}} profile interface. Use my real profile (see the uploaded screenshot) as a soft rounded background panel, but redesign it in a clean pastel aesthetic ({{색_예_blue,_pink,_beige_peach_tones}}), with smooth edges and a minimal, toy-like 3D style. Add a realistic mini version of me standing slightly in front of the profile panel.`,
       tip: "내 사진과 프로필 화면 캡처를 함께 업로드한다. 원본은 프로필 링크를 붙이라고 했지만, 이미지 모델은 링크를 열지 못하는 경우가 많아 캡처로 바꿨다.",
       tags: ["이미지", "3D", "디오라마", "SNS", "참고 사진"],
-      sources: [{ name: "내 드라이브: IG 3D Pastel Diorama Prompt.pdf", url: "https://drive.google.com/file/d/1DJbE1mjQRgL2YQ0UJ9E9lc4S0HsJ2R0k/view" }],
+      sources: [],
       drive: { fileId: "1DJbE1mjQRgL2YQ0UJ9E9lc4S0HsJ2R0k", title: "IG 3D Pastel Diorama Prompt.pdf", modifiedTime: "2026-05-28T16:36:44.312Z" },
     },
     {
@@ -1634,7 +1633,7 @@ Ultra realistic photography, travel advertising campaign, masterpiece quality, l
       prompt: `Ultra realistic smartphone lockscreen wallpaper, trendy couple from the uploaded photos, photographed from an extreme low-angle perspective as if the camera is placed on the ground looking upward. The woman wears {{여자_의상_예_a_neon_red_sweatshirt,_neon_red_sweat_pants,_white_sneakers}}, making a peace sign. The man wears {{남자_의상_예_a_neon_red_sweatshirt,_neon_red_sweat_pants,_white_sneakers}}, stepping confidently toward the camera. Bright blue sky background. Colorful doodle flowers, yellow dashed outline surrounding both characters, white sketch lines, hearts, sparkles and playful sticker elements. Realistic lockscreen overlay with dynamic island, lock icon, large clock {{시각_예_09:41}}, {{날짜_예_Saturday_May_16}}, battery 92%, weather widget and notification cards. Tiny chibi versions of the couple standing near the clock. Keynote-quality, ultra realistic, 8K masterpiece wallpaper. Don't change the faces. Ratio 3:4, HD.`,
       tip: "두 사람 사진을 먼저 업로드한다. 날짜를 기념일로 바꾸면 의미가 생긴다. 실제 휴대폰 화면 비율에 맞추려면 9:16으로 바꾼다.",
       tags: ["이미지", "배경화면", "커플", "낙서", "참고 사진"],
-      sources: [{ name: "내 드라이브: iPhone Lockscreen Wallpaper Prompt.pdf", url: "https://drive.google.com/file/d/1NiWdbcD9_3jxWDs_SX2fc6ZFHBWZLn7o/view" }],
+      sources: [],
       drive: { fileId: "1NiWdbcD9_3jxWDs_SX2fc6ZFHBWZLn7o", title: "iPhone Lockscreen Wallpaper Prompt.pdf", modifiedTime: "2026-06-03T09:38:34.107Z" },
     },
     {
@@ -1654,7 +1653,7 @@ Tiny cluttered store interior behind with snacks, posters, shelves, random color
 White playful text written across the mirror saying "{{문구_예_Hey,_It's_me!}}" in chunky soft lettering. Slight phone flash reflection, natural skin texture, realistic grain, imperfect framing, candid Pinterest-style snapshot aesthetic.`,
       tip: "얼굴 사진을 먼저 업로드한다.",
       tags: ["이미지", "셀카", "인물 사진", "감성", "참고 사진"],
-      sources: [{ name: "내 드라이브: iPhone Mirror Selfie Portrait Prompt.pdf", url: "https://drive.google.com/file/d/1Md8zsEjElk8wayjtNmi_HNgbpfM8FUO8/view" }],
+      sources: [],
       drive: { fileId: "1Md8zsEjElk8wayjtNmi_HNgbpfM8FUO8", title: "iPhone Mirror Selfie Portrait Prompt.pdf", modifiedTime: "2026-05-29T01:58:34.161Z" },
     },
     {
@@ -1668,7 +1667,7 @@ White playful text written across the mirror saying "{{문구_예_Hey,_It's_me!}
       prompt: `Subject wearing a highly detailed, battle-damaged {{아머_예_metallic_oxblood_red_high-tech_powered_armor_suit}}. The subject is seated, exhausted, on the floor, leaning against a rough, broken concrete wall. A matching robotic helmet lies on the floor next to the subject's left leg. The lighting is cinematic and soft, casting realistic shadows. The subject's features must strictly match the provided reference identity, replacing the original face while maintaining the exact pose, armor texture, and ambient lighting.`,
       tip: "얼굴 사진을 먼저 업로드한다. 원본은 특정 영화 캐릭터의 슈트(MK 40)를 지정했다 — 원하면 아머 빈칸에 직접 적는다(개인 소장용).",
       tags: ["이미지", "히어로", "시네마틱", "팬아트", "참고 사진"],
-      sources: [{ name: "내 드라이브: Iron Man Suit Portrait Prompt.pdf", url: "https://drive.google.com/file/d/1_gzX-oTP9OHLL7GPIy1qtKftqqR45vVU/view" }],
+      sources: [],
       drive: { fileId: "1_gzX-oTP9OHLL7GPIy1qtKftqqR45vVU", title: "Iron Man Suit Portrait Prompt.pdf", modifiedTime: "2026-07-20T09:48:04.552Z" },
     },
 
@@ -1706,7 +1705,7 @@ Text: bottom-right handwritten white crayon sentence: "Let's play in {{도시_�
 Negative prompt: no Play-Doh, no clay, no papercraft, no realistic architecture, no professional scale model, no changed identity, no different hairstyle, no wrong age impression, no yellow tint, no orange cast, no sepia, no dark lighting, no messy chaos, no distorted anatomy, no extra fingers, no fake text, no random letters, no logos, no watermark.`,
       tip: "사진을 먼저 업로드한다. 원본의 상표명(LEGO)은 'toy brick'으로, 원작자 워터마크 줄은 뺐다. 'LEGO-style'로 바꾸면 더 익숙한 블록 모양이 나온다.",
       tags: ["이미지", "디오라마", "여행", "일러스트", "참고 사진"],
-      sources: [{ name: "내 드라이브: Lego City Poster Prompt.pdf", url: "https://drive.google.com/file/d/1Nhj5RuM7qDS3gN8CuELOK9qUHW5arJ_l/view" }],
+      sources: [],
       drive: { fileId: "1Nhj5RuM7qDS3gN8CuELOK9qUHW5arJ_l", title: "Lego City Poster Prompt.pdf", modifiedTime: "2026-05-21T03:11:04.965Z" },
     },
     {
@@ -1730,7 +1729,7 @@ Image requirements:
 - High resolution (8K clarity or DSLR-equivalent)`,
       tip: "얼굴 사진을 먼저 업로드한다. 이름 첫 글자를 쓰면 좋다.",
       tags: ["이미지", "인물 사진", "타이포그래피", "미니멀", "참고 사진"],
-      sources: [{ name: "내 드라이브: Letter-Cutout Poster Prompt.pdf", url: "https://drive.google.com/file/d/13F30zjtKHmkZ-QhNSCi6rmXxENR7KHi-/view" }],
+      sources: [],
       drive: { fileId: "13F30zjtKHmkZ-QhNSCi6rmXxENR7KHi-", title: "Letter-Cutout Poster Prompt.pdf", modifiedTime: "2026-06-07T01:05:24.237Z" },
     },
     {
@@ -1744,7 +1743,7 @@ Image requirements:
       prompt: `Use the uploaded reference image of the same person and create a CEO Power Portrait style headshot. Photorealistic, ultra-detailed, luxury corporate aesthetic, confident executive presence, direct eye contact, sharp facial features, {{의상_예_tailored_dark_business_suit,_crisp_white_shirt}}, premium lighting with dramatic Rembrandt-style shadows, clean dark studio background.`,
       tip: "정면 얼굴 사진을 업로드한다. 짧지만 핵심 요소(시선·조명·배경)가 다 들어 있어 응용하기 좋다.",
       tags: ["이미지", "프로필 사진", "비즈니스", "참고 사진"],
-      sources: [{ name: "내 드라이브: LinkedIn Headshot Portrait Prompt.pdf", url: "https://drive.google.com/file/d/1kq4Viq5LYBJU5-3aXpqOEdMY3_w12QYx/view" }],
+      sources: [],
       drive: { fileId: "1kq4Viq5LYBJU5-3aXpqOEdMY3_w12QYx", title: "LinkedIn Headshot Portrait Prompt.pdf", modifiedTime: "2026-06-08T18:41:41.424Z" },
     },
     {
@@ -1786,7 +1785,7 @@ Image requirements:
 }`,
       tip: "전신 사진을 먼저 업로드한다. 원본은 실제 명품 브랜드(샤넬·디올 등)를 무작위로 골라 로고까지 넣게 했는데, 실제 상표를 흉내 내지 않도록 내 브랜드 이름과 스타일을 넣는 방식으로 바꿨다. 빈칸 값에 큰따옴표는 넣지 않는다(JSON).",
       tags: ["이미지", "패션", "패키지", "피규어", "JSON 프롬프트"],
-      sources: [{ name: "내 드라이브: Luxury Doll Collectible Prompt.pdf", url: "https://drive.google.com/file/d/1N3YplLiivqij0zNFlXQB_ldw5bT8diM_/view" }],
+      sources: [],
       drive: { fileId: "1N3YplLiivqij0zNFlXQB_ldw5bT8diM_", title: "Luxury Doll Collectible Prompt.pdf", modifiedTime: "2026-06-24T17:59:20.698Z" },
     },
     {
@@ -1800,7 +1799,7 @@ Image requirements:
       prompt: `Create a hyper-realistic business magazine "30 Under 30"-style portrait of the same {{인물_예_woman}} from the reference image (preserve the exact facial features, identity, and expression 100%). Sitting confidently on a modern luxury sofa in a high-end office or studio environment. Radiant, glowing skin tone with soft, natural makeup, subtle highlights on cheekbones, and bright, sharp eyes {{안경_예_behind_elegant_glasses}}. The expression is calm, confident, and successful. Outfit: smart professional attire (minimalist black or neutral tones), clean and modern. Year: {{연도_예_2026}}`,
       tip: "사진을 먼저 업로드한다. 원본은 실제 잡지명(Forbes)을 넣었는데, 실존 매체의 수상 기사처럼 보이지 않도록 일반 경제지 화보로 바꿨다. 안경이 없으면 안경 빈칸을 지우고 쓴다.",
       tags: ["이미지", "인물 사진", "비즈니스", "화보", "참고 사진"],
-      sources: [{ name: "내 드라이브: Magazine-Style Poster Prompt.pdf", url: "https://drive.google.com/file/d/1N72PFqmPVNqzXqrVZvFG-5SLI3PpmI4v/view" }],
+      sources: [],
       drive: { fileId: "1N72PFqmPVNqzXqrVZvFG-5SLI3PpmI4v", title: "Magazine-Style Poster Prompt.pdf", modifiedTime: "2026-06-26T11:05:54.885Z" },
     },
     {
@@ -1814,7 +1813,7 @@ Image requirements:
       prompt: `An ultra-realistic miniature {{브랜드_이름}} showroom balanced on a human palm, designed with transparent glass walls. Inside, tiny lifelike figures are enjoying {{제품_예_handmade_donuts_and_coffee}}. On the rooftop, a glowing 3D logo shines brightly, while the front facade displays the brand name in a bold, recognizable typeface. Outside the showroom, a miniature delivery person is standing with a branded delivery bag strapped to their back, ready to deliver orders. The showroom's interior is styled like a cozy retail outlet, with miniature products and branding details on display. Lighting is cinematic with warm tones, crisp details, and natural shadows. Captured in professional product photography style, the scene conveys a vibrant, iconic, and instantly recognizable atmosphere. 1:1 square (1080x1080).`,
       tip: "내 가게 로고 이미지를 함께 올리면 로고가 정확해진다.",
       tags: ["이미지", "미니어처", "가게 홍보", "브랜딩"],
-      sources: [{ name: "내 드라이브: Miniature Showroom Portrait Prompt.pdf", url: "https://drive.google.com/file/d/1mlDM8-nAbPU8SWc_I8N3uthwnxm8WExZ/view" }],
+      sources: [],
       drive: { fileId: "1mlDM8-nAbPU8SWc_I8N3uthwnxm8WExZ", title: "Miniature Showroom Portrait Prompt.pdf", modifiedTime: "2026-07-14T16:35:49.011Z" },
     },
     {
@@ -1836,7 +1835,7 @@ Rendering style: octane render, point cloud simulation, particle system render, 
 Negative prompt: realistic shading, painterly textures, colorful backgrounds, low contrast, photorealism, messy composition, extra objects, blur, noisy artifacts, low resolution.`,
       tip: "인물뿐 아니라 제품·건물 사진에도 잘 맞는다.",
       tags: ["이미지", "제너러티브 아트", "흑백", "포스터", "참고 사진"],
-      sources: [{ name: "내 드라이브: Monochrome Particle-Render Prompt.pdf", url: "https://drive.google.com/file/d/1JjofMNFQ1Y9VnFbNqgugk45rbYfS7xjn/view" }],
+      sources: [],
       drive: { fileId: "1JjofMNFQ1Y9VnFbNqgugk45rbYfS7xjn", title: "Monochrome Particle-Render Prompt.pdf", modifiedTime: "2026-06-05T07:22:22.979Z" },
     },
     {
@@ -1861,7 +1860,7 @@ Cute chibi expressions, Instagram viral comic style, wholesome humor, highly det
 Bottom-right corner: "{{이름}}" in stylish 2D colourful cartoon typography with bold black outline, shadow, highlights, glow effect, premium sticker-style logo, fully visible within safe margins.`,
       tip: "얼굴 사진을 먼저 업로드한다. 원본은 실존 정치인 이름을 예시로 넣었는데 내 이름 빈칸으로 바꿨다. 고민 주제를 시험·이사·육아 등으로 바꾸면 다양한 공감 만화가 된다.",
       tags: ["이미지", "만화", "치비", "공감", "참고 사진"],
-      sources: [{ name: "내 드라이브: Motivational Comic Poster Prompt.pdf", url: "https://drive.google.com/file/d/1y83ewrgbjEQ1Bzas6cc0vu1Kqk6Ifs2h/view" }],
+      sources: [],
       drive: { fileId: "1y83ewrgbjEQ1Bzas6cc0vu1Kqk6Ifs2h", title: "Motivational Comic Poster Prompt.pdf", modifiedTime: "2026-06-05T04:53:31.956Z" },
     },
     {
@@ -1875,7 +1874,7 @@ Bottom-right corner: "{{이름}}" in stylish 2D colourful cartoon typography wit
       prompt: `Ultra realistic full-body portrait in 8K of the same {{인물_예_woman}} from the reference photo, wearing {{의상_예_a_clean_and_perfectly_ironed_navy_blue_blazer,_white_dress_shirt_with_a_small_lapel_microphone,_dark_navy_blue_pants_and_beige_heels}}. Casually and naturally leaning on a smooth gray studio wall, hands in pockets and one leg crossed over the other, conveying a relaxed and confident body language. Add to the wall, next to the person, a prominent vector portrait in white and black of the face and bust, with sharp and angular lines, superimposed polygonal shapes, and a minimalist and modern graphic style. Right below, add the following information: "{{이름}}" and below the name: "{{직업_예_UX_DESIGNER}}".`,
       tip: "전신 사진을 업로드한다. 원본의 남성용(갈색 구두)·여성용(베이지 힐)을 인물·의상 빈칸으로 합쳤다.",
       tags: ["이미지", "프로필 사진", "벡터", "비즈니스", "참고 사진"],
-      sources: [{ name: "내 드라이브: Name Wall Vector Portrait Prompt.pdf", url: "https://drive.google.com/file/d/1RMMHGMltRo8RTjMaTfkjlK_MSgkuUvnw/view" }],
+      sources: [],
       drive: { fileId: "1RMMHGMltRo8RTjMaTfkjlK_MSgkuUvnw", title: "Name Wall Vector Portrait Prompt.pdf", modifiedTime: "2026-06-24T17:59:54.060Z" },
     },
     {
@@ -1907,7 +1906,7 @@ Composition: vertical 4:5, framed chest-up or waist-up depending on the referenc
 Do not include any text, typography, logos, watermarks, signatures, borders, neon effects, glowing outlines, CGI elements, painted textures, vector styles, anime, cartoon rendering, glossy or metallic materials, or accessories not present in the original reference.`,
       tip: "얼굴이 선명한 사진을 업로드한다. 원본 문장을 반복 강조 부분만 줄이고 요소는 모두 남겼다. 원본은 '마스터 참고 이미지'를 함께 올리라고 했으나 그 이미지는 PDF에 없다.",
       tags: ["이미지", "종이 공예", "흑백", "예술", "참고 사진"],
-      sources: [{ name: "내 드라이브: Paper Identity Prompt .pdf", url: "https://drive.google.com/file/d/1b2T80LLP8lgey7izgBiDXVUO596W6Qze/view" }],
+      sources: [],
       drive: { fileId: "1b2T80LLP8lgey7izgBiDXVUO596W6Qze", title: "Paper Identity Prompt .pdf", modifiedTime: "2026-07-04T08:48:30.449Z" },
     },
 
@@ -1923,7 +1922,7 @@ Do not include any text, typography, logos, watermarks, signatures, borders, neo
       prompt: `Make a "personal sketchbook" style illustrated infographic based on my attached photo. Hyper-detailed freestyle sketch, a mix of ink, watercolour and doodles on a clean white background. Distribute freely: large portraits, full-body drawings, chibi versions, everyday scenes, short phrases, and little notes to myself. Include elements about my personality: {{나의_성격·취미_예_loves_coffee,_reads_mystery_novels,_plays_guitar}}. Add tiny doodles, stars, symbols and stickers related to my personal world.`,
       tip: "얼굴이 잘 보이는 사진을 함께 올린다. 원본의 포르투갈어 단어(retratos grandes, frases)는 영어로 옮겼다. 성격·취미를 구체적으로 적을수록 소품 낙서가 풍부해진다.",
       tags: ["이미지", "스케치북", "일러스트", "프로필", "참고 사진"],
-      sources: [{ name: "내 드라이브: Personal Sketchbook Poster Prompt.pdf", url: "https://drive.google.com/file/d/1UHQhlbdf35kRIlu1LicgbXC_TYQhzhvV/view" }],
+      sources: [],
       drive: { fileId: "1UHQhlbdf35kRIlu1LicgbXC_TYQhzhvV", title: "Personal Sketchbook Poster Prompt.pdf", modifiedTime: "2026-06-03T12:39:56.033Z" },
     },
     {
@@ -1937,7 +1936,7 @@ Do not include any text, typography, logos, watermarks, signatures, borders, neo
       prompt: `Close-up photo of a small plush keychain of {{대상_예_the_character_in_the_attached_image}} held gently between two fingers, made of soft felt or fuzzy material, cartoon-style proportions, embroidered face with simple expressive features, character designed to resemble the reference, attached to a shiny silver keyring, neutral beige background, shallow depth of field, soft natural lighting, highly detailed texture, cute and handcrafted aesthetic, studio photography.`,
       tip: "사람 사진, 반려동물, 이모지 모두 된다. 배경색(neutral beige)을 바꾸면 상품 사진 톤을 맞출 수 있다.",
       tags: ["이미지", "굿즈", "봉제 인형", "제품 사진", "참고 사진"],
-      sources: [{ name: "내 드라이브: Plush Keychain Poster Prompt.pdf", url: "https://drive.google.com/file/d/1Olf03Xd2WnAUyzNbFisiBObFyW-I3wP-/view" }],
+      sources: [],
       drive: { fileId: "1Olf03Xd2WnAUyzNbFisiBObFyW-I3wP-", title: "Plush Keychain Poster Prompt.pdf", modifiedTime: "2026-07-03T11:33:02.295Z" },
     },
     {
@@ -1964,7 +1963,7 @@ Mood: raw, legendary, timeless, analog performance perfection.
 Composition: clean premium layout, visually powerful centerpiece, high-end magazine-quality poster design, ultra-detailed 8K realism.`,
       tip: "원본은 실제 차종 8가지(세단·슈퍼카·GT 등) 버전이었는데 차량·특징·색·제원·국가를 빈칸으로 합쳤다. 실제 차종을 적으면 그 차의 형태를 잘 따라 그리지만, 엠블럼·상표가 들어간 이미지는 개인 감상용으로만 쓰는 것이 안전하다. 제원은 실제 수치를 확인해 넣는다.",
       tags: ["이미지", "자동차", "포스터", "타이포그래피", "광고"],
-      sources: [{ name: "내 드라이브: Premium Automotive Poster Prompt.pdf", url: "https://drive.google.com/file/d/1JzMGKnxG-u9B1EtpxDGX19zuDhypmkZX/view" }],
+      sources: [],
       drive: { fileId: "1JzMGKnxG-u9B1EtpxDGX19zuDhypmkZX", title: "Premium Automotive Poster Prompt.pdf", modifiedTime: "2026-05-27T09:45:02.700Z" },
     },
     {
@@ -2003,7 +2002,7 @@ MOOD: warm, premium, dreamlike, comforting, modern coffee lifestyle.
 STYLE KEYWORDS: surreal commercial poster, premium coffee campaign, cinematic realism, fantasy coffee world, modern editorial layout, luxury café branding, atmospheric advertising, ultra-detailed textures.`,
       tip: "원본은 실제 커피 체인 8곳 버전(색만 다름)이라 브랜드명·브랜드 색을 빈칸으로 합쳤다. 원본의 깨진 이모지 머리표는 지웠다. 문구(본문·하단 띠)도 내 가게에 맞게 바꿔 쓴다. 'ChatGPT Image 2.0 Poster Prompts.pdf'에도 같은 프롬프트가 있어 그쪽 카드(컵 속 미니어처 세계 커피 광고)는 이 카드로 합쳤다 (메뉴 이름 빈칸을 가져옴). 내 가게 컵 사진을 함께 올리면 컵 디자인이 유지된다.",
       tags: ["이미지", "광고", "커피", "초현실", "포스터"],
-      sources: [{ name: "내 드라이브: Premium Commercial Poster Prompt.pdf", url: "https://drive.google.com/file/d/17WVpBcmvP2oYOPSAAwF9vBygNR771a5w/view" }],
+      sources: [],
       drive: { fileId: "17WVpBcmvP2oYOPSAAwF9vBygNR771a5w", title: "Premium Commercial Poster Prompt.pdf", modifiedTime: "2026-05-24T21:11:03.484Z" },
     },
     {
@@ -2017,7 +2016,7 @@ STYLE KEYWORDS: surreal commercial poster, premium coffee campaign, cinematic re
       prompt: `Hyper-realistic cinematic 8K photograph, low-angle wide perspective. A massive version of the product from the reference image stands vertically like an arctic monument, partially frozen inside thick blue ice and snow. Frost covers the textured surface, icicles form along the logo and edges, snow fills the openings. A snowcat vehicle and scientists in red parkas at its base emphasize the enormous scale. Overcast arctic daylight, HDR, ultra-detailed frozen textures, cinematic realism. Aspect ratio 2:3.`,
       tip: "제품 사진을 함께 올린다. 원본은 캔 음료 기준(풀탭 구멍에 눈)이라 어떤 제품에도 맞게 'openings'로 일반화했다. Midjourney에서는 끝에 --ar 2:3 을 붙인다.",
       tags: ["이미지", "제품 사진", "CGI", "광고", "참고 사진"],
-      sources: [{ name: "내 드라이브: Product Cgi Poster Prompt.pdf", url: "https://drive.google.com/file/d/12QuxkI1sp_CkVpZZk-r1UEKH7uQ5bjoH/view" }],
+      sources: [],
       drive: { fileId: "12QuxkI1sp_CkVpZZk-r1UEKH7uQ5bjoH", title: "Product Cgi Poster Prompt.pdf", modifiedTime: "2026-07-25T23:46:28.550Z" },
     },
     {
@@ -2061,7 +2060,7 @@ Carousel specifications: exact 1:1 square, 2000×2000 px; a consistent set of im
 Output: photorealistic premium ecommerce campaign image, 8K quality, conversion-focused.`,
       tip: "원본의 [대괄호] 칸을 빈칸으로 바꿨고, 특정 쇼핑몰 플랫폼 이름은 '상품 페이지'로 일반화했다. 한 장씩 만들 때 같은 프롬프트에 '이미지 2: 사용 장면, 이미지 3: 성분 클로즈업'처럼 컷 설명을 덧붙이면 세트 톤이 유지된다.",
       tags: ["이미지", "쇼핑몰", "제품 사진", "광고", "마케팅"],
-      sources: [{ name: "내 드라이브: Product Grid Poster Prompt.pdf", url: "https://drive.google.com/file/d/1bvEs_amdTUkchIJO4GBoFKDbrjzO6a4w/view" }],
+      sources: [],
       drive: { fileId: "1bvEs_amdTUkchIJO4GBoFKDbrjzO6a4w", title: "Product Grid Poster Prompt.pdf", modifiedTime: "2026-05-28T12:11:12.996Z" },
     },
     {
@@ -2097,7 +2096,7 @@ LOCAL DETAILS: integrate subtle local details as discovered travel artifacts: {{
 OUTPUT: luxury museum-quality collage travel poster, Bauhaus and Swiss design influence, ultra-detailed 3:4 vertical print.`,
       tip: "원본은 이스탄불 예시였는데 서울 예시로 바꿨다. 랜드마크는 3~4개가 가장 균형이 좋다. 반복 문장을 줄였고 요소는 모두 남겼다.",
       tags: ["이미지", "여행", "콜라주", "포스터", "빈티지"],
-      sources: [{ name: "내 드라이브: Prompt11.pdf", url: "https://drive.google.com/file/d/1i8JXganRaC7JjywruHMOurdONAtnyWOG/view" }],
+      sources: [],
       drive: { fileId: "1i8JXganRaC7JjywruHMOurdONAtnyWOG", title: "Prompt11.pdf", modifiedTime: "2026-06-11T06:29:39.408Z" },
     },
     {
@@ -2131,7 +2130,7 @@ TYPOGRAPHY: all visible text, notes and labels must be written only in the selec
 NEGATIVE: grid layouts, clean comic panels, empty composition, boring poses, generic design, unreadable text, wrong language, distorted anatomy, extra limbs, low-quality scribbles, watermark, logo, blurry details, flat colors, overly polished vector art.`,
       tip: "원본 예시는 실존 배우 이름이었는데 오리지널 캐릭터 예시로 바꿨다. 캐릭터 그림을 함께 올리면 일관성이 훨씬 좋아진다. 한글 손글씨는 모델에 따라 깨질 수 있으니 짧은 단어 위주로 둔다.",
       tags: ["이미지", "팬아트", "스케치북", "캐릭터", "일러스트"],
-      sources: [{ name: "내 드라이브: Prompt12.pdf", url: "https://drive.google.com/file/d/1wUfgQrfGUECKuiwQASHlYwLigKhYQYGi/view" }],
+      sources: [],
       drive: { fileId: "1wUfgQrfGUECKuiwQASHlYwLigKhYQYGi", title: "Prompt12.pdf", modifiedTime: "2026-06-11T06:28:57.067Z" },
     },
     {
@@ -2162,7 +2161,7 @@ OUTPUT: premium stylized 3D caricature, full upper-body render, designer-toy aes
 NEGATIVE: pedestal, base, bust statue, cut-off torso, floating head, cartoon or anime style, toy-store look, distorted anatomy, blurry details, exaggerated expressions, text, logos, watermark, low resolution, CGI artifacts, overexposed lighting, busy backgrounds.`,
       tip: "정면에 가까운 선명한 얼굴 사진 1장을 올린다. 결과가 흉상 조각처럼 나오면 '받침대 금지' 문장이 핵심이니 지우지 않는다.",
       tags: ["이미지", "3D", "캐리커처", "프로필", "참고 사진"],
-      sources: [{ name: "내 드라이브: Prompt13.pdf", url: "https://drive.google.com/file/d/1TzS8s9DAVj-H7AbqFOaJAsmDUzYI4Fdp/view" }],
+      sources: [],
       drive: { fileId: "1TzS8s9DAVj-H7AbqFOaJAsmDUzYI4Fdp", title: "Prompt13.pdf", modifiedTime: "2026-06-11T06:28:29.353Z" },
     },
     {
@@ -2195,7 +2194,7 @@ LIGHTING: soft diffused studio light, subtle shadows beneath the figures, crisp 
 OUTPUT: photorealistic custom brick-toy minifigures of every person in the photo, photographed as a premium collectible toy product. No real brand logos.`,
       tip: "원본은 특정 블록 장난감 상표 이름을 썼는데 '조립 블록 장난감 스타일'로 일반화했다. 머리 색은 classic yellow heads 또는 realistic skin-tone heads 중에서 고른다. 사람이 많을수록 얼굴이 단순해지니 4명 이하 사진이 좋다.",
       tags: ["이미지", "피규어", "장난감", "단체 사진", "참고 사진"],
-      sources: [{ name: "내 드라이브: Prompt19.pdf", url: "https://drive.google.com/file/d/1mI5dDtwXQT7-TeazPJgE_bTWDbBgUXW8/view" }],
+      sources: [],
       drive: { fileId: "1mI5dDtwXQT7-TeazPJgE_bTWDbBgUXW8", title: "Prompt19.pdf", modifiedTime: "2026-06-11T06:27:36.431Z" },
     },
 
@@ -2223,7 +2222,7 @@ COMPOSITION: original layout roughly recognizable, placement slightly random and
 NEGATIVE: realistic proportions, accurate anatomy, clean line art, polished or professional cartoon style, detailed shading, smooth gradients, perfect symmetry, realistic lighting, digital painting, anime style.`,
       tip: "결과가 너무 잘 그려지면 'adorably bad', 'toddler' 표현을 한 번 더 강조한다. 아래 '크레용·색연필 혼합 초상'은 같은 재료로 잘 그린 버전이다.",
       tags: ["이미지", "크레용", "아이 그림", "재미", "참고 사진"],
-      sources: [{ name: "내 드라이브: Prompt21.pdf", url: "https://drive.google.com/file/d/1lGPGsxh5wHSULUi0iuxnIma5gQQdW-9_/view" }],
+      sources: [],
       drive: { fileId: "1lGPGsxh5wHSULUi0iuxnIma5gQQdW-9_", title: "Prompt21.pdf", modifiedTime: "2026-06-11T06:27:09.400Z" },
     },
     {
@@ -2264,7 +2263,7 @@ TYPOGRAPHY (upper-left, elegant white geometric sans-serif, wide letter spacing)
 NEGATIVE: photorealism, over-detailed architecture, heavy outlines, crowded scenes, readable ads, brand logos, watermarks, neon, cyberpunk, dark lighting, messy composition.`,
       tip: "원본은 파리 예시(메트로·에펠탑)였는데 서울 예시로 바꿨다. 탈것은 그 도시를 떠올리게 하는 것(트램, 케이블카, 수상버스)이 좋다. 현지어 글자가 깨지면 영어 이름만 남긴다.",
       tags: ["이미지", "여행", "종이 공예", "포스터", "파스텔"],
-      sources: [{ name: "내 드라이브: Prompt22.pdf", url: "https://drive.google.com/file/d/13Ut3b5d05Kerx6nJCHcptggO8-m1gnFn/view" }],
+      sources: [],
       drive: { fileId: "13Ut3b5d05Kerx6nJCHcptggO8-m1gnFn", title: "Prompt22.pdf", modifiedTime: "2026-06-11T06:26:08.089Z" },
     },
     {
@@ -2290,7 +2289,7 @@ OUTPUT: premium contemporary mixed-media portrait, gallery-style hand-drawn artw
 NEGATIVE: photorealism, clean digital painting, polished cartoon style, vector graphics, airbrush shading, plastic skin, changed identity, distorted face, text, watermark, logo, blurry details.`,
       tip: "원본 색 조합을 예시로 남겼다. 파스텔 계열(powder pink, mint, lavender)로 바꾸면 훨씬 부드러운 분위기가 된다.",
       tags: ["이미지", "크레용", "색연필", "초상화", "참고 사진"],
-      sources: [{ name: "내 드라이브: Prompt23.pdf", url: "https://drive.google.com/file/d/1xhZDTkGJChvXkLuGnByjaHcmwoBXUnsW/view" }],
+      sources: [],
       drive: { fileId: "1xhZDTkGJChvXkLuGnByjaHcmwoBXUnsW", title: "Prompt23.pdf", modifiedTime: "2026-06-11T06:25:23.016Z" },
     },
     {
@@ -2322,7 +2321,7 @@ LIGHTING: professional stop-motion studio lighting, soft cinematic shadows, warm
 OUTPUT: a frame from a big-budget stop-motion clay film — humorous, handcrafted, imperfect, highly tactile, 8K detail.`,
       tip: "원본은 특정 스튜디오 이름을 들어 스타일을 지정했는데 '고전 영국 스톱모션'으로 일반화했다. 같은 이름의 Prompt23 파일이 두 개라 이쪽은 클레이 버전이다.",
       tags: ["이미지", "클레이", "스톱모션", "재미", "참고 사진"],
-      sources: [{ name: "내 드라이브: Prompt23.pdf (클레이)", url: "https://drive.google.com/file/d/1VQp3W4PqG5oVtY7UBFdceTzPyK8eGI37/view" }],
+      sources: [],
       drive: { fileId: "1VQp3W4PqG5oVtY7UBFdceTzPyK8eGI37", title: "Prompt23.pdf", modifiedTime: "2026-06-11T06:25:46.549Z" },
     },
     {
@@ -2352,7 +2351,7 @@ STYLE: premium handcrafted collectible, heartwarming storybook charm, ultra-deta
 NEGATIVE: excessive caricature, distorted features, flat printed faces, lifeless eyes, messy stains, hidden treat, lost resemblance, deformed hands, duplicate characters, text, watermark, cluttered background.`,
       tip: "원본은 특정 애니메이션 스튜디오풍을 지정했는데 '동화풍 수제 피규어'로 일반화했다. 간식을 바꿔(마카롱, 도넛, 수박 조각) 계절 버전을 만들 수 있다.",
       tags: ["이미지", "피규어", "미니어처", "귀여움", "참고 사진"],
-      sources: [{ name: "내 드라이브: Prompt24.pdf", url: "https://drive.google.com/file/d/1hIOpuee7BlNa_rIDfUBKKLUo3RPuMIPh/view" }],
+      sources: [],
       drive: { fileId: "1hIOpuee7BlNa_rIDfUBKKLUo3RPuMIPh", title: "Prompt24.pdf", modifiedTime: "2026-06-11T06:24:17.857Z" },
     },
     {
@@ -2388,7 +2387,7 @@ PRINT TEXTURE: slight paper grain, light archive wear, subtle creases, small ink
 NEGATIVE: yellow or sepia paper, muddy colors, opaque eye bar, hidden eyes, messy or unreadable text, photorealism, cartoon style, glossy CGI, distorted face, watermark.`,
       tip: "원본은 실존 배우 이름으로 그리는 방식이었는데 업로드 사진 기준으로 바꿨다. 강조색은 반드시 'translucent'를 붙여야 눈이 가려지지 않는다.",
       tags: ["이미지", "잡지 표지", "펜화", "포스터", "참고 사진"],
-      sources: [{ name: "내 드라이브: Prompt32.pdf", url: "https://drive.google.com/file/d/1d3XHmUK13nTBIk7KFp22uDT5mDCt6WMS/view" }],
+      sources: [],
       drive: { fileId: "1d3XHmUK13nTBIk7KFp22uDT5mDCt6WMS", title: "Prompt32.pdf", modifiedTime: "2026-06-14T09:55:43.240Z" },
     },
     {
@@ -2414,7 +2413,7 @@ The background is packed with themed props and funny easter eggs that reveal the
 Lighting: soft ambient bathroom light, themed accent lights, and a bright camera flash reflecting in the mirror with gentle specular highlights on glass, skin, eyes and props. Warm family-friendly color grading, smooth highlight rolloff, ultra-detailed 4K render, joyful mood, no watermark, no logos.`,
       tip: "원본은 기본·우주·판타지 성·정글 트리하우스·밴드 대기실 5가지 버전이었는데 테마·장소·인물·문구·소품을 빈칸으로 합쳤다. 예) 판타지: magical castle bathroom, 작은 용·버섯 머리 마법사, MAGIC CREW.",
       tags: ["이미지", "3D", "캐릭터", "단체", "셀카"],
-      sources: [{ name: "내 드라이브: Prompt6.pdf", url: "https://drive.google.com/file/d/10ri4oK487gZegCqiVPDqKtvSjcARp0Nv/view" }],
+      sources: [],
       drive: { fileId: "10ri4oK487gZegCqiVPDqKtvSjcARp0Nv", title: "Prompt6.pdf", modifiedTime: "2026-06-11T06:24:53.345Z" },
     },
     {
@@ -2434,7 +2433,7 @@ Deep black seamless background with dramatic heavenly backlighting and glowing r
 Monochrome black-and-white luxury editorial look, soft skin texture, divine celestial atmosphere, ultra-realistic feather details, cinematic shadows, soft bloom, subtle film grain, shallow depth of field, dark fantasy movie-poster aesthetic. Vertical 2:3 composition.`,
       tip: "원본은 기본·남성·여성·옆모습·위를 올려다봄·아래로 시선 6가지였는데 포즈·의상을 빈칸으로 합쳤다. 포즈 예: in a dramatic side profile looking into the distance / head tilted upward toward divine light / soft downward gaze. 의상 예: slightly open black shirt / translucent white off-shoulder dress.",
       tags: ["이미지", "흑백", "판타지", "프로필", "참고 사진"],
-      sources: [{ name: "내 드라이브: Prompt9 ANGEL.pdf", url: "https://drive.google.com/file/d/1CGAirJmLFENLBQ6ZiTAaDKt7kLGlgLcp/view" }],
+      sources: [],
       drive: { fileId: "1CGAirJmLFENLBQ6ZiTAaDKt7kLGlgLcp", title: "Prompt9 ANGEL.pdf", modifiedTime: "2026-06-11T06:30:03.461Z" },
     },
     {
@@ -2468,7 +2467,7 @@ Bottom caption: "Use this character board as a visual reference for consistent d
 Style: photorealistic, no illustration, consistent face in every panel, 8K, fine grain, cinematic color grading.`,
       tip: "6장 보드 시스템 중 하나: 인물·제품·B롤·스토리·장소·마스코트 보드를 이미지 모델로 만들고, 그 보드를 영상 모델에 기준 이미지로 넣는다. 인물+제품+장소 3장을 함께 넣는 것이 원본 작성자의 기본 조합. 보드의 PURPOSE와 영상 프롬프트 목적을 맞추고, 색상표 패널은 빼지 않는다.",
       tags: ["이미지", "레퍼런스 보드", "광고", "영상 제작", "참고 사진"],
-      sources: [{ name: "내 드라이브: Reference Board System AdFlow Guide.pdf", url: "https://drive.google.com/file/d/1WuIpjyRZ2SLxY7NIxjS2OUuFdV5y490z/view" }],
+      sources: [],
       drive: { fileId: "1WuIpjyRZ2SLxY7NIxjS2OUuFdV5y490z", title: "Reference Board System AdFlow Guide.pdf", modifiedTime: "2026-05-21T21:47:06.111Z" },
     },
     {
@@ -2503,7 +2502,7 @@ Bottom caption: "Use this product board as a visual reference for consistent dep
 Style: photorealistic, no illustration, consistent product in every panel, 8K, fine grain, cinematic color grading.`,
       tip: "6장 보드 시스템 ②. 인물 보드·장소 보드와 함께 영상 모델에 넣으면 광고 전체의 제품 일관성이 유지된다. 보드를 한 번 만들어 두면 여러 광고 콘셉트에 재사용할 수 있다.",
       tags: ["이미지", "레퍼런스 보드", "제품 사진", "광고", "참고 사진"],
-      sources: [{ name: "내 드라이브: Reference Board System AdFlow Guide.pdf", url: "https://drive.google.com/file/d/1WuIpjyRZ2SLxY7NIxjS2OUuFdV5y490z/view" }],
+      sources: [],
       drive: { fileId: "1WuIpjyRZ2SLxY7NIxjS2OUuFdV5y490z", title: "Reference Board System AdFlow Guide.pdf", modifiedTime: "2026-05-21T21:47:06.111Z" },
     },
     {
@@ -2537,7 +2536,7 @@ Bottom caption: "Use this b-roll board as a visual reference for consistent depi
 Style: photorealistic, no illustration, consistent product in every panel, 8K, fine grain, cinematic color grading.`,
       tip: "6장 보드 시스템 ③. 동작이 많은 영상 프롬프트와 함께 넣는다. 사용 장소 패널은 제품에 맞게 바꾼다(음료라면 카페 테이블·피크닉 등).",
       tags: ["이미지", "레퍼런스 보드", "B롤", "광고", "영상 제작"],
-      sources: [{ name: "내 드라이브: Reference Board System AdFlow Guide.pdf", url: "https://drive.google.com/file/d/1WuIpjyRZ2SLxY7NIxjS2OUuFdV5y490z/view" }],
+      sources: [],
       drive: { fileId: "1WuIpjyRZ2SLxY7NIxjS2OUuFdV5y490z", title: "Reference Board System AdFlow Guide.pdf", modifiedTime: "2026-05-21T21:47:06.111Z" },
     },
     {
@@ -2572,7 +2571,7 @@ Bottom caption: "Use this story board as a visual reference for consistent depic
 Style: photorealistic, no illustration, consistent characters, product, location and continuity, 8K, fine grain, cinematic color grading.`,
       tip: "6장 보드 시스템 ④. 영상 프롬프트에 '0–3초: 01–02컷, 3–8초: 03–05컷…'처럼 시간 구간을 함께 적으면 흐름을 잘 따른다.",
       tags: ["이미지", "레퍼런스 보드", "스토리보드", "광고", "영상 제작"],
-      sources: [{ name: "내 드라이브: Reference Board System AdFlow Guide.pdf", url: "https://drive.google.com/file/d/1WuIpjyRZ2SLxY7NIxjS2OUuFdV5y490z/view" }],
+      sources: [],
       drive: { fileId: "1WuIpjyRZ2SLxY7NIxjS2OUuFdV5y490z", title: "Reference Board System AdFlow Guide.pdf", modifiedTime: "2026-05-21T21:47:06.111Z" },
     },
     {
@@ -2608,7 +2607,7 @@ Bottom caption: "Use this location board as a visual reference for consistent de
 Style: photorealistic, no illustration, consistent location in every panel, 8K, fine grain, cinematic color grading.`,
       tip: "6장 보드 시스템 ⑤. 인물 보드와 함께 영상 모델에 넣으면 '한 세계 안에서 찍은' 광고가 된다. 실내라면 날씨 패널 대신 창밖 풍경 변화로 바꿔도 된다.",
       tags: ["이미지", "레퍼런스 보드", "장소", "광고", "영상 제작"],
-      sources: [{ name: "내 드라이브: Reference Board System AdFlow Guide.pdf", url: "https://drive.google.com/file/d/1WuIpjyRZ2SLxY7NIxjS2OUuFdV5y490z/view" }],
+      sources: [],
       drive: { fileId: "1WuIpjyRZ2SLxY7NIxjS2OUuFdV5y490z", title: "Reference Board System AdFlow Guide.pdf", modifiedTime: "2026-05-21T21:47:06.111Z" },
     },
     {
@@ -2644,7 +2643,7 @@ Bottom caption: "Use this mascot board as a visual reference for consistent depi
 Style: highly polished photorealistic 3D character render, high-end animated-film shading, subsurface scattering, soft volumetric lighting, consistent mascot in every panel, 8K.`,
       tip: "6장 보드 시스템 ⑥. 원본 가이드의 특정 광고 제작 도구 홍보 부분은 빼고 프롬프트만 옮겼다. 마스코트가 아직 없으면 먼저 간단한 마스코트 이미지를 만든 뒤 이 보드로 굳힌다.",
       tags: ["이미지", "레퍼런스 보드", "마스코트", "브랜딩", "3D"],
-      sources: [{ name: "내 드라이브: Reference Board System AdFlow Guide.pdf", url: "https://drive.google.com/file/d/1WuIpjyRZ2SLxY7NIxjS2OUuFdV5y490z/view" }],
+      sources: [],
       drive: { fileId: "1WuIpjyRZ2SLxY7NIxjS2OUuFdV5y490z", title: "Reference Board System AdFlow Guide.pdf", modifiedTime: "2026-05-21T21:47:06.111Z" },
     },
 
@@ -2679,7 +2678,7 @@ Bottom caption: "Use this pose sheet as a visual reference for consistent animat
 Style: photorealistic, no illustration, consistent character in every panel, 8K, fine grain, cinematic color grading.`,
       tip: "시네마틱 보드 세트(8종) 중 하나. 같은 금색 네온 제목을 모든 보드에 유지하면 인물·무기·괴물·장소가 한 작품처럼 묶인다. 인물·마스코트·장소 보드는 '광고 레퍼런스 보드' 카드와 거의 같아 따로 만들지 않았다. 'photorealistic'을 anime·claymation으로 바꾸면 화풍만 바뀐다.",
       tags: ["이미지", "레퍼런스 보드", "포즈", "영상 제작", "참고 사진"],
-      sources: [{ name: "내 드라이브: Reference Boards Cinematic Guide.pdf", url: "https://drive.google.com/file/d/1FBG_-y3dY2VpZPBwDaudwkK61a9yQrrw/view" }],
+      sources: [],
       drive: { fileId: "1FBG_-y3dY2VpZPBwDaudwkK61a9yQrrw", title: "Reference Boards Cinematic Guide.pdf", modifiedTime: "2026-06-14T08:04:38.358Z" },
     },
     {
@@ -2716,7 +2715,7 @@ Bottom caption: "Use this bestiary board as a visual and lore reference for cons
 Style: photorealistic, premium dark-fantasy bestiary presentation, consistent creature in every panel, 8K, fine grain, cinematic color grading.`,
       tip: "이름·전설은 비워 두면 이미지에서 알아서 지어낸다. 괴물 이미지가 없으면 먼저 괴물 한 장을 생성한 뒤 이 보드로 굳힌다. 여러 괴물에 돌리면 같은 양식의 도감 시리즈가 된다.",
       tags: ["이미지", "레퍼런스 보드", "괴물", "판타지", "세계관"],
-      sources: [{ name: "내 드라이브: Reference Boards Cinematic Guide.pdf", url: "https://drive.google.com/file/d/1FBG_-y3dY2VpZPBwDaudwkK61a9yQrrw/view" }],
+      sources: [],
       drive: { fileId: "1FBG_-y3dY2VpZPBwDaudwkK61a9yQrrw", title: "Reference Boards Cinematic Guide.pdf", modifiedTime: "2026-06-14T08:04:38.358Z" },
     },
     {
@@ -2749,7 +2748,7 @@ Bottom caption: "Use this weapon board as a visual reference for consistent depi
 Style: photorealistic, no illustration, consistent weapon in every panel, 8K, fine grain, cinematic color grading.`,
       tip: "칼을 도끼·활·총 사진으로 바꿔도 같은 프롬프트가 그대로 맞춰진다. 분해도 패널의 부품 이름은 종류에 맞게 바꿔 주면 더 정확하다(활: limb · riser · string).",
       tags: ["이미지", "레퍼런스 보드", "무기", "소품", "게임"],
-      sources: [{ name: "내 드라이브: Reference Boards Cinematic Guide.pdf", url: "https://drive.google.com/file/d/1FBG_-y3dY2VpZPBwDaudwkK61a9yQrrw/view" }],
+      sources: [],
       drive: { fileId: "1FBG_-y3dY2VpZPBwDaudwkK61a9yQrrw", title: "Reference Boards Cinematic Guide.pdf", modifiedTime: "2026-06-14T08:04:38.358Z" },
     },
     {
@@ -2782,7 +2781,7 @@ Bottom caption: "Use this vehicle board as a visual reference for consistent dep
 Style: photorealistic, no illustration, consistent vehicle in every panel, 8K, fine grain, cinematic color grading.`,
       tip: "원본은 탈것 종류로 '전투용 짐승'까지 예로 든다. 실내 패널은 배·말처럼 실내가 없는 탈것이면 '안장·조종석' 등으로 바꾼다.",
       tags: ["이미지", "레퍼런스 보드", "자동차", "탈것", "영상 제작"],
-      sources: [{ name: "내 드라이브: Reference Boards Cinematic Guide.pdf", url: "https://drive.google.com/file/d/1FBG_-y3dY2VpZPBwDaudwkK61a9yQrrw/view" }],
+      sources: [],
       drive: { fileId: "1FBG_-y3dY2VpZPBwDaudwkK61a9yQrrw", title: "Reference Boards Cinematic Guide.pdf", modifiedTime: "2026-06-14T08:04:38.358Z" },
     },
     {
@@ -2815,7 +2814,7 @@ Bottom caption: "Use this product board as a visual reference for consistent dep
 Style: photorealistic, no illustration, consistent object in every panel, 8K, fine grain, cinematic color grading.`,
       tip: "광고용이면 '광고 레퍼런스 보드 ② 제품'(패키지·사용 장면 중심)이, 영화·게임 소품이면 이 보드(세부·맥락 중심)가 맞다.",
       tags: ["이미지", "레퍼런스 보드", "소품", "제품 사진", "참고 사진"],
-      sources: [{ name: "내 드라이브: Reference Boards Cinematic Guide.pdf", url: "https://drive.google.com/file/d/1FBG_-y3dY2VpZPBwDaudwkK61a9yQrrw/view" }],
+      sources: [],
       drive: { fileId: "1FBG_-y3dY2VpZPBwDaudwkK61a9yQrrw", title: "Reference Boards Cinematic Guide.pdf", modifiedTime: "2026-06-14T08:04:38.358Z" },
     },
     {
@@ -2829,7 +2828,7 @@ Style: photorealistic, no illustration, consistent object in every panel, 8K, fi
       prompt: `Use the reference photo to create a hyper-realistic scene featuring a 1/7 scale commercialized figurine of the person in the photo. The figurine is realistic and stands on a round transparent acrylic base placed on a computer desk. Next to the desk, the real-life version of the same person, wearing the same outfit as in the reference photo, is carefully cleaning the figurine with a fine brush. The environment is a modern, brightly lit studio room with shelves in the background holding a collection of toys.`,
       tip: "원본의 오타(DEST→desk)를 고쳤고 '남자'로 고정된 표현을 성별 무관하게 바꿨다.",
       tags: ["이미지", "피규어", "미니어처", "재미", "참고 사진"],
-      sources: [{ name: "내 드라이브: Self Figurine Miniature Prompt.pdf", url: "https://drive.google.com/file/d/1xFzjgmBhxuD0cyuKMUk--B0NqjLNp7re/view" }],
+      sources: [],
       drive: { fileId: "1xFzjgmBhxuD0cyuKMUk--B0NqjLNp7re", title: "Self Figurine Miniature Prompt.pdf", modifiedTime: "2026-07-06T03:48:04.823Z" },
     },
     {
@@ -2851,7 +2850,7 @@ Style: ultra-realistic street portrait, shallow depth of field, natural lighting
 Composition: the real me and the sketch version of me create a strong contrast between the artist and the art, with the single sketch as the clear focal point.`,
       tip: "스케치가 여러 장 나오면 'ONLY ONE' 문장을 지우지 말고 한 번 더 강조한다. 이름은 영문 대문자가 가장 깔끔하게 나온다.",
       tags: ["이미지", "스케치", "거리 사진", "프로필", "참고 사진"],
-      sources: [{ name: "내 드라이브: Sketch Version Poster Prompt.pdf", url: "https://drive.google.com/file/d/1IOU6qyNe1QYCfdVf9HSFkvX4VvB_VU8L/view" }],
+      sources: [],
       drive: { fileId: "1IOU6qyNe1QYCfdVf9HSFkvX4VvB_VU8L", title: "Sketch Version Poster Prompt.pdf", modifiedTime: "2026-06-10T03:52:31.150Z" },
     },
     {
@@ -2869,7 +2868,7 @@ Convert every human subject into a sock puppet: a knitted or cotton sock coverin
 Lighting: warm, soft homemade lighting like a kid's bedroom puppet show, slight handheld feel. The background becomes a simple painted cardboard backdrop or fabric-curtain version of the original setting. Lovingly homemade DIY aesthetic, like a child's craft project.`,
       tip: "원본 PDF의 할인 코드·제휴 링크는 뺐다. 사람이 많은 사진일수록 인형극 느낌이 잘 산다.",
       tags: ["이미지", "인형", "수공예", "재미", "참고 사진"],
-      sources: [{ name: "내 드라이브: Sock Puppet Prompt.pdf", url: "https://drive.google.com/file/d/1bQh11tqe2fxdhScGlZh9IwrWC8g3ReaH/view" }],
+      sources: [],
       drive: { fileId: "1bQh11tqe2fxdhScGlZh9IwrWC8g3ReaH", title: "Sock Puppet Prompt.pdf", modifiedTime: "2026-06-12T12:31:28.280Z" },
     },
     {
@@ -2905,7 +2904,7 @@ COMPOSITION: vertical 4:5 or 9:16, full small body and big head visible, outlet 
 NEGATIVE: cartoon, anime, illustration, grotesque distortion, horror, creepy face, extra limbs or fingers, unreadable battery icon, background copied from the reference, glamorous fashion shoot, dramatic cinematic scene, high-energy pose, bright smile, text clutter, watermark.`,
       tip: "원본은 자세·옷 후보를 길게 나열했는데 대표 예시를 빈칸으로 남기고 나머지는 줄였다. 배터리 숫자를 '0%', '3%'로 바꾸거나 'social battery' 문구를 넣어 변형할 수 있다.",
       tags: ["이미지", "밈", "재미", "프로필", "참고 사진"],
-      sources: [{ name: "내 드라이브: Standby Mode Portrait Prompt.pdf", url: "https://drive.google.com/file/d/1F-sZeyhiVE32I8VOquBG3SK_XC7zvjZE/view" }],
+      sources: [],
       drive: { fileId: "1F-sZeyhiVE32I8VOquBG3SK_XC7zvjZE", title: "Standby Mode Portrait Prompt.pdf", modifiedTime: "2026-07-05T03:27:24.445Z" },
     },
     {
@@ -2928,7 +2927,7 @@ Natural wind movement in hair and clothing. Looking away from the camera toward 
 Black and white cinematic photography, high contrast, moody lighting, minimalist composition, professional fashion editorial quality, natural human proportions, ultra realistic, photorealistic.`,
       tip: "원본의 '무한 공식'과 5가지 버전(까마귀 왕·길 잃은 영혼·어둠의 예언자·여성 고딕·남성 다크 히어로)을 빈칸 하나로 합쳤다. 캐릭터 예: Gothic Queen, Raven Lord, Storm Hunter / 장소 예: cliff edge, snow landscape, abandoned town / 새 예: ravens, owls, black doves, hawks. 핵심은 '인물은 정지, 새는 움직임'.",
       tags: ["이미지", "흑백", "고딕", "프로필", "참고 사진"],
-      sources: [{ name: "내 드라이브: Steal This Dark Crow Aesthetic Trend.pdf", url: "https://drive.google.com/file/d/1YqEiN4Jn9jZZcSZPHbDh29WgEW637bH4/view" }],
+      sources: [],
       drive: { fileId: "1YqEiN4Jn9jZZcSZPHbDh29WgEW637bH4", title: "Steal This Dark Crow Aesthetic Trend.pdf", modifiedTime: "2026-06-06T07:51:49.945Z" },
     },
     {
@@ -2952,7 +2951,7 @@ Ultra-realistic, photorealistic, cinematic lighting, realistic skin texture, nat
 Negative: anime, cartoon, illustration, CGI, painting, plastic skin, doll face, unrealistic child, bad anatomy, blurry, extra fingers or limbs, duplicate body parts, watermark, logo, captions, subtitles, oversaturated colors.`,
       tip: "원본은 여성용·남성용 2가지였는데 아이·모습·옷·연도를 빈칸으로 합쳤다. 남성 예: little boy in a vintage white T-shirt / 27-year-old man in a white oversized tee, 비율 4:5. 원본 여성판은 제목 연도(2003)와 글자 연도(2005)가 달랐는데 하나로 맞췄다. 원본 끝의 작성자 서명은 뺐다.",
       tags: ["이미지", "추억", "콜라주", "성장", "참고 사진"],
-      sources: [{ name: "내 드라이브: Then vs Now Vertical Collage Prompt.pdf", url: "https://drive.google.com/file/d/1Vl9W8aAL-LHADpLr0vdPRYfmIsHfIaBo/view" }],
+      sources: [],
       drive: { fileId: "1Vl9W8aAL-LHADpLr0vdPRYfmIsHfIaBo", title: "Then vs Now Vertical Collage Prompt.pdf", modifiedTime: "2026-07-27T12:29:57.147Z" },
     },
     {
@@ -2974,7 +2973,7 @@ Each figure dressed for its age: {{옷_예_a_striped_child's_tee,_a_hoodie_or_de
 Even soft cinematic studio key light hitting all five figures consistently, gentle rim separation from the background, clean dark-grey gradient seamless studio backdrop (slightly darker at the edges, softly lit toward the centre). Photorealistic high-end editorial portrait photography, sharp facial detail, natural skin tones, 3:4 vertical composition, the five figures filling the frame shoulder-to-shoulder.`,
       tip: "원본 4가지 버전 중 가장 안정적인 V3를 기본으로 하고, V4의 계단 배치는 '배치' 빈칸으로 넣었다(예: Arrange the heads in a gentle ascending diagonal, each figure slightly higher than the previous one). 한 명만 어색하면 전체를 다시 돌린다. 변형: 3명(10·40·75), 흑백(monochrome, fine film grain), 연대별 스타일(1980s child, 1990s teen…).",
       tags: ["이미지", "나이 변화", "초상화", "스튜디오", "참고 사진"],
-      sources: [{ name: "내 드라이브: Timeless Soul Portrait Guide.pdf", url: "https://drive.google.com/file/d/1RjxNwjvWWf0YwFctDrYeZhEcqLdvvxOr/view" }],
+      sources: [],
       drive: { fileId: "1RjxNwjvWWf0YwFctDrYeZhEcqLdvvxOr", title: "Timeless Soul Portrait Guide.pdf", modifiedTime: "2026-06-04T15:43:13.583Z" },
     },
 
@@ -2991,7 +2990,7 @@ Even soft cinematic studio key light hitting all five figures consistently, gent
       prompt: `Grade the image with the natural, refined photographic character of the Nikon Z6 III, emphasizing the delicate interaction between translucent architectural surfaces and softly glowing interior light. Preserve a sophisticated balance of cool blue-grey ambient daylight, milky white facade panels and restrained warm illumination from within. Allow translucent materials to glow gently without losing surface texture, panel joints or structural definition. Maintain smooth transitions between illuminated and unlit areas, with rich but readable shadows and carefully controlled highlights. Avoid excessive bloom, artificial neon colors, dramatic contrast or exaggerated exposure. The overall image should feel atmospheric, precise and quietly luminous, resembling contemporary architectural editorial photography captured during the transition from daylight to evening.`,
       tip: "보정할 렌더 이미지를 함께 올리고 쓰는 편집 프롬프트다. 원본 게시물은 '사실적인 렌더도 저절로 사진처럼 보이지는 않는다'며 카메라마다 다른 색 성격을 입히자는 캐러셀이다. 같은 캐러셀의 다른 카메라 카드 3장(흙빛 건축, 움직임 정지, 볼트 천장)과 비교해 골라 쓰자.",
       tags: ["이미지", "건축", "렌더", "색보정", "카메라 룩"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261120_120148_Instagram.jpg (visoidai 캐러셀 3/10)", url: "https://drive.google.com/file/d/13nAi6TcJbN-wbPdyrxHVPEiuyWqC-XKP/view" }],
+      sources: [],
       drive: { fileId: "13nAi6TcJbN-wbPdyrxHVPEiuyWqC-XKP", title: "Screenshot_20261120_120148_Instagram.jpg", modifiedTime: "2026-12-03T06:00:12.306Z" },
     },
     {
@@ -3005,7 +3004,7 @@ Even soft cinematic studio key light hitting all five figures consistently, gent
       prompt: `Grade the image with the refined medium-format photographic character of the Fujifilm GFX 50R, emphasizing the tactile richness of earthen architecture and its natural relationship with the landscape. Develop a restrained palette of sandy beige, warm clay, dusty terracotta, muted ochre and soft mineral greys. Preserve the subtle horizontal stratification of rammed-earth walls, delicate surface imperfections and natural material variations. Maintain smooth tonal transitions, exceptionally fine detail and balanced contrast, with warm directional sunlight, softly illuminated surfaces and readable recessed shadows. Avoid excessive warmth, artificial saturation, oversharpening or exaggerated texture enhancement. The atmosphere should feel grounded, elemental and timeless, resembling sophisticated architectural editorial photography.`,
       tip: "보정할 렌더 이미지를 함께 올린다. 흙다짐 벽이 아니면 'rammed-earth walls'를 실제 재료(brick walls, stone walls 등)로 바꿔 쓴다. 'Avoid …' 문장이 과한 채도·샤픈을 막아 주니 지우지 말자.",
       tags: ["이미지", "건축", "렌더", "색보정", "카메라 룩"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261120_120154_Instagram.jpg (visoidai 캐러셀 5/10)", url: "https://drive.google.com/file/d/1lFPBtLCOfhcv87DGYBF4W259HkS0Xw82/view" }],
+      sources: [],
       drive: { fileId: "1lFPBtLCOfhcv87DGYBF4W259HkS0Xw82", title: "Screenshot_20261120_120154_Instagram.jpg", modifiedTime: "2026-12-03T06:00:12.042Z" },
     },
     {
@@ -3019,7 +3018,7 @@ Even soft cinematic studio key light hitting all five figures consistently, gent
       prompt: `Grade the image with the exceptionally responsive photographic character of the Sony A9 III, emphasizing the clarity and spontaneity of a perfectly captured moment. Preserve sharp architectural geometry while rendering moving figures and gestures with crisp, natural detail, as though frozen by a high-speed shutter. Use realistic daylight colors, restrained saturation, neutral concrete tones and balanced skin tones. Maintain clear separation between foreground activity and background architecture without artificial depth-of-field effects. Preserve authentic movement, clothing textures and natural body positions, avoiding staged or exaggerated gestures. The overall result should feel energetic yet carefully composed, resembling high-end contemporary architectural photography where architecture provides a precise, stable framework for everyday human activity.`,
       tip: "보정할 렌더 이미지를 함께 올린다. 렌더 속 인물이 어색할 때 특히 효과가 있다. 일부러 배경을 흐리지 않게(without artificial depth-of-field) 지시하니, 건물까지 또렷한 사진이 필요할 때 쓴다.",
       tags: ["이미지", "건축", "렌더", "색보정", "인물"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261120_120159_Instagram.jpg (visoidai 캐러셀 7/10)", url: "https://drive.google.com/file/d/1WzeYlyIkXmQZoD1Yam8Q5YxLiGc20-Gd/view" }],
+      sources: [],
       drive: { fileId: "1WzeYlyIkXmQZoD1Yam8Q5YxLiGc20-Gd", title: "Screenshot_20261120_120159_Instagram.jpg", modifiedTime: "2026-12-03T06:00:11.949Z" },
     },
     {
@@ -3033,7 +3032,7 @@ Even soft cinematic studio key light hitting all five figures consistently, gent
       prompt: `Grade the image with the exceptional architectural clarity of the Nikon D850 paired with a 19mm PC NIKKOR perspective-control lens, emphasizing monumental vaulted interiors, organic spatial depth and precise material definition. Preserve corrected vertical lines while maintaining the natural asymmetry and flowing geometry of the architecture. Use warm brick reds, muted terracotta, soft sandstone neutrals and gentle concrete greys. Reveal exceptionally fine masonry textures, subtle mortar joints and smooth tonal transitions between illuminated curves and deep recesses. Allow directional daylight to articulate the sculptural curvature of the vaults without excessive contrast. Maintain realistic exposure, refined sharpness and natural spatial proportions. Avoid artificial HDR, rigid symmetry and dramatic cinematic grading.`,
       tip: "보정할 렌더 이미지를 함께 올린다. PC(시프트) 렌즈 지시 덕분에 세로선이 기울지 않는다. 벽돌이 아니면 색 목록(brick reds, terracotta…)을 실제 재료 색으로 바꾼다.",
       tags: ["이미지", "건축", "렌더", "실내", "색보정"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261120_120205_Instagram.jpg (visoidai 캐러셀 9/10)", url: "https://drive.google.com/file/d/1W24Tvbl-lhfFYHtQdDnG7Y8hPvrSdlOa/view" }],
+      sources: [],
       drive: { fileId: "1W24Tvbl-lhfFYHtQdDnG7Y8hPvrSdlOa", title: "Screenshot_20261120_120205_Instagram.jpg", modifiedTime: "2026-12-03T06:00:11.895Z" },
     },
     {
@@ -3050,7 +3049,7 @@ Build the {{사이트_이름_예_my_architecture_studio}} site with all of these
 {{자료_목록_예_walk.mp4,_plan.jpg,_living.jpg,_terrace.jpg,_exterior.jpg,_kitchen.jpg}}`,
       tip: "원본은 건축 사무소 사이트를 레퍼런스 세 곳과 자료 6개(영상·평면도·사진)로 만드는 예시였다. 레퍼런스는 주소와 함께 캡처를 붙이면 더 정확하다. 원본 게시물의 할인 홍보 문구와 캡처에 겹친 관계없는 글자는 지웠다.",
       tags: ["코딩", "웹사이트", "레퍼런스", "브리프", "디자인"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261127_083050_Instagram.jpg (ohneis652)", url: "https://drive.google.com/file/d/11otgxaSnmNbz0RNnE2QSlQ7ZfCQeew6q/view" }],
+      sources: [],
       drive: { fileId: "11otgxaSnmNbz0RNnE2QSlQ7ZfCQeew6q", title: "Screenshot_20261127_083050_Instagram.jpg", modifiedTime: "2026-12-03T06:00:11.817Z" },
     },
     {
@@ -3064,7 +3063,7 @@ Build the {{사이트_이름_예_my_architecture_studio}} site with all of these
       prompt: `Edit this image. Keep the same person: identical face shape, eyes, nose, lips, eyebrows, hairstyle, outfit, pose, framing and background. Change only the skin and makeup, very subtly. Make the person look {{느낌_예_fresh_and_vivid}}: skin slightly brighter and clearer with a {{광채_예_healthy_glow}}.`,
       tip: "원본은 화장이 진한 사진용(fresh and vivid / healthy glow)과 연한 사진용(fresh and naturally radiant / soft, healthy glow) 두 버전이라 빈칸으로 합쳤다. 원본 캡처에는 프롬프트가 중간에 잘려 있고 전문은 댓글로 받는 방식이라, 보이는 부분까지만 담았다. 원본 권장: Nano Banana Pro, 2K 또는 4K, 2:3.",
       tags: ["이미지", "사진 편집", "보정", "인물", "참고 사진"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261201_015701_Instagram.jpg", url: "https://drive.google.com/file/d/1lYQH6SorM5YD70cf2q-3OVouiV-6w2_3/view" }],
+      sources: [],
       drive: { fileId: "1lYQH6SorM5YD70cf2q-3OVouiV-6w2_3", title: "Screenshot_20261201_015701_Instagram.jpg", modifiedTime: "2026-12-03T06:00:11.669Z" },
     },
 
@@ -3082,7 +3081,7 @@ Build the {{사이트_이름_예_my_architecture_studio}} site with all of these
 Negative prompt: no changes to camera angle, layout modification, altered geometry, low quality, cartoon, 3d render look, noise, blur, overexposed, dark lighting, missing objects, incorrect proportions`,
       tip: "원본 예시는 주방·식당(헤링본 원목 바닥, 파란·흰 타일, 가죽 캔틸레버 의자, 종이 펜던트 조명)이고 빈칸 기본값으로 남겼다. 내 모델의 가구·재질로 '공간 세부'를 바꿔 쓰면 된다. 같은 게시물에 포르투갈어판이 함께 있었는데 내용이 같아 영어판만 담았다. 부정 프롬프트 칸이 있는 도구는 Negative 부분을 따로 넣는다.",
       tags: ["이미지", "건축", "인테리어", "실사 변환", "참고 사진"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261116_014427_Instagram.jpg", url: "https://drive.google.com/file/d/1gTCotN4XVJenDcFxCIcGNda7avJlOqv9/view" }],
+      sources: [],
       drive: { fileId: "1gTCotN4XVJenDcFxCIcGNda7avJlOqv9", title: "Screenshot_20261116_014427_Instagram.jpg", modifiedTime: "2026-12-03T06:31:30.709Z" },
     },
     {
@@ -3096,7 +3095,7 @@ Negative prompt: no changes to camera angle, layout modification, altered geomet
       prompt: `Photograph shot on {{카메라와_렌즈}}. Keep the composition, architecture, proportions and all objects exactly the same, and change only the photographic look. {{빛과_색감}}. {{분위기}}. {{피할_것}}.`,
       tip: "원본 게시물은 카메라 4가지 프리셋을 같은 틀로 보여 준다. 기본값은 첫 번째(Contax T2 · 90년대 필름)이고, 나머지는 빈칸만 바꾸면 된다.\n· Leica M11, 35mm Summilux f/1.4, thick morning fog — 안개 낀 아침, 옅게 사라지는 원경, 차분한 회색조\n· Fujifilm GFX100 II, GF 45mm f/2.8, calm morning beside a still lake — 파스텔 빛, 거울 같은 수면 반사, 맑고 산뜻함\n· handheld Sony A7C II, 24mm f/1.4, ISO 1600, evening with only the room's lamps on — 램프 빛 웅덩이, 창밖 푸른 저녁, 아늑함\n마지막 '피할 것'(No HDR look, no over-sharpening, no CGI finish 등)은 네 버전 공통이다.",
       tags: ["이미지", "건축", "렌더", "카메라 룩", "필름"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261104_002306_Instagram.jpg", url: "https://drive.google.com/file/d/1jvRS1KtRTyWYV2grwcvZJn41EVAm3arj/view" }],
+      sources: [],
       drive: { fileId: "1jvRS1KtRTyWYV2grwcvZJn41EVAm3arj", title: "Screenshot_20261104_002306_Instagram.jpg", modifiedTime: "2026-12-03T06:31:31.148Z" },
     },
     {
@@ -3110,7 +3109,7 @@ Negative prompt: no changes to camera angle, layout modification, altered geomet
       prompt: `{{카메라_움직임}} {{카메라_설정}}`,
       tip: "원본은 10가지 프리셋이다. '카메라 움직임' 빈칸을 아래 문장 중 하나로 바꾼다.\n1. 슬라이드: Slide the camera slowly to the left/right, keeping its viewing direction fixed. Create natural parallax between foreground and background. No rotation. Maintain a constant height.\n2. 페디스털: Move the camera slowly straight downward/upward, keeping its viewing direction fixed. No rotation, tilt or zoom.\n3. 피사체 추적: Smooth cinematic tracking shot following the main moving subject. Match its speed and direction, keeping it steadily framed at a consistent distance. Natural motion and realistic background parallax.\n4. 1인칭 걷기: First-person camera moves forward at eye level with gentle up-and-down motion from walking, occasionally looking left and right. Natural, smooth movement. No visible body, hands or arms.\n5. 얕은 심도 클로즈업: Slow cinematic camera movement with very shallow depth of field and smooth focus pull, gradually shifting focus between foreground and background with strong realistic lens bokeh.\n6. 돌리 인/아웃: Slow cinematic dolly-in camera move with natural parallax, smooth motion. / Slow cinematic dolly-out revealing the full scene, smooth motion.\n7. 카메라 설정: Cinematic shot on ARRI ALEXA 35, with 14mm lens at 1/22. Natural color and realistic depth of field. (다른 움직임과 함께 붙여 쓴다)\n8. 틸트 업/다운: Slowly angle the camera upward/downward to reveal more of the scene above/below. Keep the camera position locked, with no travel or zoom.\n9. 사람 타임랩스: Fast timelapse movie. People are walking around this space and having fun. Add camera movement.\n10. 회전: Camera slowly arcs to the left/right around the main subject, keeping it centered. Maintain a constant height and distance.\n원본 게시물의 도구 홍보 문구는 뺐다.\n그 밖에 영상 프롬프트에 이름만 넣어도 통하는 카메라 용어(다른 캡처 두 묶음에서 합침): Pan, Truck, Tilt, Pedestal, Orbit, Dolly zoom, Tracking, Leading shot, Handheld, Stabilized, FPV drone, Whip pan, Dutch angle, Rack focus, Static shot, Crash zoom, POV, Slow motion, Speed ramp, Time-lapse, Freeze frame. 장면 전환: Jump cut, Match cut, Smash cut, Cross dissolve, Wipe, J-cut/L-cut.",
       tags: ["영상", "카메라 무브", "이미지 투 비디오", "건축", "프리셋"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261103_053803_Instagram.jpg 외", url: "https://drive.google.com/file/d/1e-z1ZuI4c2RIpBz5sCI0kMMStLUnQGdm/view" }],
+      sources: [],
       drive: { fileId: "1e-z1ZuI4c2RIpBz5sCI0kMMStLUnQGdm", title: "Screenshot_20261103_053803_Instagram.jpg", modifiedTime: "2026-12-03T06:31:32.448Z" },
     },
 
@@ -3144,7 +3143,7 @@ Aspect Ratio: 3:4
 Style: Contemporary fashion editorial, natural model test, realistic raw skin texture, healthy luminous complexion, subtle vivid skin tones, quiet beauty, minimal retouching`,
       tip: "원본 게시물은 같은 틀로 인물만 바꾼 7가지 버전이라 얼굴·피부·머리를 빈칸으로 합쳤다. 기본값은 첫 번째(긴 타원형 얼굴, 무쌍에 가까운 눈, 긴 생머리). 다른 버전: 짧은 곱슬머리(카메라만 Canon R5), 둥근 단발, 스트로베리 블론드 머리와 회청색 눈, 각진 턱의 정면 컷, 세이지 그린 눈과 흰 피부, 미소 띤 둥근 얼굴. 피부를 매끈하게 하지 말라는 문단과 '회색빛 피부 금지'가 이 프롬프트의 핵심이니 지우지 않는다.",
       tags: ["이미지", "인물", "패션", "화보", "피부 질감"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20260922_001920_Instagram.jpg", url: "https://drive.google.com/file/d/1saGf5MnBTd2W_ASttOzl8u3mQM_9dGU4/view" }],
+      sources: [],
       drive: { fileId: "1saGf5MnBTd2W_ASttOzl8u3mQM_9dGU4", title: "Screenshot_20260922_001920_Instagram.jpg", modifiedTime: "2026-12-03T06:38:49.833Z" },
     },
     {
@@ -3160,7 +3159,7 @@ Style: Contemporary fashion editorial, natural model test, realistic raw skin te
 {{하늘과_날씨}}`,
       tip: "원본은 하늘 묘사만 있는 프롬프트라, 렌더에 쓸 수 있게 첫 줄(하늘·날씨·빛만 바꾸고 나머지는 유지)을 덧붙였다. 기본값은 비 갠 뒤 무지개 하늘이다. 같은 게시물의 다른 프리셋: 맑은 황금빛 오후, 흐린 황혼, 안개 낀 가을 아침, 가을비. 하늘색만이 아니라 빛의 방향·온도와 그림자까지 함께 적어야 건물에 떨어지는 빛이 어울린다.",
       tags: ["이미지", "건축", "렌더", "날씨", "하늘"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20260926_193947_Instagram.jpg", url: "https://drive.google.com/file/d/1LBoB4mrjz4EKBcbLV7i-YT0xOyiWH13t/view" }],
+      sources: [],
       drive: { fileId: "1LBoB4mrjz4EKBcbLV7i-YT0xOyiWH13t", title: "Screenshot_20260926_193947_Instagram.jpg", modifiedTime: "2026-12-03T06:37:03.791Z" },
     },
     {
@@ -3174,7 +3173,7 @@ Style: Contemporary fashion editorial, natural model test, realistic raw skin te
       prompt: `Show me the {{잡지_스타일_예_high-end_interior_design_magazine}} version of this image, no letters, no titles, no logo. {{추가_지시_예_Warm_lighting,_fluffy_white_rug,_red_carpet}}`,
       tip: "원본은 'show me the AD version'(유명 건축·인테리어 잡지 화보 느낌)이라는 짧은 한 줄이다. 잡지 이름을 그대로 써도 통한다. 글자·제목·로고를 빼라는 부분이 있어야 잡지 표지처럼 글씨가 박히지 않는다. 같은 게시물의 다른 예: 'Morning lighting'만 덧붙인 버전(합침).",
       tags: ["이미지", "인테리어", "화보", "스타일링", "참고 사진"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20260928_120741_Instagram.jpg", url: "https://drive.google.com/file/d/1AfVwVXYO5XBPeEXzIRxdiHRnfMIRRbZT/view" }],
+      sources: [],
       drive: { fileId: "1AfVwVXYO5XBPeEXzIRxdiHRnfMIRRbZT", title: "Screenshot_20260928_120741_Instagram.jpg", modifiedTime: "2026-12-03T06:36:10.168Z" },
     },
     {
@@ -3199,7 +3198,7 @@ Style: Contemporary fashion editorial, natural model test, realistic raw skin te
 No cuts, people, text, logos, portals, magic, sci-fi, architecture changes, cheap furniture, excessive gold or distorted objects.`,
       tip: "원본은 Gemini 영상 생성용이고, 단계별 장면을 그린 스토리보드 이미지를 함께 올린다(없으면 첫 줄의 'following the reference storyboard'를 지운다). 1초 단위 타임라인과 '같은 방, 컷 없이 한 바퀴'라는 고정 조건이 핵심이다. 6~9초의 가구·마감재·색을 바꾸면 다른 스타일 방이 된다. 원본의 잡지 이름은 일반 표현으로 바꿨다.",
       tags: ["영상", "인테리어", "리노베이션", "타임라인", "Gemini"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20260928_121009_Instagram.jpg", url: "https://drive.google.com/file/d/1itFG9KfqkjP1OIVw5qaWdaGt60x6R9-X/view" }],
+      sources: [],
       drive: { fileId: "1itFG9KfqkjP1OIVw5qaWdaGt60x6R9-X", title: "Screenshot_20260928_121009_Instagram.jpg", modifiedTime: "2026-12-03T06:36:10.066Z" },
     },
     {
@@ -3213,7 +3212,7 @@ No cuts, people, text, logos, portals, magic, sci-fi, architecture changes, chea
       prompt: `Develop a joinery design from the references and verified dimensions, proposing modules, views, sections, and internal divisions. Respect the specified materials, thicknesses, site constraints, and equipment specifications; identify any pending decisions. Deliver a PDF and a preliminary parts list for validation before fabrication.`,
       tip: "건축 AI 에이전트 소개 게시물의 예시 요청 6개 중 하나. 파일(PDF·도면)을 실제로 만들어 주는 AI(파일 생성·코드 실행이 되는 도구)에서 쓴다. 참고 사진, 실측 치수, 자재·두께, 넣을 가전 규격을 같이 올릴수록 좋다. '정해지지 않은 결정을 찾아 달라'는 부분 덕분에 빠진 정보를 되물어 준다.",
       tags: ["건축", "가구 설계", "목공", "도면", "에이전트"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20260929_211346_Instagram.jpg", url: "https://drive.google.com/file/d/1B3mIi71MLQJMKTWSvN1SJEcs-FCM0jcx/view" }],
+      sources: [],
       drive: { fileId: "1B3mIi71MLQJMKTWSvN1SJEcs-FCM0jcx", title: "Screenshot_20260929_211346_Instagram.jpg", modifiedTime: "2026-12-03T06:35:39.511Z" },
     },
     {
@@ -3227,7 +3226,7 @@ No cuts, people, text, logos, portals, magic, sci-fi, architecture changes, chea
       prompt: `Extract the specified sections and elevations from the attached model using orthographic projection at the requested scale. Distinguish cut elements from elements in view, include available levels, and preserve the geometry. Deliver a PDF and vector drawings, checking their consistency with the model.`,
       tip: "건축 AI 에이전트 소개 게시물의 예시 요청. 3D 파일을 읽고 도면 파일을 만들 수 있는 AI에서 쓴다. 어느 위치의 단면(A-A, B-B 등)인지와 축척(1:50, 1:100)을 함께 적어 준다. '잘린 부분과 보이는 부분을 구분'이 있어야 단면도 선 굵기가 제대로 나온다.",
       tags: ["건축", "단면도", "입면도", "도면", "에이전트"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20260929_211350_Instagram.jpg", url: "https://drive.google.com/file/d/15L_AWpkaYryqlq-5RY_a9DxfEvKh4SbV/view" }],
+      sources: [],
       drive: { fileId: "15L_AWpkaYryqlq-5RY_a9DxfEvKh4SbV", title: "Screenshot_20260929_211350_Instagram.jpg", modifiedTime: "2026-12-03T06:35:39.436Z" },
     },
     {
@@ -3241,7 +3240,7 @@ No cuts, people, text, logos, portals, magic, sci-fi, architecture changes, chea
       prompt: `Turn the attached drawings into a 3D model, respecting dimensions, levels, walls, openings, and roof geometry. Cross-check floor plans, sections, and elevations, and organize the model by floor. Ask for any missing essential dimensions and deliver the model in a supported format, with preview images for verification.`,
       tip: "건축 AI 에이전트 소개 게시물의 예시 요청. 3D 파일을 만들 수 있는 AI에서 쓴다. '빠진 치수는 물어보라'는 문장이 있어 멋대로 지어내는 걸 막는다. 받고 싶은 파일 형식(예: .skp, .obj, .ifc)을 끝에 적어 두면 좋다.",
       tags: ["건축", "3D 모델", "평면도", "도면", "에이전트"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20260929_211355_Instagram.jpg", url: "https://drive.google.com/file/d/1C1hnxKwkHxJiJkq-yEOW_1tUfcUBvLeZ/view" }],
+      sources: [],
       drive: { fileId: "1C1hnxKwkHxJiJkq-yEOW_1tUfcUBvLeZ", title: "Screenshot_20260929_211355_Instagram.jpg", modifiedTime: "2026-12-03T06:35:39.386Z" },
     },
     {
@@ -3255,7 +3254,7 @@ No cuts, people, text, logos, portals, magic, sci-fi, architecture changes, chea
       prompt: `Develop the attached sketch into a preliminary floor plan and massing model, respecting the site dimensions, required spaces, and stated constraints. Preserve the design intent, identify your assumptions, and deliver the floor plan as a PDF with perspective views of the proposal.`,
       tip: "건축 AI 에이전트 소개 게시물의 예시 요청. 원본 결과물은 스케치를 읽고 '받은 참고 → 해석한 안 → 확정/미정 항목'으로 나눈 보드였다. 대지 크기, 필요한 실과 면적, 높이 제한 같은 조건을 같이 적을수록 쓸 만한 안이 나온다.",
       tags: ["건축", "스케치", "계획설계", "매스", "에이전트"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20260929_211402_Instagram.jpg", url: "https://drive.google.com/file/d/11xnRbzyTM30u0SqEKif3mZW-QWsPyZBS/view" }],
+      sources: [],
       drive: { fileId: "11xnRbzyTM30u0SqEKif3mZW-QWsPyZBS", title: "Screenshot_20260929_211402_Instagram.jpg", modifiedTime: "2026-12-03T06:35:39.338Z" },
     },
     {
@@ -3269,7 +3268,7 @@ No cuts, people, text, logos, portals, magic, sci-fi, architecture changes, chea
       prompt: `Create two visual proposals for the photographed space, varying materials, colors, and furniture according to the references. Preserve the framing, proportions, openings, and fixed elements unless changes are explicitly authorized.`,
       tip: "건축 AI 에이전트 소개 게시물의 예시 요청. 방 사진과 원하는 분위기의 참고 이미지를 함께 올린다. '허락하지 않으면 창·문·고정 요소는 바꾸지 말라'는 조건 덕분에 실제로 시공 가능한 시안이 나온다.",
       tags: ["이미지", "인테리어", "리노베이션", "시안", "참고 사진"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20260929_211407_Instagram.jpg", url: "https://drive.google.com/file/d/1sM2ZcjpXsDj77IclblFcyvy3MARWA7Ex/view" }],
+      sources: [],
       drive: { fileId: "1sM2ZcjpXsDj77IclblFcyvy3MARWA7Ex", title: "Screenshot_20260929_211407_Instagram.jpg", modifiedTime: "2026-12-03T06:35:39.281Z" },
     },
     {
@@ -3283,7 +3282,7 @@ No cuts, people, text, logos, portals, magic, sci-fi, architecture changes, chea
       prompt: `Create the layout for the attached floor plan using the supplied furniture and dimensions. Preserve walls, columns, openings, and fixed services; check circulation, door swings, and cabinet access. Deliver the plans as a PDF with the advantages and limitations of each option.`,
       tip: "건축 AI 에이전트 소개 게시물의 예시 요청. 원본 결과물은 안마다 통로 폭(0.9m·0.8m·0.7m)을 표시한 평면이었다. 가구 목록과 치수, 꼭 지킬 통로 폭을 같이 적는다. 몇 개 안을 원하는지(예: 3안) 덧붙이면 비교가 쉽다.",
       tags: ["건축", "가구 배치", "평면도", "동선", "에이전트"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20260929_211411_Instagram.jpg", url: "https://drive.google.com/file/d/1IV6vSbV32k2DvjZdE14OQXGE2TBrFmTb/view" }],
+      sources: [],
       drive: { fileId: "1IV6vSbV32k2DvjZdE14OQXGE2TBrFmTb", title: "Screenshot_20260929_211411_Instagram.jpg", modifiedTime: "2026-12-03T06:35:39.167Z" },
     },
     {
@@ -3301,7 +3300,7 @@ Add overall and partial dimensions in millimeters, extension lines, level marker
 Use supplied measurements. For a demonstration without a measured survey, propose consistent illustrative dimensions and write "Illustrative study - verify measurements." Check that the dimensions add up and keep the project elements.`,
       tip: "렌더 이미지를 꼭 첨부한다. 실측값이 있으면 같이 주고, 없으면 AI가 그럴듯한 치수를 지어내되 '참고용 — 실측 확인 필요' 문구를 넣게 되어 있다. 생성된 치수는 그대로 시공에 쓰지 말고 확인용으로만 본다.",
       tags: ["이미지", "건축", "입면도", "도면", "렌더"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261024_042500_Instagram.jpg", url: "https://drive.google.com/file/d/1v2JZfEAixQxv_iDUKfRFUm-ilc8nRHoP/view" }],
+      sources: [],
       drive: { fileId: "1v2JZfEAixQxv_iDUKfRFUm-ilc8nRHoP", title: "Screenshot_20261024_042500_Instagram.jpg", modifiedTime: "2026-12-03T06:31:34.374Z" },
     },
     {
@@ -3315,7 +3314,7 @@ Use supplied measurements. For a demonstration without a measured survey, propos
       prompt: `RECAST ONE CHARACTER, WHOLE VIDEO: Replace {{바꿀_인물_예_the_girl}} in the driving video with the woman from @image1. Take ONLY her face, hair and body from @image1. IGNORE her clothes in @image1 completely. She is the only person replaced, and she is the same woman in every single frame, from 0s to the end, across all {{컷_수_예_15}} cuts. Everything else is copied exactly from the driving video: every location, background, crowd, camera crew, light, camera move, cut and timing.`,
       tip: "원본은 Seedance 2.5용이고 캡처에서 프롬프트가 'timing and body…'에서 잘려 있어 보이는 데까지만 담았다. 바꿀 인물이 남성이면 'the woman'을 'the man'으로 바꾼다. 본인 사진이나 동의받은 사람 사진만 쓴다 — 실존 인물을 몰래 합성하면 초상권·딥페이크 문제가 된다.",
       tags: ["영상", "인물 교체", "Seedance", "참고 사진"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261004_204814_Instagram.jpg", url: "https://drive.google.com/file/d/1temsHhJeD-9E0g4oW7HMGlLQvX3JZv0b/view" }],
+      sources: [],
       drive: { fileId: "1temsHhJeD-9E0g4oW7HMGlLQvX3JZv0b", title: "Screenshot_20261004_204814_Instagram.jpg", modifiedTime: "2026-12-03T06:31:35.468Z" },
     },
     {
@@ -3333,7 +3332,7 @@ The camera smoothly transitions focus between:
 Technical: 10 seconds, 16:9, {{분위기_예_warm_golden_trattoria_mood_at_night}}, smooth slow-motion reveal camera motion, slow zoom out, no jump cuts.`,
       tip: "메뉴는 '이름 — 가격 (솟아오를 때 움직임)' 형식으로 3~4개가 적당하다. 괄호 안 움직임(치즈가 끓어오름, 바질 잎이 내려앉음)이 있어야 팝업이 살아 보인다. 원본 문서의 Technical 줄 일부가 깨져 있어 뜻이 통하게 정리했다.",
       tags: ["영상", "음식", "메뉴", "미니어처", "광고"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261005_170320_Docs.jpg", url: "https://drive.google.com/file/d/1qWzENcTVMRGwHNHPza8OmFJLxamYXTOE/view" }],
+      sources: [],
       drive: { fileId: "1qWzENcTVMRGwHNHPza8OmFJLxamYXTOE", title: "Screenshot_20261005_170320_Docs.jpg", modifiedTime: "2026-12-03T06:31:35.418Z" },
     },
     {
@@ -3347,7 +3346,7 @@ Technical: 10 seconds, 16:9, {{분위기_예_warm_golden_trattoria_mood_at_night
       prompt: `Architectural visualization. Subject: {{대상_예_3-story_retail_building,_corner_lot}}. Materials: {{재료_예_exposed_concrete,_glass_curtain_wall}}. Light and time: {{빛_예_dusk}}. Camera: {{카메라_예_eye-level_view,_35mm}}. --ar {{비율_예_16:9}}`,
       tip: "원본은 건축 AI 뉴스레터의 6장짜리 안내다. 요점: ① 건물 유형과 규모를 먼저 ② '따뜻한 느낌' 같은 기분이 아니라 재료 이름을 쓴다 ③ 시간대·날씨를 적는다 ④ 보는 위치와 화각을 적는다. 고칠 때는 한 번에 하나만 바꾸고, 원치 않는 것은 --no, 비교할 때는 --seed를 고정한다. 빛과 재료를 조합해 여러 안(예: 6안)을 한 번에 뽑아 비교하면 방향 잡기가 쉽다. --ar·--no·--seed는 미드저니식 표기라, 다른 도구에서는 문장으로 풀어 쓴다.",
       tags: ["이미지", "건축", "프롬프트 작성법", "렌더"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261006_044013_Instagram.jpg", url: "https://drive.google.com/file/d/1Du6vXnAwA1HSrr8OaTINcAfV6Vu3zezv/view" }],
+      sources: [],
       drive: { fileId: "1Du6vXnAwA1HSrr8OaTINcAfV6Vu3zezv", title: "Screenshot_20261006_044013_Instagram.jpg", modifiedTime: "2026-12-03T06:31:35.290Z" },
     },
     {
@@ -3384,7 +3383,7 @@ Image 3 defines the only location: a rainy night traditional Japanese courtyard,
 [Plot Lock] The film ends exactly there. No other characters or interruptions.`,
       tip: "원본은 Lovart용으로 훨씬 길고, 유명 애니메이션 캐릭터 이름과 이미지 주소가 들어 있어 '떠돌이 무사·여검객'으로 바꾸고 줄였다. 구조(참고 이미지 묶기 → 시간대 고정 → 스타일 → 인물 → 움직임 원칙 → 초 단위 장면 → 결말 고정)는 그대로다. 참고 이미지 3장(두 인물 캐릭터 시트, 장소)을 먼저 만들어 두면 일관성이 크게 좋아진다.",
       tags: ["영상", "액션", "단편 영화", "타임라인", "캐릭터 일관성"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261007_234512_Instagram.jpg", url: "https://drive.google.com/file/d/12YRRvLmnZvQJnltP35v5rjWOrmM3BeAU/view" }],
+      sources: [],
       drive: { fileId: "12YRRvLmnZvQJnltP35v5rjWOrmM3BeAU", title: "Screenshot_20261007_234512_Instagram.jpg", modifiedTime: "2026-12-03T06:31:35.071Z" },
     },
     {
@@ -3398,7 +3397,7 @@ Image 3 defines the only location: a rainy night traditional Japanese courtyard,
       prompt: `Create an ultra-realistic 3D architectural visualization from the uploaded hand-drawn {{시설_예_resort}} master plan. Preserve the layout, proportions, building positions, pathways, landscape zones, water bodies, roads, and all other elements exactly as shown in the sketch, while transforming it into a professionally designed {{완성_모습_예_luxury_resort}}. Generate a high-quality bird's-eye/isometric aerial view that clearly showcases the entire property in realistic 3D. Use {{건축과_조경_예_modern_resort_architecture_with_premium_materials,_lush_tropical_landscaping}}, detailed trees, gardens, pools, water features, natural terrain, soft lighting, realistic shadows, and cinematic depth. The render should look like it was created in professional architectural visualization software, with photorealistic textures, accurate scale, high-detail modeling, and natural colors. Maintain the original site planning from the hand-drawn sketch without altering the design, and focus on creating an elegant presentation suitable for an architectural competition or client presentation. 8K resolution, hyper-realistic, photorealistic, ultra-detailed, architectural visualization, drone-style aerial perspective, global illumination, ray-traced lighting, premium quality.`,
       tip: "원본은 리조트 배치도 예시라 기본값으로 남겼다. 학교·주거 단지·공원이면 시설과 완성 모습, 건축·조경 빈칸만 바꾼다. 배치도의 글씨(건물 이름·번호)는 결과에서 사라질 수 있다.",
       tags: ["이미지", "건축", "배치도", "조감도", "스케치"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261010_232754_Instagram.jpg", url: "https://drive.google.com/file/d/1TlSPVr_08RdglF-EiIhSVrpaO2ErClni/view" }],
+      sources: [],
       drive: { fileId: "1TlSPVr_08RdglF-EiIhSVrpaO2ErClni", title: "Screenshot_20261010_232754_Instagram.jpg", modifiedTime: "2026-12-03T06:31:35.017Z" },
     },
     {
@@ -3412,7 +3411,7 @@ Image 3 defines the only location: a rainy night traditional Japanese courtyard,
       prompt: `Use {{재료와_마감}}. Add {{빛}}. {{소품과_디테일}}. Keep the mood {{분위기_예_calm,_refined_and_naturally_warm}} without yellow or orange colour casting.`,
       tip: "3D 모델 캡처를 함께 올린다. 기본값은 원본의 욕실 예시(트래버틴, 브론즈 수전, 라임워시 벽, 중정 나무 그림자)다. 같은 게시자의 향수 공방 예시도 같은 틀(재료 → 빛 → 소품 → 분위기)이라 합쳤다. '노란·주황 색 끼지 않게'는 따뜻한 빛을 넣을 때 생기는 색 틀어짐을 막는다.",
       tags: ["이미지", "건축", "렌더", "재질", "3D 모델"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261024_134516_Instagram.jpg", url: "https://drive.google.com/file/d/1q0sFXnm4ordHvKAfc7MpqZJTg07jCgpE/view" }],
+      sources: [],
       drive: { fileId: "1q0sFXnm4ordHvKAfc7MpqZJTg07jCgpE", title: "Screenshot_20261024_134516_Instagram.jpg", modifiedTime: "2026-12-03T06:31:34.295Z" },
     },
     {
@@ -3426,7 +3425,7 @@ Image 3 defines the only location: a rainy night traditional Japanese courtyard,
       prompt: `{{인물_예_Close-up_of_the_woman_in_the_image}}. Performance: {{감정_연기}} Realistic, physically grounded acting, no cartoonish exaggeration.`,
       tip: "원본은 Seedance 2.5 감정 연기 영상 25개 라이브러리다. 앞의 인물 칸과 끝의 '과장 없는 사실적 연기' 문장은 붙여 쓰기 쉽게 덧붙였다. 감정 이름 대신 얼굴 근육의 움직임과 '그 표정을 유지한다'로 끝내는 것이 요령. 기본값은 혐오(Disgust). 분노(Rage): The eyebrows slam down and inward, the upper lip peels back from the teeth, the nostrils flare, the neck tendons tighten, and the head pushes forward. The snarl holds… (캡처에서 뒷부분이 잘림). 울음(Crying)은 캡처에서 대부분 가려져 담지 못했다.",
       tags: ["영상", "감정", "연기", "표정", "Seedance"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261028_223832_Instagram.jpg", url: "https://drive.google.com/file/d/1xYHaJ94qHUn1Bf5Sb6T4ozAMb0_oEPnA/view" }],
+      sources: [],
       drive: { fileId: "1xYHaJ94qHUn1Bf5Sb6T4ozAMb0_oEPnA", title: "Screenshot_20261028_223832_Instagram.jpg", modifiedTime: "2026-12-03T06:31:34.206Z" },
     },
     {
@@ -3450,7 +3449,7 @@ Lighting: natural daylight with one consistent sun direction and matching realis
 Style: professional aerial drone photography, ultra-detailed, 8K, crisp focus, no blur, no distortion, no stitching or AI artifacts.`,
       tip: "방법: 지도 앱에서 위성 보기 캡처 → 이미지 올리고 프롬프트 붙여넣기. 원본은 ChatGPT·Gemini 등 어느 도구든 된다고 한다. 다른 지도 앱 캡처면 첫 줄의 이름만 바꾼다. 결과는 '그럴듯한' 사진이지 실제 촬영이 아니므로 측량·법적 자료로 쓰지 않는다.",
       tags: ["이미지", "건축", "항공사진", "지도", "대지 분석"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261028_223920_Instagram.jpg", url: "https://drive.google.com/file/d/1lhZtcw0uXBTOtJsqxEbLzZMjnDq5-XjU/view" }],
+      sources: [],
       drive: { fileId: "1lhZtcw0uXBTOtJsqxEbLzZMjnDq5-XjU", title: "Screenshot_20261028_223920_Instagram.jpg", modifiedTime: "2026-12-03T06:31:34.177Z" },
     },
     {
@@ -3464,7 +3463,7 @@ Style: professional aerial drone photography, ultra-detailed, 8K, crisp focus, n
       prompt: `Ultra-realistic interior photograph of a {{공간_예_penthouse_living_room}} in a contemporary luxury home. {{재료와_가구}}. {{창밖_예_Floor-to-ceiling_windows_overlooking_a_city_skyline_at_midday}}. Warm, layered lighting. Eye-level camera, 24mm lens, symmetrical composition. Editorial architectural photography, natural materials.`,
       tip: "짧지만 '공간 → 재료 3가지 → 창 → 빛 → 카메라 → 사진 장르' 순서가 잘 잡혀 있어 다른 공간에도 쓰기 좋다. 재료는 '트래버틴 벽, 밝은 석재 바닥, 곡선 부클레 소파'처럼 이름으로 적는다.",
       tags: ["이미지", "인테리어", "건축 사진", "화보"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261101_100936_Instagram.jpg", url: "https://drive.google.com/file/d/1ZR5Ix0oY6GUxrtNxLKIxPul0dwXv2I_L/view" }],
+      sources: [],
       drive: { fileId: "1ZR5Ix0oY6GUxrtNxLKIxPul0dwXv2I_L", title: "Screenshot_20261101_100936_Instagram.jpg", modifiedTime: "2026-12-03T06:31:33.077Z" },
     },
     {
@@ -3478,7 +3477,7 @@ Style: professional aerial drone photography, ultra-detailed, 8K, crisp focus, n
       prompt: `Change the style of the image, make it look like a genuine {{카메라}} photograph, {{렌즈와_설정}}. Preserve the exact composition, subject, geometry and all original building materials. {{사진_표현}} No CGI, HDR, oversharpening, {{피할_것_예_fisheye_distortion,_blown_windows_or_artificial_glow}}.`,
       tip: "같은 게시자의 두 시리즈를 한 틀로 합쳤다. 기본값은 좁은 실내용(Canon EOS R6 II + 15mm). 다른 프리셋:\n· 물가 반사: Nikon Z8, 24-70mm f/2.8 lens, 6-stop ND filter, 20-second long exposure on a tripod — 비단 같은 수면과 거울 반사, 건물은 선명하게 정지\n· 비 오는 거리: OM System OM-1 Mark II, 12-40mm f/2.8 lens, shot during light steady rain — 젖은 노면 반사, 어둡게 젖은 외벽, 공기 중 가는 빗줄기\n· 재질 디테일: Sony A7R V, 61MP, 35mm f/8 lens — 콘크리트·목재·금속·유리의 미세한 질감, 인위적 샤프닝 없이\n· 눈 내린 아침: Pentax K-1 II full-frame, 24-70mm f/2.8 lens, shot after fresh snowfall on a clear, cold morning — 얇게 쌓인 눈, 옅은 푸른 그림자, 눈은 회색·파랑 없이 흰색\n다른 시리즈의 카메라: GFX100S(도시), Linhof Technika 4×5 + Tri-X(흑백), Hasselblad X2D(풍경), Sony A7S III(야경), Leica SL2(실내). 끝의 'No CGI, HDR, oversharpening'은 모든 버전 공통이다. 비슷한 카드: '렌더 이미지에 실제 카메라 느낌 입히기'(필름·분위기 위주).",
       tags: ["이미지", "건축", "렌더", "카메라 룩", "실사 변환"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261103_053037_Instagram.jpg 외", url: "https://drive.google.com/file/d/16wZCrlbmjEmQoCU6Z-e858cQqTJ4kFwz/view" }],
+      sources: [],
       drive: { fileId: "16wZCrlbmjEmQoCU6Z-e858cQqTJ4kFwz", title: "Screenshot_20261103_053037_Instagram.jpg", modifiedTime: "2026-12-03T06:31:32.961Z" },
     },
 
@@ -3494,7 +3493,7 @@ Style: professional aerial drone photography, ultra-detailed, 8K, crisp focus, n
       prompt: `{{주제_예_엑셀_피벗_테이블과_차트}}를 빠르게 배워야 해. 결과의 80%를 만들어 내는 20%의 핵심 개념에 집중한 20시간짜리 계획을 만들어 줘. 2시간짜리 세션 10개로 나누고, 최고의 학습 자료와 각 세션이 끝날 때 하는 15분 복습을 포함해 줘.`,
       tip: "원본은 '20시간이면 충분하다는 것이 연구로 확인됐다'고 하지만, 20시간은 조시 카우프먼의 책 『처음 20시간』의 주장이다. 전문가 수준이 아니라 '기본을 할 줄 아는 수준'이 목표라고 생각하면 맞다. AI가 추천하는 자료는 실제로 있는지 꼭 확인한다. 복습은 다시 읽기보다 '퀴즈로 복습하기' 카드처럼 떠올려 보는 방식이 효과가 크다.",
       tags: ["학습", "공부 계획", "80/20", "빠르게 배우기"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261208_221735_Instagram.jpg", url: "https://drive.google.com/file/d/1vjddPm8OzImYpvrniblfSuNBliFQmszC/view" }],
+      sources: [],
       drive: { fileId: "1vjddPm8OzImYpvrniblfSuNBliFQmszC", title: "Screenshot_20261208_221735_Instagram.jpg", modifiedTime: "2026-12-09T00:49:22.804Z" },
     },
     {
@@ -3508,7 +3507,7 @@ Style: professional aerial drone photography, ultra-detailed, 8K, crisp focus, n
       prompt: `{{주제_예_건축기사_건축설비_급수·배수}}의 핵심 개념을 한 페이지로 요약해 줘. 5분 안에 복습할 수 있도록 글머리 기호, 도식, 예시를 사용해 줘.`,
       tip: "요약본은 '보는 자료'라서 기억에 남기는 효과는 약하다. 먼저 백지에 내가 아는 것을 써 본 뒤 이 요약본과 비교하면 빠진 곳이 바로 보인다. 숫자·공식이 들어가면 교재와 한 번 대조한다.",
       tags: ["학습", "요약", "복습", "시험"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261208_221740_Instagram.jpg", url: "https://drive.google.com/file/d/1I-9kJAIcTirPOstTaiAbSwIPG4f229R4/view" }],
+      sources: [],
       drive: { fileId: "1I-9kJAIcTirPOstTaiAbSwIPG4f229R4", title: "Screenshot_20261208_221740_Instagram.jpg", modifiedTime: "2026-12-09T00:49:22.922Z" },
     },
     {
@@ -3522,7 +3521,7 @@ Style: professional aerial drone photography, ultra-detailed, 8K, crisp focus, n
       prompt: `{{주제_예_파이썬_데이터_분석}}를 난이도 5단계로 나눠 줘. 1단계(초급)에서 5단계(고급)까지 어떻게 올라가야 하는지, 각 단계마다 분명한 목표와 함께 보여 줘.`,
       tip: "끝에 '각 단계를 통과했는지 확인할 수 있는 과제 하나씩도 붙여 줘'를 덧붙이면 내 위치를 직접 확인할 수 있다. 결과를 받은 뒤 '나는 몇 단계일 것 같은지 질문 3개로 진단해 줘'로 이어 가도 좋다.",
       tags: ["학습", "로드맵", "수준 진단", "목표"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261208_221751_Instagram.jpg", url: "https://drive.google.com/file/d/101TUHoUFoFEThP8cweEhR1cgmfGfiN5-/view" }],
+      sources: [],
       drive: { fileId: "101TUHoUFoFEThP8cweEhR1cgmfGfiN5-", title: "Screenshot_20261208_221751_Instagram.jpg", modifiedTime: "2026-12-09T00:49:23.114Z" },
     },
     {
@@ -3536,7 +3535,7 @@ Style: professional aerial drone photography, ultra-detailed, 8K, crisp focus, n
       prompt: `{{주제_예_UX_리서치_기초}}를 빠르게 배우기 위한 최고의 자료(책, 영상, 강의 또는 전문가) 5가지를 목록으로 만들고, 각각이 왜 내 시간을 들일 가치가 있는지 설명해 줘.`,
       tip: "AI는 그럴듯한 책 제목이나 강의를 지어낼 수 있다. 웹 검색이 되는 AI에서 쓰거나, 끝에 '실제로 있는지 확신할 수 없는 자료는 표시해 줘'를 덧붙이고 받은 목록은 직접 검색해 확인한다.",
       tags: ["학습", "자료 추천", "책", "강의"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261208_221755_Instagram.jpg", url: "https://drive.google.com/file/d/1TEKiv_sCHfaI9W9hnmdb5vKf-rrQG01G/view" }],
+      sources: [],
       drive: { fileId: "1TEKiv_sCHfaI9W9hnmdb5vKf-rrQG01G", title: "Screenshot_20261208_221755_Instagram.jpg", modifiedTime: "2026-12-09T00:49:23.002Z" },
     },
     {
@@ -3550,7 +3549,7 @@ Style: professional aerial drone photography, ultra-detailed, 8K, crisp focus, n
       prompt: `{{주제_예_복리와_단리의_차이}}를 최대한 쉽게 설명해 줘. 그다음 내가 내 말로 다시 설명하게 해 줘. 내가 틀린 부분을 짚어 주고, 이해하지 못한 부분은 다시 가르쳐 주고, 내가 혼자서 설명할 수 있을 때까지 이 과정을 반복해 줘.`,
       tip: "기본 카드 '파인만식 쉬운 설명'은 AI가 설명하는 데서 끝나지만, 이 카드는 내가 다시 설명하는 단계까지 이어진다. 설명할 때 교재를 보지 않아야 효과가 있다.",
       tags: ["학습", "파인만", "설명", "자기 점검"],
-      sources: [{ name: "내 드라이브 Prompt-lib: Screenshot_20261208_221759_Instagram.jpg", url: "https://drive.google.com/file/d/1LawmCkR0O7uc14cZAOfGd46njXhc7krb/view" }],
+      sources: [],
       drive: { fileId: "1LawmCkR0O7uc14cZAOfGd46njXhc7krb", title: "Screenshot_20261208_221759_Instagram.jpg", modifiedTime: "2026-12-09T00:49:23.245Z" },
     },
   ],
