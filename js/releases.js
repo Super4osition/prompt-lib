@@ -308,6 +308,14 @@ window.DDALKKAK_RELEASES = [
 
 window.DDALKKAK_EVENTS = [
   {
+    date: "2026-12-21",
+    kind: "decision",
+    what: "새 자료 넣는 곳을 source\\input 폴더로 정함 — 동기화로 처리한 파일은 source로 옮김",
+    where: "D:\\Clause_ai\\prompt-lib\\source\\input",
+    result: "decided",
+    note: "처리 여부의 기준은 계속 drive/manifest.json. input 폴더 원본도 .gitignore(source/*)로 GitHub에 올라가지 않는다.",
+  },
+  {
     date: "2026-12-20",
     kind: "sync",
     what: "source 폴더 새 자료 2개 동기화 → 카드 2장",

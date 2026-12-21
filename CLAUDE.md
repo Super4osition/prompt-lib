@@ -45,7 +45,7 @@ CHANGELOG.md      안내만 (기록은 js/releases.js)
 - tests.html: `data.js → data-drive.js → data-samples.js → data-manifest.js → releases.js → core.js → tests.js`
 - log.html: `data.js → data-drive.js → data-samples.js → data-manifest.js → releases.js → core.js → log.js`
 
-**원본 자료**: 카드 원본은 `source/` 한 폴더에 둔다 (2026-12-20부터, 구글 드라이브 대신). 원본 파일은 이 PC에만 두고 GitHub에는 올리지 않는다 (`.gitignore`).
+**원본 자료**: 카드 원본은 `source/`에 둔다 (2026-12-20부터, 구글 드라이브 대신). 새 자료는 `source/input/`에 넣고, 동기화로 처리한 뒤 `source/`로 옮긴다 (2026-12-21). 원본 파일은 이 PC에만 두고 GitHub에는 올리지 않는다 (`.gitignore`).
 **동기화**: 사용자가 "동기화해줘"·"드라이브 동기화해줘"라고 하면 `docs/DRIVE-SYNC.md` 절차를 따른다.
 로직을 추가할 때는 DOM과 무관한 부분을 `core.js`에 두어 테스트할 수 있게 한다.
 
