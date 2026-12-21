@@ -44,8 +44,8 @@
     const stats = [
       [`v${DK.VERSION}`, "현재 버전"],
       [String((window.DDALKKAK_PROMPTS || []).length), "기본 카드"],
-      [String(DRIVE.prompts.length), "드라이브 카드"],
-      [`${count("imported")} / ${files.length}`, `드라이브 파일 반영 (건너뜀 ${count("skipped")} · 대기 ${count("pending")})`],
+      [String(DRIVE.prompts.length), "수집 카드"],
+      [`${count("imported")} / ${files.length}`, `원본 파일 반영 (건너뜀 ${count("skipped")} · 대기 ${count("pending")})`],
       [MAN.lastSync || "-", `마지막 동기화 · ${(MAN.folder && MAN.folder.title) || ""}`],
     ];
     $("#summary").replaceChildren(...stats.map(([b, s]) => el("div", { class: "stat" }, el("b", { text: b }), el("span", { text: s }))));
@@ -58,7 +58,7 @@
   function renderReleases() {
     const out = RELEASES.map((r, i) => {
       const s = r.stats || {};
-      const meta = [s.base != null && `기본 ${s.base}`, s.drive != null && `드라이브 ${s.drive}`, s.tests && `점검 ${s.tests}`].filter(Boolean).join(" · ");
+      const meta = [s.base != null && `기본 ${s.base}`, s.drive != null && `수집 ${s.drive}`, s.tests && `점검 ${s.tests}`].filter(Boolean).join(" · ");
       const chips = [];
       if ((r.added || []).length) chips.push(el("div", { class: "chips" }, el("h4", { text: `새 카드 ${r.added.length}장` }), r.added.map(cardLink)));
       if ((r.removed || []).length) chips.push(el("div", { class: "chips" }, el("h4", { text: `지운 카드 ${r.removed.length}장` }),

@@ -206,6 +206,13 @@
       listed.forEach((id) => { if (!ALL_IDS.has(id)) errs.push(`manifest의 카드 ${id}가 없음`); });
       eq(errs, []);
     });
+    test("동기화 기록: source 폴더에 새로 넣은 파일(local:)은 이름이 키와 같고 폴더가 source", () => {
+      const bad = Object.entries(MAN.files).filter(([k]) => k.startsWith("local:")).filter(([k, f]) => f.title !== k.slice(6) || f.folder !== "source");
+      eq(bad.map(([k]) => k), []);
+    });
+    test("동기화 기록: 원본 폴더 정보에 구글 드라이브 링크 없음", () => {
+      ok(!/drive\.google\.com|docs\.google\.com/.test(JSON.stringify(MAN.folder || {})), "manifest folder");
+    });
     test("동기화 기록: 처리한 파일은 처리 날짜(syncedAt)·폴더가 있음", () => {
       const bad = Object.entries(MAN.files).filter(([, f]) => !f.folder || (f.status !== "pending" && !DATE_RE.test(f.syncedAt || "")));
       eq(bad.map(([, f]) => f.title), []);
@@ -496,7 +503,7 @@
     document.getElementById("summary").innerHTML =
       stat(n("fail") ? "bad" : "ok", n("fail") ? "실패" : "통과", "전체 결과") +
       stat("ok", n("pass"), "통과") + stat(n("fail") ? "bad" : "", n("fail"), "실패") + stat(n("skip") ? "warn" : "", n("skip"), "건너뜀") +
-      stat("", DATA.length, "기본 카드") + stat("", DRIVE.prompts.length, "드라이브 카드");
+      stat("", DATA.length, "기본 카드") + stat("", DRIVE.prompts.length, "수집 카드");
     const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
     document.getElementById("out").innerHTML = sections.map((s) => {
       const f = s.items.filter((i) => i.status === "fail").length;

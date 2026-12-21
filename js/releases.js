@@ -20,6 +20,20 @@
 
 window.DDALKKAK_RELEASES = [
   {
+    version: "1.12.4",
+    date: "2026-12-21",
+    title: "새 자료 폴더 source\\input · 구조 점검 정리",
+    changes: [
+      "새 자료는 source\\input에 넣고, 동기화로 처리한 파일은 source로 옮기도록 안내(docs/DRIVE-SYNC.md·CLAUDE.md·source/README.md)를 고쳤다.",
+      "동기화 기록(manifest)의 원본 폴더 정보에서 예전 구글 드라이브 폴더 id·링크를 지우고 'source'로 바꿨다.",
+      "기록 페이지 탭·숫자의 '드라이브' 문구를 '원본 동기화'·'수집 카드'·'원본 파일'로 바꿨다. 카드 id(drive-…)와 type은 즐겨찾기·사용 기록이 이어지도록 그대로 둔다.",
+      "자가 점검 2개 추가: source에 새로 넣은 파일(local:) 기록 형식, 원본 폴더 정보에 드라이브 링크 없음.",
+    ],
+    added: [],
+    removed: [],
+    stats: { base: 101, drive: 154, tests: 65 },
+  },
+  {
     version: "1.12.3",
     date: "2026-12-20",
     title: "원본 보관함을 PC source 폴더로 옮김 — 새 자료 카드 2장",
