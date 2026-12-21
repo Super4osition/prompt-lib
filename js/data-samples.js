@@ -532,4 +532,14 @@ E. 해지 사유 설문 자동화 (약 40시간)`,
     "레퍼런스_B_주소": "https://www.awwwards.com/",
     "레퍼런스_C_주소": "https://www.aesop.com/",
   },
+  "drive-aerial-model-to-photo": {
+    "장소": "Seoul's Jamsil area (sports complex, Tancheon confluence, Han River, high-rise tower)",
+    "배경_산": "Korean mountain ridges",
+    "강": "the Han River and Tancheon stream",
+  },
+  "drive-render-to-street-photo": {
+    "건물_설명": "A 10-story mixed-use residential building on a 2-story commercial podium. Upper floors: white panel facade with bold matte-black frame bands and dark gray tinted glass windows. 2nd floor: continuous glass curtain wall with a terrace and glass/metal railing on the east end. Ground floor: retail storefronts with gray stone-clad columns, clear glazing, warm interior lighting.",
+    "지역": "Suwan district, Gwangju, South Korea",
+    "주변_환경": "- Foreground: wide 8-10 lane Korean boulevard, white lane markings, planted median with grass and low shrubs.\n- Sidewalk: gray pavers, street trees, Korean street lamps, bollards, a bus stop.\n- Right side and behind the building: dense forested hill with mixed pine and deciduous trees (NOT a grass mound).\n- Far left: a 3-4 story glass-and-silver-panel electronics store, and beyond it an 8-9 story commercial building with Korean signboards (see Image 3).\n- A few Korean cars and small-scale pedestrians.",
+  },
 };

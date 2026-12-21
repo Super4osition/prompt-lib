@@ -11,7 +11,7 @@ window.DDALKKAK_MANIFEST = {
                                       }
                                   ]
                },
-    "lastSync":  "2026-12-09",
+    "lastSync":  "2026-12-20",
     "files":  {
                   "1oL1nrhZGwoQGrwNRA4shmPHUEvN3Rcoh":  {
                                                             "title":  "☕ Build a Brand Board with ChatGPT Image.pdf",
@@ -2925,6 +2925,30 @@ window.DDALKKAK_MANIFEST = {
                                                             "note":  "",
                                                             "folder":  "Prompt-lib",
                                                             "syncedAt":  "2026-12-09"
+                                                        },
+                  "local:3dtoreal 2026-12-20 200027.png":  {
+                                                            "title":  "3dtoreal 2026-12-20 200027.png",
+                                                            "mimeType":  "image/png",
+                                                            "modifiedTime":  "2026-12-20T11:00:27.000Z",
+                                                            "status":  "imported",
+                                                            "cards":  [
+                                                                          "drive-aerial-model-to-photo"
+                                                                      ],
+                                                            "note":  "",
+                                                            "folder":  "source",
+                                                            "syncedAt":  "2026-12-20"
+                                                        },
+                  "local:roadmaptobg 2026-12-13 204018.png":  {
+                                                            "title":  "roadmaptobg 2026-12-13 204018.png",
+                                                            "mimeType":  "image/png",
+                                                            "modifiedTime":  "2026-12-13T11:40:18.000Z",
+                                                            "status":  "imported",
+                                                            "cards":  [
+                                                                          "drive-render-to-street-photo"
+                                                                      ],
+                                                            "note":  "",
+                                                            "folder":  "source",
+                                                            "syncedAt":  "2026-12-20"
                                                         }
               }
 };

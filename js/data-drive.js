@@ -1,21 +1,21 @@
 /* 딸깍사전 — 구글 드라이브 수집 카드
  *
- * 원본 폴더: 구글 드라이브 "Prompt-lib" (2026-12-03부터 메인, 하위 폴더 "AI_Prompt" 포함 · drive/manifest.json 참고)
+ * 원본: 이 PC의 source 폴더 (2026-12-20부터, 예전 구글 드라이브 "Prompt-lib"·"AI_Prompt" 파일 포함 · drive/manifest.json 참고)
  * 이 파일은 동기화 때 Claude가 갱신한다. 손으로 고쳐도 되지만, 원본 파일이 바뀌어
  * 다시 동기화하면 해당 카드는 덮어써진다 (규칙: docs/DRIVE-SYNC.md).
  *
  * 카드 형식은 js/data.js와 같고, 아래 두 가지가 다르다.
  *   type: "drive"            근거 유형 "드라이브 수집" (검증 전 자료)
  *   sources                  인터넷에서 찾은 공개 출처만. 내부 업로드 파일(드라이브 PDF·캡처) 링크는 넣지 않는다 (v1.12.2부터).
- *   drive: { fileId, title, modifiedTime }   원본 파일 추적용
+ *   drive: { fileId, title, modifiedTime }   원본 파일 추적용 (드라이브 파일은 드라이브 id, source 폴더에 새로 넣은 파일은 "local:<파일 이름>")
  * id는 "drive-" 로 시작한다.
  */
 
 window.DDALKKAK_DRIVE = {
-  folder: { title: "Prompt-lib" },
-  lastSync: "2026-12-09",
-  totalFiles: 241,
-  importedFiles: 131,
+  folder: { title: "source" },
+  lastSync: "2026-12-20",
+  totalFiles: 243,
+  importedFiles: 133,
 
   prompts: [
     {
@@ -3551,6 +3551,48 @@ Style: professional aerial drone photography, ultra-detailed, 8K, crisp focus, n
       tags: ["학습", "파인만", "설명", "자기 점검"],
       sources: [],
       drive: { fileId: "1LawmCkR0O7uc14cZAOfGd46njXhc7krb", title: "Screenshot_20261208_221759_Instagram.jpg", modifiedTime: "2026-12-09T00:49:23.245Z" },
+    },
+    {
+      id: "drive-aerial-model-to-photo",
+      title: "도시 매스 모델 항공뷰를 실사 항공 사진으로",
+      en: "Aerial Massing Model to Photoreal Drone Shot",
+      cat: "image",
+      type: "drive",
+      summary: "지도 텍스처를 입힌 흰색 3D 도시 모델의 항공뷰를, 건물 형태·카메라 각도·도로·강변선은 그대로 두고 하늘·도로·물·외벽만 실사로 바꾼 드론 항공 사진으로 만든다.",
+      when: "단지·도시 계획안의 3D 매스 모델(스케치업 등)을 실제 항공 사진처럼 보여 주고 싶을 때. 참고 이미지 업로드가 되는 이미지 모델에서 쓴다.",
+      prompt: `Photorealistic aerial architectural photograph of {{장소}}, strictly preserving exact building geometry, massing, camera angle, perspective, road ramps, bridge alignments, and river shoreline from the reference images. Replace the white cutout sky with a natural clear-to-partly-cloudy daytime sky and distant {{배경_산}} with atmospheric haze. Upgrade the mapped ground textures into realistic asphalt highways, lane markings, dense moving cars, green parklands, sports turf, and fine urban trees. Convert apartment blocks and towers into crisp glass-and-concrete facades with subtle window reflections, rooftop details, and natural ambient occlusion. Render {{강}} with deep teal-slate water, fine ripples, subtle boat wakes, and realistic shoreline lighting. Crisp daylight, natural color grading, high-resolution architectural drone photography, no invented landmarks, no geometry drift.
+
+Negative prompt: 3d render, clay model, untextured massing, white background cutout, distorted tower, melted buildings, extra stadiums, altered road layout, cartoon, anime, oversaturated, HDR halos, CGI plastic sheen, watermark, text, blurry artifacts`,
+      tip: "3D 모델 항공뷰 캡처를 먼저 올리고 붙여 넣는다. 마지막 'Negative prompt' 줄은 제외할 요소다. 네거티브 입력란이 따로 있는 도구는 그 줄을 거기로 옮기고, 없으면 그대로 둔다. 원본은 서울 잠실(종합운동장·탄천 합류부·한강·롯데월드타워) 모델용이었고, 장소·산·강을 빈칸으로 바꿨다. 하늘만 바꾸려면 '렌더 하늘·날씨 바꾸기' 카드가 더 가볍다.",
+      tags: ["건축", "항공 사진", "3D 모델", "실사화", "렌더"],
+      sources: [],
+      drive: { fileId: "local:3dtoreal 2026-12-20 200027.png", title: "3dtoreal 2026-12-20 200027.png", modifiedTime: "2026-12-20T11:00:27.000Z" },
+    },
+    {
+      id: "drive-render-to-street-photo",
+      title: "건물 3D 렌더를 실사 거리 사진으로 (참고 이미지 3장)",
+      en: "3D Building Render to Street-Level Photo",
+      cat: "image",
+      type: "drive",
+      summary: "3D 렌더·배치도·주변 건물 사진 3장을 함께 올려, 건물 형태와 창 배치·층수는 그대로 두고 실제 동네 풍경 속 거리 사진으로 바꾼다.",
+      when: "설계 중인 건물을 실제 대지 주변 풍경 속 완공 사진처럼 보여 주고 싶을 때. 이미지 여러 장을 올릴 수 있는 이미지 모델에서 쓴다.",
+      prompt: `Image 1 = base 3D render to transform. Image 2 = site map for context. Image 3 = real neighboring buildings reference.
+
+Transform Image 1 into a photorealistic street-level photograph.
+STRICTLY preserve the building's exact geometry, massing, floor count, facade pattern, window layout, and camera angle/perspective. Do not redesign or add floors.
+
+BUILDING: {{건물_설명}}
+
+CONTEXT ({{지역}}):
+{{주변_환경}}
+
+PHOTOGRAPHY: full-frame camera, 24mm tilt-shift lens, corrected verticals, eye-level from across the road, late afternoon soft sunlight, blue sky with light clouds, realistic glass reflections, natural shadows, architectural magazine quality, ultra-detailed.
+
+AVOID: distorted building, extra floors, changed window pattern, curved verticals, cartoon or CGI look, plastic textures, oversaturation, empty background, blurry, garbled text.`,
+      tip: "이미지 3장을 1) 3D 렌더 2) 배치도·지도 3) 실제 주변 건물 사진 순서로 올린다. 건물 설명에는 층수·저층부 구성·외벽 재료·창 색을 구체적으로 적을수록 형태가 덜 바뀐다. 주변 환경은 전경(도로)·보도·좌우·뒤쪽으로 나눠 적고, AI가 자주 틀리는 부분은 'NOT a grass mound'처럼 아닌 것을 함께 적는다. 원본은 광주 수완지구 주상복합 렌더용이었다. 렌더 느낌만 사진처럼 바꾸려면 '렌더 이미지에 실제 카메라 느낌 입히기' 카드를 쓴다.",
+      tags: ["건축", "렌더", "실사화", "거리 사진", "참고 이미지"],
+      sources: [],
+      drive: { fileId: "local:roadmaptobg 2026-12-13 204018.png", title: "roadmaptobg 2026-12-13 204018.png", modifiedTime: "2026-12-13T11:40:18.000Z" },
     },
   ],
 };
