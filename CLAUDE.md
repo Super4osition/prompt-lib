@@ -81,5 +81,6 @@ CHANGELOG.md      안내만 (기록은 js/releases.js)
 
 - 저장소: https://github.com/Super4osition/prompt-lib (**비공개** — 인스타그램 등에서 모은 프롬프트가 있어 공개하지 않는다)
 - 작업 시작 전 `git pull`, 끝나면 커밋 후 `git push`. 다른 PC에서 고친 내용과 섞이지 않게 한다.
+- **PR 없이 main에 바로 올린다** (2026-12-21 사용자 결정). 자가 점검(`tests.html`)이 전부 통과한 뒤에만 커밋·push한다. 통과하지 못하면 올리지 않고 사용자에게 알린다.
 - 커밋 메시지는 한국어로, 버전을 올렸으면 버전을 적는다.
 - `.claude/settings.local.json` 등 개인 설정은 `.gitignore`로 뺀다.

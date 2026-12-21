@@ -324,6 +324,14 @@ window.DDALKKAK_EVENTS = [
   {
     date: "2026-12-21",
     kind: "decision",
+    what: "앞으로 PR 없이 main에 바로 올림 — 자가 점검 전부 통과가 조건",
+    where: "GitHub Super4osition/prompt-lib main",
+    result: "decided",
+    note: "CLAUDE.md 'GitHub (두 PC 작업)'에 규칙을 적었다.",
+  },
+  {
+    date: "2026-12-21",
+    kind: "decision",
     what: "새 자료 넣는 곳을 source\\input 폴더로 정함 — 동기화로 처리한 파일은 source로 옮김",
     where: "D:\\Clause_ai\\prompt-lib\\source\\input",
     result: "decided",
