@@ -45,7 +45,7 @@ CHANGELOG.md      안내만 (기록은 js/releases.js)
 - tests.html: `data.js → data-drive.js → data-samples.js → data-manifest.js → releases.js → core.js → tests.js`
 - log.html: `data.js → data-drive.js → data-samples.js → data-manifest.js → releases.js → core.js → log.js`
 
-**원본 자료**: 카드 원본은 `source/` 한 폴더에 둔다 (2026-12-20부터, 구글 드라이브 대신). 원본 파일은 이 PC에만 두고 GitHub에는 올리지 않는다 (`.gitignore`).
+**원본 자료**: 카드 원본은 `source/`에 둔다 (2026-12-20부터, 구글 드라이브 대신). 새 자료는 `source/input/`에 넣고, 동기화로 처리한 뒤 `source/`로 옮긴다 (2026-12-21). 원본 파일은 이 PC에만 두고 GitHub에는 올리지 않는다 (`.gitignore`).
 **동기화**: 사용자가 "동기화해줘"·"드라이브 동기화해줘"라고 하면 `docs/DRIVE-SYNC.md` 절차를 따른다.
 로직을 추가할 때는 DOM과 무관한 부분을 `core.js`에 두어 테스트할 수 있게 한다.
 
@@ -79,7 +79,7 @@ CHANGELOG.md      안내만 (기록은 js/releases.js)
 
 ## GitHub (두 PC 작업)
 
-- 저장소: https://github.com/Super4osition/prompt-lib (**비공개** — 인스타 수집 프롬프트·드라이브 링크가 있어 공개하지 않는다)
+- 저장소: https://github.com/Super4osition/prompt-lib (**비공개** — 인스타그램 등에서 모은 프롬프트가 있어 공개하지 않는다)
 - 작업 시작 전 `git pull`, 끝나면 커밋 후 `git push`. 다른 PC에서 고친 내용과 섞이지 않게 한다.
 - 커밋 메시지는 한국어로, 버전을 올렸으면 버전을 적는다.
 - `.claude/settings.local.json` 등 개인 설정은 `.gitignore`로 뺀다.

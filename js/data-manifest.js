@@ -1,15 +1,7 @@
 /* 자동 생성: drive/update-manifest.ps1 — 손으로 고치지 말 것 (원본: drive/manifest.json) */
 window.DDALKKAK_MANIFEST = {
     "folder":  {
-                   "id":  "16gn3m3j9hYggC9AHdv_ey73b6CHfvy1y",
-                   "title":  "Prompt-lib",
-                   "url":  "https://drive.google.com/drive/folders/16gn3m3j9hYggC9AHdv_ey73b6CHfvy1y",
-                   "subfolders":  [
-                                      {
-                                          "id":  "1eXwgTDGMIR7murZ--_rZUK7Pbvk8d48T",
-                                          "title":  "AI_Prompt"
-                                      }
-                                  ]
+                   "title":  "source"
                },
     "lastSync":  "2026-12-20",
     "files":  {

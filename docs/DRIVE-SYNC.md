@@ -1,10 +1,12 @@
 # source 폴더 → 딸깍사전 동기화 절차
 
-원본: 이 PC의 **`source`** 폴더 (`D:\Clause_ai\prompt-lib\source`), 2026-12-20부터. 하위 폴더 없이 한 폴더에 모두 둔다.
+원본: 이 PC의 **`source`** 폴더 (`D:\Clause_ai\prompt-lib\source`), 2026-12-20부터.
+- **새 자료 넣는 곳: `source\input`** (`D:\Clause_ai\prompt-lib\source\input`, 2026-12-21 사용자 결정). 동기화 때 카드로 만들거나 건너뛴 파일은 `source`로 옮긴다. 그래서 `input`에는 아직 처리하지 않은 파일만 남는다.
+- `source`(바로 아래)는 처리를 마친 원본 보관함이다. `input` 말고는 하위 폴더를 만들지 않는다.
 - 예전 구글 드라이브(Prompt-lib, 하위 AI_Prompt) 파일 241개를 그대로 옮겨 두었다. 이 파일들의 manifest 키는 드라이브 fileId 그대로이고, `folder`는 예전 드라이브 폴더 이름이다.
-- 새 자료(인스타 캡처·PDF·메모)는 사용자가 `source`에 바로 넣는다. manifest 키는 `local:<파일 이름>`, `folder`는 `"source"`.
+- 새 자료(인스타 캡처·PDF·메모)의 manifest 키는 `local:<파일 이름>`, `folder`는 `"source"`다 (`input`에서 옮긴 뒤 위치 기준). 파일 이름이 `source`에 이미 있는 이름과 겹치면 옮기기 전에 뒤에 `(2)`처럼 번호를 붙이고, 바꾼 이름으로 기록한다.
 - 원본 파일은 이 PC에만 둔다. `.gitignore`가 `source/`를 빼므로 GitHub에는 `source/README.md`만 올라간다 (2026-12-20 사용자 결정).
-- 처리했는지는 폴더가 아니라 `drive/manifest.json`으로 판단한다. 파일 이름·위치 규칙은 `source/README.md`.
+- 처리했는지의 기준은 `drive/manifest.json`이다. 폴더 위치(`input`이면 미처리)는 사람이 보기 편하게 맞춰 두는 표시다. 둘이 다르면 manifest를 따른다. 파일 이름·위치 규칙은 `source/README.md`.
 결과: `js/data-drive.js` (앱이 읽는 카드) + `drive/manifest.json` (동기화 기록)
 
 사용자가 "동기화해줘"(또는 예전처럼 "드라이브 동기화해줘")라고 하면 Claude가 아래 순서로 진행한다.
@@ -12,7 +14,7 @@
 
 ## 1. 변경 찾기
 
-1. `source` 폴더의 파일 목록을 본다 (`README.md` 제외).
+1. `source\input` 폴더의 파일 목록을 본다. `input`이 비어 있더라도 `source` 바로 아래에 manifest에 없는 파일이 있으면 함께 새 자료로 다룬다 (예전 방식으로 넣은 파일).
 2. `drive/manifest.json`과 비교한다. 파일은 manifest의 `title`로 맞춘다 (예전 드라이브 파일 중 이름이 바뀐 3개는 `source/README.md` 참고).
    - **새 파일**: manifest에 없음 → 키 `local:<파일 이름>`, `title`(파일 이름), `mimeType`, `modifiedTime`(파일 수정 시각, UTC `YYYY-MM-DDTHH:MM:SS.000Z`), `status: "pending"`, `folder: "source"`로 먼저 넣는다. 스크립트는 manifest에 없는 fileId를 거부한다.
    - **바뀐 파일**: 수정 시각이 manifest `modifiedTime`과 다름 → `pending`으로 되돌림 (기존 카드는 다시 만들 때 덮어씀). 예전 드라이브 파일은 옮기면서 수정 시각이 바뀌었으니 비교하지 않는다.
@@ -43,6 +45,7 @@
    - 걸리면 더 완전한 카드 하나만 남기고, 다른 쪽에만 있던 빈칸·문구는 남는 카드로 옮긴다. 합친 사실은 `tip`에 적는다.
    - 둘 다 둘 이유가 있으면 `js/tests.js`의 `DUP_ALLOW`에 `"id1|id2"`로 적는다.
 5. manifest 상태(`imported`·`cards`)는 손으로 고치지 않고 아래 스크립트로 맞춘다.
+6. 처리한 파일(`imported`·`skipped`)을 `source\input`에서 `source`로 옮긴다. `pending`으로 남긴 파일은 `input`에 그대로 둔다.
 
 ## 3. 마무리
 
@@ -67,7 +70,7 @@
 
 ## 인스타그램 프롬프트 모으기 (사용자 → source 폴더)
 
-인스타그램은 로그인이 필요하고 약관상 자동 대량 수집이 금지라 Claude가 직접 긁어 오지 않는다. 마음에 드는 게시물을 본 사람이 `source` 폴더에 넣으면, 다음 동기화 때 카드가 된다.
+인스타그램은 로그인이 필요하고 약관상 자동 대량 수집이 금지라 Claude가 직접 긁어 오지 않는다. 마음에 드는 게시물을 본 사람이 `source\input` 폴더에 넣으면, 다음 동기화 때 카드가 된다.
 
 - **넣는 것**: 아래 중 하나면 된다.
   - 프롬프트 글이 보이는 캡처(여러 장이면 한 번에)
